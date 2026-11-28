@@ -1,213 +1,213 @@
 {
-  "date": "2026-11-28",
-  "edition_id": "60ec1ec0045d0c03",
+  "date": "2026-11-29",
+  "edition_id": "f714c4c0b7e12ca1",
   "status": "audio_ready",
   "narration_style": "podcast",
-  "title": "THE DAILY NOISE · 2026-11-28",
+  "title": "THE DAILY NOISE · 2026-11-29",
   "segments": [
     {
       "type": "opening",
-      "text": "欢迎收听每日噪音。现在是11月28日的新闻时间。接下来，聊聊今天值得关注的几件事。"
+      "text": "欢迎收听每日噪音。现在是11月29日的新闻时间。接下来，聊聊今天值得关注的几件事。"
     },
     {
       "type": "story",
       "article_index": 0,
       "category": "国内新闻",
-      "title": "国常会部署资本市场改革与安全生产治理",
-      "source_url": "https://tv.cctv.com/2026/11/27/VIDEQ6oiWZqeXBfAiprXg8FS261127.shtml",
-      "text": "国务院常务会议11月27日开了，这次会议部署了几件跟钱袋子和安全都有关的事。先说资本市场，会议提出要持续深化投融资综合改革，完善稳市机制，推动上市公司加大分红和回购力度。什么意思呢？就是让上市公司更愿意把赚到的钱分给股东，也更有动力回购自家股票。会议还提到要优化中央汇金公司类平准基金的功能，平准基金可以理解为在市场大幅波动时出手稳定预期的资金。同时要完善保险、企业年金、社保基金这些中长期资金的入市政策，让更多长线资金愿意进股市。标准方面，会议要求清理废止不符合全国统一大市场建设要求的地方标准，简单说就是各地不能自己设门槛挡住统一市场。安全生产方面，会议审议通过了生产安全事故隐患排查治理条例草案，推动治理模式向事前预防转型，隐患整改要销号闭环管理，也就是发现一处、整改一处、销掉一处。"
+      "title": "2027年度国考开考 345万人过审报录比97:1",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
+      "text": "2027年度国考笔试11月29日开考，这次通过资格审查的有345万人，而录用计划数对应的报录比大约是97比1，也就是说平均97个人竞争一个岗位。报名阶段注册认证的有423万人，网上报名393.5万人，最后过审345万。招录方向继续向应届生和基层倾斜，其中2.69万个计划补充到县区级及以下直属机构，还有2.46万个计划主要招录应届高校毕业生。国考一直是观察就业结构和公共部门用人导向的一个窗口，这次倾斜基层和应届生的安排，对想进体制的年轻人来说意味着岗位更多落在县区一线。另外入场截止时间从考试开始后30分钟缩短到15分钟，迟到一点就可能进不去，报道还提到要防范虚假报名制造热度的问题。"
     },
     {
       "type": "story",
       "article_index": 1,
       "category": "国内新闻",
-      "title": "大额存单认购门槛减半 个人降至10万元",
-      "source_url": "https://finance.caixin.com/2026-11-27/102509400.html",
-      "text": "想买大额存单的人注意了，门槛降了。央行11月27日公布修订后的大额存单管理办法，个人认购起点从不低于20万元降到不低于10万元，机构从不低于1000万元降到不低于500万元，两档都减半。大额存单本质上还是存款，不是理财，所以受存款保险等制度保护，利率通常比普通定期存款高一些，实行市场化定价，还可以在二级市场流通转让。这次修订还拓宽了转让渠道，明确第三方平台和银行自有渠道都能开展大额存单的转让、提前支取和赎回。对普通储户来说，最直接的变化是手里有10万元就能参与，不必再凑到20万。门槛降低后，参与的人可能变多，但利率是市场化的，具体能拿到多少还要看各家银行的报价。另外转让更方便，意味着急用钱时不一定只能提前支取损失利息，也可以通过转让变现。"
+      "title": "广电新规实施 运营商IPTV开机广告被禁",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34584706",
+      "text": "从11月27日起，有线电视和电信、移动、联通提供的IPTV机顶盒，不能再播开机广告了。依据是国家广电总局的两个新规，第17号令和第18号令，当天开始实施。澎湃新闻实测显示，联通江西和湖南移动的IPTV用户开机后可以直接进入直播，不过安徽电信有一位用户反映，机顶盒彻底断电后再开机，还是难以直接进入直播页面。这里要分清对象，新规管的是有线电视和IPTV的运营服务主体，违规可以罚1万到10万元。但电视机品牌自带的OTT系统开机广告不直接受这个禁令约束，目前靠团体标准要求可关闭、总时长不超过30秒。有律师指出，分主体监管存在规避空间，建议统一用户选择权的标准。"
     },
     {
       "type": "story",
       "article_index": 2,
       "category": "国内新闻",
-      "title": "河长制推行十年 全国地表水优良断面达91.4%",
-      "source_url": "https://tv.cctv.com/2026/11/27/VIDEtCWSnV7DFSFM3ZqtIl64261127.shtml",
-      "text": "河长制全面推行十年，全国地表水水质有了明显改善。新闻联播报道，十年来全国31个省区市都由党政主要负责同志担任双总河长，建成了省、市、县、乡四级河长责任体系。效果体现在数字上：全国地表水水质优良断面比例从67.8%提高到91.4%。河长制说白了就是给每条河找个负责人，由各级党政领导牵头管护，水质出问题有人担责。具体来看，长江干流连续6年、黄河干流连续4年全线保持Ⅱ类水质，全国重点河湖基本生态流量达标率稳定在90%以上，88条母亲河、母亲湖的复苏目标任务全面完成。跨省治理也有探索，四川和重庆首创跨省联合河长办，两地25个跨界国控断面水质达标率保持100%。下一步十五五时期，卫星遥感、人工智能大模型、北斗技术都会用到河湖管护里。对沿线居民来说，水更清、生态流量更有保障，是能切身感受到的变化。"
+      "title": "神舟二十三号完成在轨交接 巴基斯坦航天员将乘该飞船返航",
+      "source_url": "https://www.zaobao.com.sg/news/china/story20261129-10074139",
+      "text": "神舟二十三号和神舟二十四号的航天员完成了在轨交接。按任务计划，巴基斯坦航天员穆罕默德·齐尚·阿里将乘坐神舟二十三号飞船返回。航天员朱杨柱会留轨，完成一年期在轨驻留试验，之后和指令长汤洪波、航天员武毅一起执行神舟二十四号载人飞行任务。目前航天员张志远、黎家盈和穆罕默德·齐尚·阿里已经完成全部既定任务，张志远将担任神舟二十三号返回任务的指令长，三名航天员近日搭乘飞船返回东风着陆场。这次任务有两个看点，一是外籍航天员参与中国载人航天飞行并随神舟飞船返回，二是安排航天员留轨做一年期驻留试验，这些安排都来自来源报道的任务计划。"
     },
     {
       "type": "story",
       "article_index": 3,
       "category": "国内新闻",
-      "title": "国家医保局上线连续用药管理与药品比价功能",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/11-28/10739098.shtml",
-      "text": "国家医保局上线了两个实用功能，一个管连续用药，一个管药品比价。先说连续用药管理，参保人可以查询自己的购药时间、地点、药品和费用明细，范围覆盖全国所有定点医疗机构和定点零售药店，还能按年度、购药机构、渠道来筛选。这对需要长期吃药的人来说很实用，吃了什么、在哪买的、花了多少钱，一目了然。再说药品比价，参保人通过微信、支付宝里的当地医保小程序或者医保App，输入药品名称，就能看到区域内定点药店的价格区间、库存状态、生产企业等信息。扫描药品追溯码还能查销售记录，如果显示多次销售，可以向定点医药机构索赔。另外医保钱包升级到2.0版，个人账户资金跨省共济给近亲属已经在全国全面落地。简单说，就是你在外省工作，医保个人账户里的钱也能帮家里人看病买药了。这些功能都指向一件事，让医保的钱花得更明白、更方便。"
+      "title": "水利部：强化防范应对极端性水旱灾害",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/11-28/10739463.shtml",
+      "text": "水利部提醒，受超强厄尔尼诺影响，当前和今后一个时期，水旱灾害防御面临的气候条件会非常不利。具体来看，黄河上游内蒙古河段已经出现首次流凌，预计12月上中旬出现首次封河，时间都比常年同期偏晚。气温波动大，更容易形成冰塞、冰坝，增加黄河凌汛的风险。初步研判，长江流域、太湖流域、松花江流域也存在发生流域性洪水的风险。水利部表示会动态滚动研判，强化对极端性洪水、干旱以及旱涝急转的防范应对。这些属于防灾减灾领域的预警性部署，提醒相关地区提前做好准备，关注凌汛和流域性洪水的可能。"
     },
     {
       "type": "story",
       "article_index": 4,
       "category": "国内新闻",
-      "title": "太空数据中心在轨技术试验平台上线运行",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/11-27/10739083.shtml",
-      "text": "太空数据中心在轨技术试验平台11月27日上线运行了。当天在北京举办的2026太空数据中心建设工作推进大会上宣布了这一消息，平台面向全国商业航天和人工智能领域，提供模型训练推理、载荷在轨验证等试验机会。这个平台依托今年发射入轨的辰光一号首颗技术试验星构建，意味着这颗星完成既定在轨测试后，正式转入在轨试验服务阶段。所谓在轨试验，就是让设备在真实的太空环境里跑起来、验证能不能用。大会同时发布了地球大模型引擎SUICE V0.1版，可以用自然语言查询卫星影像、做计数识别和遥感测绘，比如直接问某片区域的情况，系统来调取和分析卫星数据。按照计划，2027年将推进第二代试验星研制，并攻关能源、散热、在轨组装建造等关键技术。对商业航天和人工智能企业来说，这个平台降低了上天验证的门槛，不用自己发星，也能拿到在轨试验的机会。"
+      "title": "快递员牵扯8家公司 法院穿透认定用工关系",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34586325",
+      "text": "江苏苏州虎丘区法院审结了一起新就业形态劳动争议案。一名快递员日常接单、配送、服从站点管理，背后却牵扯8家企业，签合同的、平台派单的、发薪酬的分属不同公司，一旦遇到工伤、欠薪纠纷，劳动者很难确认自己的东家到底是谁。法院没有只看合同，而是以实质劳动管理关系为标准，认定了用工主体。这件事的背景是，全国总工会调查显示，我国新就业形态劳动者有8400万人，约占全国职工总数的21%。劳动保障制度以劳动关系认定为基础，社保、工伤赔付、薪资保障都建立在合法劳动关系上。部分平台通过加盟代理、层层转包拆分用工链条，甚至引导劳动者注册个体工商户，用商事合作的名义掩盖真实用工关系。这个案子确立看实质不看形式的原则，对压实平台用工责任有示范意义。"
     },
     {
       "type": "story",
       "article_index": 5,
       "category": "国际政治",
-      "title": "标普将法国主权信用展望下调至“负面”",
-      "source_url": "https://www.france24.com/en/france/20261127-s-p-revises-france-s-outlook-from-stable-to-negative",
-      "text": "国际评级机构标普全球评级最近做了一件事，把法国主权信用评级的展望从“稳定”下调到了“负面”。评级本身还是A+/A-1，没变，但展望下调意味着未来中期内，法国有可能被进一步降级。标普给出的理由很直接：在经济增长温和的背景下，法国的公共债务还在上升。他们预计明年债务会继续涨，到2029年，法国付给债权人的利息也会逐步增加。标普还特别提到一个政治风险，说2027年总统选举之后，政治碎片化持续的可能性比较高，这会拖累经济增长。就在同一天，法国官方统计机构公布的数据显示，法国经济已经进入技术性衰退。所谓技术性衰退，通常指经济连续两个季度负增长。标普强调，法国需要进行财政整顿。展望下调本身不是降级，但它是一个警告信号，说明法国的财政状况在评级机构眼里正朝着不利的方向走。"
+      "title": "乌克兰限制媒体报道俄军打击关键基础设施后果",
+      "source_url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
+      "text": "乌克兰总统泽连斯基签署法令，禁止媒体发布俄罗斯打击关键基础设施后果的细节。这包括破坏情况和恢复时间表。法令要求政府采取紧急措施实施禁令，并命令国防部和总参谋部加强对关键能源设施的保护。泽连斯基的顾问承认，由于大量信息来自匿名Telegram频道，执行起来“复杂”。 来龙去脉：冬季来临前，俄罗斯对乌克兰能源网络和关键基础设施发动多轮导弹和无人机袭击。周六基辅市长称，新一轮大规模袭击造成一名女性死亡、四人受伤，关键基础设施被击中。乌克兰此前已敦促媒体不要发布打击地点或损失信息，称这有助于俄军瞄准未来攻击。 影响：这一禁令旨在减少俄罗斯获取情报的渠道，但执行难度大，可能影响公众对袭击后果的知情权。"
     },
     {
       "type": "story",
       "article_index": 6,
       "category": "国际政治",
-      "title": "普京主持新型核潜艇入列 称将再添五艘",
-      "source_url": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss",
-      "text": "俄罗斯总统普京最近在北方机械制造厂出席了一场升旗仪式，主角是“彼尔姆”号核潜艇。俄方称，这是第一艘装备“锆石”高超音速导弹的核动力潜艇。普京在仪式上还宣布了一个计划：到2030年，俄海军将再接收五艘核潜艇，其中三艘是同型的“亚森-M”级，可以在世界各大洋执行任务。核动力潜艇是俄罗斯核威慑力量的重要组成部分，它的水下隐蔽行动能力可以确保在遭受攻击时实施报复性打击。普京说，俄罗斯是世界上少数能够建造这类核潜艇的国家之一，并表示会继续推进海军现代化。简单说，这既是军事装备的更新，也是俄罗斯在展示其战略威慑能力。"
+      "title": "八国敦促巴勒斯坦权力机构2027年初举行选举",
+      "source_url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
+      "text": "法国、英国、加拿大等八国外长发表联合声明，敦促巴勒斯坦权力机构在2027年3月底前举行立法和总统选举。声明对阿巴斯将选举推迟至9月表示遗憾。声明称选举对巴勒斯坦地区的民主更新至关重要，与维护两国方案不可分割，并将继续支持与民主改革承诺挂钩。 来龙去脉：巴勒斯坦自2005至2006年以来未举行立法或总统选举。阿巴斯于10月将原定11月28日的立法选举及2027年初的总统选举推迟至2027年9月11日，理由是以色列措施和加沙安全状况。以色列拒绝对延期承担责任。 影响：八国的敦促凸显国际社会对巴勒斯坦民主进程的关注，选举推迟可能影响两国方案的前景和国际支持。"
     },
     {
       "type": "story",
       "article_index": 7,
       "category": "国际政治",
-      "title": "德国联邦议院通过2027年预算 支出5560亿欧元",
-      "source_url": "https://www.dw.com/en/germany-news-lawmakers-approve-debt-laden-2027-budget/live-80071074?maca=en-rss-en-all-1573-rdf",
-      "text": "德国联邦议院在11月27日表决通过了2027年联邦预算，计划支出5560亿欧元。这个预算规模负债沉重，也就是说，德国政府要花很多借来的钱。预算通过之际，德国政府正在推进国防开支扩张，总理默茨的防务计划引发了不少争议。同一天，德国左翼党在柏林举办了一场关于杀害女性问题的峰会，BSW党代会在德累斯顿开幕。另外，法国左翼总统候选人梅朗雄也在同一天访问了柏林，他批评德国主导欧盟的自由主义经济政策，也批评增加军费，主张彻底重整法德关系。这些事件放在一起看，预算通过不只是数字问题，它背后是德国在国防和财政方向上的选择，以及欧洲内部围绕这些选择的不同声音。"
+      "title": "英国就业与养老金部确认遭网络攻击",
+      "source_url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
+      "text": "英国就业与养老金部确认，周四晚间检测到有人试图未经授权访问其系统，这是一次蓄意攻击。国家养老金、通用信贷和个人独立支付等在线门户作为预防措施下线，部分服务至周六下午仍不可用。官方称无证据显示个人信息泄露，养老金和福利金发放正常。 来龙去脉：该部门正与英国国家网络安全中心和政府网络协调中心合作恢复服务并调查攻击途径。这是近期英国公共机构和企业遭遇的一系列网络事件之一，此前大英图书馆、伦敦交通局及多家零售商均曾受影响。 影响：此次攻击导致在线服务中断，但核心福利发放未受影响，事件再次凸显网络安全对公共服务的威胁。"
     },
     {
       "type": "story",
       "article_index": 8,
       "category": "国际政治",
-      "title": "近29万加拿大人联署要求驱逐美国大使",
-      "source_url": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
-      "text": "一份由近29万加拿大人签署的请愿书，最近被正式提交到了加拿大众议院。请愿要求政府宣布美国驻加拿大大使胡克斯特拉为“不受欢迎的人”。请愿书指他多次就加拿大内政发表言论，干涉加方事务，违反外交惯例。这种请愿不具约束力，但政府必须作出正式回应。胡克斯特拉在加拿大争议不小，他曾把特朗普关于吞并加拿大为美国第51州的言论称为“善意表达”，还把加拿大2025年联邦选举形容为“反美”。目前加美正处在关税战之中，加拿大总理卡尼说美国关税损害了两国家庭，加拿大对美汽车出口已经下降10%，美国对加出口下降超过20%。请愿由绿党议员梅伊提交，她预计政府不会真的驱逐大使，但希望借此向美方传递民意信号。"
+      "title": "阿富汗库纳尔省学校附近爆炸致至少10名学生死亡",
+      "source_url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+      "text": "阿富汗东部库纳尔省首府阿萨达巴德一所中学附近周六发生爆炸，造成至少10名学生死亡、110人受伤，多数为儿童。内政部初步调查显示，爆炸由学校附近一矿业公司仓库违规储存的炸药引发，政府副发言人指存在疏忽大意。调查仍在进行，伤亡人数可能上升。 来龙去脉：这是阿富汗一周内第三起教育设施附近的爆炸事件。此前卡皮萨省和法拉省两所宗教学校附近分别发生爆炸，共致5名学生死亡，当地官员归因于以往冲突遗留的未爆弹药。 影响：爆炸凸显阿富汗教育设施安全漏洞，违规储存炸药和遗留未爆弹药对平民构成持续威胁。"
     },
     {
       "type": "story",
       "article_index": 9,
       "category": "国际政治",
-      "title": "肯尼亚邪教头目因123名信徒饿死被判过失杀人",
-      "source_url": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
-      "text": "肯尼亚法院11月27日在蒙巴萨裁定，邪教“好消息国际教会”创始人保罗·麦肯齐及其29名追随者，包括他的妻子，对123名信徒的死亡构成过失杀人。麦肯齐此前已经因为另一起涉及191人死亡的案件被判200年监禁，其中190人是儿童。本周他还因虐待儿童、袭击、激进化及恐怖主义相关罪名被定罪。他否认指控，律师表示将上诉。麦肯齐在肯尼亚沿海的沙卡霍拉森林领导这个教会，要求信徒及其子女绝食至死，说是为了“见耶稣”。警方2023年接到举报后将他逮捕，随后在森林里发现了400多具遗体。这起案件震动了肯尼亚，引发了加强对宗教团体监管的呼声。总统鲁托2023年曾表示，作为国家元首，他对政府未能阻止这些死亡承担责任。"
+      "title": "希腊两岛48小时接收约千名移民 2人死亡",
+      "source_url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+      "text": "希腊海岸警卫队称，约1000名乘船的移民和难民在48小时内获救并被送往克里特岛和加夫多斯岛，2人死亡。当局称，两名已抵达岸边的死者遗体周六在加夫多斯岛被发现，死因尚不清楚，当地媒体称其乘坐的船靠岸时显然撞上礁石。同一行动中另有41人获救，其中4名幸存者被送往克里特岛医院治疗。自周五晚间以来，海岸警卫队报告了6次救援行动，共救出391人；周六另有102人被送往克里特岛主要城市伊拉克利翁港，其中包括16名女性和5名未成年人。据信这些人均从利比亚出发，国籍尚不清楚。周六傍晚天黑后，海岸警卫队继续报告更多抵达情况，在克里特岛以南发现3艘载有150多人的船只。 来龙去脉：从利比亚到希腊南部海岸的长途海路已成为全球最常用、最致命的移民路线之一。"
     },
     {
       "type": "story",
       "article_index": 10,
       "category": "娱乐文化",
-      "title": "《印度往事》等三部印度电影25周年 IFFI主创回顾",
-      "source_url": "https://variety.com/2026/film/festivals/farhan-akhtar-ashutosh-gowariker-madhur-bhandarkar-iffi-goa-1236959836/",
-      "text": "今年印度国际电影节上，有三部印度电影一起过了25岁生日。法尔汉·阿赫塔尔、阿舒托什·戈瓦里克和马杜尔·班达卡坐在一起，聊当年怎么拍出这些不太像宝莱坞常规套路的片子。这三部电影都是2001年上映的，分别是《Dil Chahta Hai》《印度往事》和《Chandni Bar》。它们讲的东西很不一样：一部是都市里的友谊，一部放在殖民时期，用板球比赛讲抗争，还有一部盯着孟买舞吧里底层人的生活。戈瓦里克说，《印度往事》其实是他前两部作品失败之后的一次转向。班达卡为了《Chandni Bar》，在孟买的舞吧里做了六个月调研。对普通观众来说，这件事的意义在于，这些片子当年都算突破了宝莱坞的商业惯例，而《印度往事》后来还拿到了奥斯卡最佳外语片提名。25年后再回头看，它们留下的影响，不只是几部电影，而是让更多人看到印度电影可以讲更杂、更沉的故事。"
+      "title": "内森·菲利安透露《萤火虫》动画重启仍在推进",
+      "source_url": "https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/",
+      "text": "你可能还记得那部只播了一季就被砍的科幻剧《萤火虫》，现在它的动画版可能真的要来了。主演内森·菲利安最近在播客里说，这个项目还在推进，虽然进展慢，但“得到的肯定比否定多”。具体来说，动画版由菲利安的制作公司Collision33和20世纪电视动画部门合作开发，很多原剧演员预计会回归。这里给不太熟悉的朋友补一下背景：《萤火虫》2002年播出，只有一季，2005年用电影《冲出宁静号》收了尾，后来慢慢积累了一批忠实粉丝，成了 cult 经典。动画版的故事设定在原剧和电影之间，原创作者乔斯·韦登不参与，但已经给了祝福。对粉丝来说，这算是个好消息，但进度慢也意味着还得再等等。"
     },
     {
       "type": "story",
       "article_index": 11,
       "category": "娱乐文化",
-      "title": "灵魂列车音乐奖停办三年后回归 首次在CBS播出",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/watch-soul-train-awards-2026-free-bet-cbs-live-stream-1236764242/",
-      "text": "停了三年的灵魂列车音乐奖，今年回来了，而且第一次在CBS播出。2026年的颁奖礼在11月27日播出，由安东尼·安德森主持，同时向弗雷迪·杰克逊和多莉·帕顿致敬。这个奖是美国历史很长的黑人音乐奖项，名字来自长寿电视节目《灵魂列车》，主要表彰灵魂乐、R&B和嘻哈音乐。它上一次出现在电视上还是2023年，之后停了三年。这次回归，除了BET和CBS，还在BET Her、MTV2、VH1和Logo同步播出，观众也能通过DirecTV、Philo、Fubo、Sling、Hulu + Live TV以及Paramount+ Premium等平台看。简单说，从有线频道走到CBS，说明它想扩大主流受众。对喜欢这类音乐的人来说，奖项恢复是好事；对行业来说，这也是一次把黑人音乐重新推回大众视野的尝试。"
+      "title": "儿童节目主持人瑞秋女士因爆粗口支持巴勒斯坦引争议",
+      "source_url": "https://deadline.com/2026/11/ms-rachel-not-sorry-saying-fck-stop-killing-kids-1237234735/",
+      "text": "以幼儿教育视频出名的“瑞秋女士”最近惹上了争议。她在播客里爆了粗口，并表态支持巴勒斯坦，之后面对批评坚持立场，说儿童的生命比措辞更重要。事情闹大后，有人发起请愿，要求Netflix下架她的内容，并终止她的玩具授权合作，签名已经超过3.5万。瑞秋女士本名瑞秋·阿库索，平时教小朋友唱歌、说话，很受欢迎。这次她公开批评加沙局势，还呼吁有平台的名人发声，结果引发反弹。请愿针对的是她“自由巴勒斯坦”的立场。这件事也说明，娱乐人物一旦政治表态，商业和舆论上的反应可能来得很快。"
     },
     {
       "type": "story",
       "article_index": 12,
       "category": "娱乐文化",
-      "title": "《挑战》前选手达克沃斯死因公布 为高血压性心血管病",
-      "source_url": "https://deadline.com/2026/11/tyler-duckworth-cause-of-death-the-challenge-mtv-1237234390/",
-      "text": "MTV真人秀《挑战》的前选手泰勒·达克沃斯，死因现在公布了。北达科他州法医办公室确认，他死于高血压性心血管病，死亡方式是自然死亡。事情发生在2026年8月11日，他被发现在浴室里没有反应，之后被确认死亡。达克沃斯参加过《真实世界：基韦斯特》，后来又上了六季《挑战》，并且两次夺冠。去世前两周，他还出现在明尼阿波利斯的粉丝活动上。这里说的高血压性心血管病，是指长期血压控制不好，慢慢引起心脏和血管的疾病。对听众来说，这条新闻的重点不只是死因公布，也提醒大家，高血压这类慢性问题平时不显眼，但可能带来严重后果。达克沃斯在真人秀圈子里有不少观众，他的离开也让粉丝重新关注选手在高强度节目之外的健康状况。"
+      "title": "汤浅政明新片《雏菊的人生》暂定2027年5月至6月日本上映",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-features/anime-legend-masaaki-yuasa-1236764367/",
+      "text": "日本动画导演汤浅政明有新片了。他告诉《好莱坞报道者》，新工作室ame pippin的首部动画长片《雏菊的人生》暂定2027年5月到6月在日本广泛上映。片子改编自吉本芭娜娜2000年的小说，讲一个年轻女性通过记忆面对母亲和童年好友之死带来的失去与悲伤。汤浅政明之前执导过《心理游戏》《春宵苦短，少女前进吧！》等作品，2020年离开Science SARU后休整了一阵。这次改编，他把原著里成年雏菊回顾一生的结构改成了按时间顺序讲，从童年到成年，但结局不变。角色设计是村上泉，美术设计是久保友孝。对喜欢他风格的观众来说，2027年虽然还有点远，但至少有了盼头。"
     },
     {
       "type": "story",
       "article_index": 13,
       "category": "娱乐文化",
-      "title": "《波西·杰克逊》第三季开播 主演谈灰瞳设定",
-      "source_url": "https://variety.com/2026/tv/news/percy-jackson-season-3-gray-contacts-finale-1236958463/",
-      "text": "Disney+的《波西·杰克逊与奥林匹斯众神》第三季正在播，第三集已经上线。主演莉亚·萨瓦·杰弗里斯提到一个细节：角色承担天空重压的时候，眼睛会变成灰色雾霭。这个视觉设定是她本人向编剧提出来的，制作方也采纳了。第三季改编自原著《泰坦的诅咒》，这是这个故事第一次被拍成真人影视。前两季主要讲主角三人组一起冒险，到了第三季，安娜贝丝被蝎尾狮掳走，和珀西分开，叙事结构也跟着变了。杰弗里斯还说，她出生晚于原著2005年出版，所以演出时既要照顾老读者，也要让新观众看懂。对观众来说，这些背景能帮助理解为什么第三季的人物关系和前两季不太一样。灰眼睛这个细节，也说明改编不只是在搬剧情，还在用视觉语言补足角色的处境。"
+      "title": "罗伯·劳称《新罕布什尔旅馆》导演鼓励演员互生关系",
+      "source_url": "https://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054/",
+      "text": "演员罗伯·劳在Netflix纪录片《局外人》里爆了个料。他说1984年拍电影《新罕布什尔旅馆》时，导演托尼·理查森曾鼓励演员彼此发生性关系，理由是“角色就是这样”。那部片的演员还包括娜塔莎·金斯基、朱迪·福斯特等。罗伯·劳是凭《局外人》走红后出演这部电影的，他在纪录片里回顾这段经历，还说当时自己正和梅丽莎·吉尔伯特交往。需要说明的是，这些说法目前只是罗伯·劳的个人陈述，导演理查森1991年已经去世，没法回应。这件事也让人再次关注起片场权力关系的话题。"
     },
     {
       "type": "story",
       "article_index": 14,
       "category": "娱乐文化",
-      "title": "布沙雷布新片《雷加内》定档2027年4月开机",
-      "source_url": "https://variety.com/2026/film/global/rachid-bouchareb-reggane-1236959750/",
-      "text": "三度获奥斯卡提名的导演拉希德·布沙雷布，新片《雷加内》有了时间表，计划2027年4月开机。影片背景设在1960年，也就是阿尔及利亚独立前两年，讲一名阿尔及利亚牧羊人被法军征用后，困在军事基地里的故事。剧组会在撒哈拉沙漠多地取景，重建法军基地，还要招募大约2000名群众演员，部分拍摄地距离首都阿尔及尔超过1200英里。这部片子目前由阿尔及利亚文化部和阿尔及利亚电影发展中心等阿方伙伴全额出资，美国的Cohen Media Group和日本的Kingyo Films参与联合制作。布沙雷布还有一部配套纪录短片《回旋镖原子》，回顾1960年法国在阿尔及利亚首次核试验，已经在多哈电影节展映，也曾由联合国训练研究所在广岛推介。对观众来说，这不只是一部新片的消息，也说明阿尔及利亚正在用电影重新讲述那段殖民历史。"
+      "title": "尼日利亚版《达洛维夫人》改编电影《克拉丽莎》12月11日北美上映",
+      "source_url": "https://variety.com/2026/film/global/clarissa-sophie-okonedo-neon-lagos-mrs-dalloway-1236959943/",
+      "text": "有一部尼日利亚版的《达洛维夫人》要上映了。电影叫《克拉丽莎》，由尼日利亚导演组合丘科和阿里·埃西里执导，索菲·奥克妮多主演。它把伍尔夫小说的故事搬到了现代拉各斯，讲一位社交女性在家筹备派对时，和昔日密友意外重逢。片子先在戛纳电影节导演双周单元首映，之后去了多伦多和纽约电影节，本周在马拉喀什电影节地平线单元放映，12月11日由Neon在北美院线上映。演员还包括大卫·奥伊罗、英迪娅·阿马泰菲奥等，选角导演是妮娜·戈尔德。导演说，希望这部电影能成为尼日利亚本土和海外侨民之间的桥梁，主人公受传统和社会束缚的处境，应该能引起不同文化的共鸣。"
     },
     {
       "type": "story",
       "article_index": 15,
       "category": "消费科技",
-      "title": "智利对苹果提起反垄断诉讼 寻求8000万美元罚款",
-      "source_url": "https://www.ithome.com/1/033/783.htm",
-      "text": "智利对苹果提起了反垄断诉讼，还要求罚苹果8000万美元。这事是智利国家竞争管理局在11月27日做的，他们指控苹果至少从2019年起，就不让iPhone用户从App Store以外的地方装应用，也不让用第三方应用商店。 这里说的侧载，就是用户不经过官方应用商店，自己从网页或其他渠道安装软件。智利方面认为，苹果把App Store变成了下载应用的唯一渠道，还强制开发者用苹果自己的应用内购买系统，并且限制开发者引导用户去别的支付方式。结果就是消费者体验变差，苹果赚到了超出正常水平的利润。 他们请求竞争法庭认定苹果违法，除了罚款，还要求苹果开放iPhone侧载、第三方应用商店和外部支付渠道。起诉书里还引用了巴西、欧盟、澳大利亚、日本和美国的监管与司法先例，认为苹果说的隐私和安全目标，其实可以用限制更小的办法实现。"
+      "title": "专家称AI实验室或握有加密学“重磅”突破",
+      "source_url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "text": "最近有专家提出一个挺吓人的可能性：AI公司可能已经掌握了跟加密技术有关的“重磅”数学突破，只是还没公开。理论计算机科学家Scott Aaronson说，有“充分佐证的传闻”显示，强大的AI模型在几十年没解开的数学问题上取得了进展。不过，目前还没有企业正式公布相关发现。 这事为什么值得关注？因为加密技术保护着我们每天的秘密通信，比如银行交易、外交电报和私人邮件。如果AI真的找到了破解某些加密算法的捷径，这些通信就可能变得更容易被解密。反过来，如果AI证明某类捷径根本不存在，那相关加密反而可能比我们预想的更安全。 背景是，近几周前沿AI公司公布了一系列数学进展，大多很抽象，但部分专家认为，这显示AI已经能攻克此前预计长期无解的难题。英国央行行长Andrew Bailey之前就表达过担忧，说OpenAI、Anthropic这些公司应该谨慎向公众发布新模型。"
     },
     {
       "type": "story",
       "article_index": 16,
       "category": "消费科技",
-      "title": "香港八达通遭网络攻击 7500名客户及2.2万商户资料受影响",
-      "source_url": "https://www.ithome.com/1/033/773.htm",
-      "text": "香港八达通卡有限公司在11月27日早上发现系统遭到网络攻击，随即采取措施控制。这次事件涉及大约7500名客户和2.2万名商户的资料。客户方面，泄露的信息包括姓名和相片，部分还涉及自动增值服务的银行编号和金额，但不包含信用卡或银行账户资料。商户方面，受影响的是联系人姓名、职位、电邮和电话。八达通表示，主要服务运作如常，目前没有发现客户因此蒙受财务损失。 八达通是香港常用的电子储值支付工具，很多人用它搭地铁、巴士，也在便利店和餐厅付款。这次攻击发生后，八达通已经向警方报案，并通报了香港个人资料私隐专员公署和运输及物流局。受影响客户会通过电邮或短信收到直接通知。 对普通用户来说，需要留意的是，虽然这次泄露不涉及信用卡或银行账户，但姓名、相片和部分自动增值信息仍可能被用于诈骗或身份冒用。八达通提醒，受预防措施影响，少数功能可能暂时无法使用。"
+      "title": "OpenAI反诉苹果 指其不当施压供应商",
+      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "text": "苹果和OpenAI这对曾经的合作伙伴，现在彻底闹掰了。今年夏天苹果起诉OpenAI窃取商业秘密，最近OpenAI提起反诉，说苹果在它筹备进入硬件市场时“非法施压供应商不与OpenAI合作”，还用宽泛的雇佣限制阻碍它招募工程师。苹果的回应很直接，说这反诉是“转移视线的明显尝试”，并称法院已经命令OpenAI停止使用苹果机密信息。 来龙去脉是这样的：苹果之前指控包括首席硬件官Tang Tan在内的OpenAI高管，要求求职者带着苹果硬件组件来面试，还指导他们规避安全程序。OpenAI则表示，对其他公司的商业秘密没兴趣。两家公司在2024年还合作过，把ChatGPT整合进苹果Siri，如今对簿公堂，关系明显恶化了。 这件事的影响在于，它不只是两家公司的纠纷，还关系到AI公司能不能顺利进入硬件领域。"
     },
     {
       "type": "story",
       "article_index": 17,
       "category": "消费科技",
-      "title": "英国就业和养老金部发生网络安全事件 系统紧急暂停",
-      "source_url": "https://www.ithome.com/1/033/779.htm",
-      "text": "英国就业和养老金部这两天出了个网络安全事件，系统被紧急暂停了。这个部门管着全英国数千万人的福利金和养老金发放，所以一听系统停了，很多人第一反应就是：钱还能不能按时到账？部门给出的说法是，暂停系统是出于防范风险，系统中断不会影响款项发放。就业和养老金大臣帕特·麦克法登也证实，暂停系统运行是因为发生了一起严重事件。 那这到底是不是被黑客攻击了？目前还没有定论。英国首相发言人凯特·西蒙斯说，尚无证据表明这次系统中断是恶意攻击所致。该部门正和国家网络安全中心以及政府网络安全协调中心合作调查。换句话说，原因还在查，不能急着下结论。 不过这件事已经引起了议会方面的关注。英国议会科学、创新和技术委员会主席奇·翁乌拉认为，这事应该给政府敲响警钟，推动弥补数字基础设施的短板。"
+      "title": "报道称伊朗在对美军事行动中使用星链",
+      "source_url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "text": "最近《华盛顿邮报》报道了一份机密报告，内容挺让人意外的：在美国打击伊朗传统通信系统后，伊朗把SpaceX的星链（Starlink）当成了替代通信方式，还用它来指挥攻击无人机。报道说，3月1日伊朗无人机袭击了科威特Port Shuaiba的一处军事设施，造成6名美军死亡。不过五角大楼发言人说，他们“不知道存在”这份报告。 来龙去脉是，报道还提到SpaceX首席执行官马斯克在3月得知伊朗军方使用星链后十分愤怒，并且对美军使用更便宜的军用版Starshield执行无人机任务感到不满。之后SpaceX收紧了星链销售限制，暂停了间接经销商计划。 这件事的影响在于，星链原本是民用卫星互联网服务，现在被指用于军事指挥，这可能会引发关于技术出口管制和商业公司责任的讨论。"
     },
     {
       "type": "story",
       "article_index": 18,
       "category": "消费科技",
-      "title": "SpaceX有意收购Anterix 900MHz频谱 拓展卫星直连手机业务",
-      "source_url": "https://www.ithome.com/1/033/776.htm",
-      "text": "SpaceX 可能又要买频谱了，这次盯上的是 Anterix 手里的 900MHz 频段。彭博社报道说，这家美国无线频谱公司正在考虑大规模出售资产，SpaceX 已经表达了兴趣。Anterix 持有的频谱覆盖美国本土 48 个州，再加上夏威夷、阿拉斯加和波多黎各，主要落在 896 到 901MHz 和 935 到 940MHz 这两段，目前大约 85% 还没投入使用。公司企业发展负责人说，如果找到合适买家，剩余频谱的价值可能达到现在的三倍。 要理解这笔潜在交易，得先知道频谱是什么。简单说，它就是无线通信的“路权”，谁拿到许可，谁就能在特定频段上发信号。SpaceX 正在拓展卫星直连终端业务，也就是让普通手机直接连卫星。"
+      "title": "迪士尼推出Infinity Vision影院认证 对标IMAX",
+      "source_url": "https://www.engadget.com/2326046/infinity-vision-vs-imax-whats-the-difference-comparison/",
+      "text": "迪士尼最近推出了一项叫Infinity Vision的影院认证，漫威用它来宣传《复仇者联盟：末日》。但要注意，它并不是IMAX那样的摄影机或放映技术，而是迪士尼自己设定的影厅标准。认证要求银幕至少45英尺宽，配备类似杜比全景声或7.1声道音响，2D亮度不低于14英尺朗伯。 来龙去脉是，IMAX是高端巨幕格式的代表，部分影片从70mm摄影机拍摄到专用放映机全流程适配；而Infinity Vision只是对达标影厅的事后认证，多数现代影厅本来就接近它的门槛。外界分析认为，这可能和《沙丘3》提前锁定IMAX档期有关，迪士尼希望自家大片在高端放映竞争中不被边缘化。 影响方面，对观众来说，看到Infinity Vision认证，意味着影厅在银幕大小、音响和亮度上达到了一定标准，但体验可能和IMAX不完全一样。"
     },
     {
       "type": "story",
       "article_index": 19,
       "category": "消费科技",
-      "title": "洛杉矶学区屏蔽谷歌AI搜索概览功能",
-      "source_url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
-      "text": "洛杉矶联合学区最近做了一件事，可能很多家长会关心：他们在校园设备上把谷歌搜索里的AI概览功能给停了。这个学区不小，大约有50万名学生。学区说这是临时措施，目的是让学生用到适龄且安全的内容。 先解释一下AI概览是什么。就是你在谷歌搜索时，结果最上面会出现一段由人工智能生成的摘要，直接回答你的问题。谷歌之前说过，搜索和AI已经深度整合，没法单独拆开。但洛杉矶学区还是动手切断了。 这件事的关键在于，这是大型学区第一次实际停用谷歌的AI搜索功能。谷歌教育业务负责人回应说，屏蔽AI会导致学生用不了搜索。与此同时，纽约、洛杉矶、芝加哥等城市也在考虑更换搜索引擎。 对普通家庭来说，影响很直接：孩子在校园设备上搜索时，不会再看到AI生成的摘要，只能看到传统搜索结果。学区能不能长期这么做，谷歌会不会调整，目前还不确定。但至少现在，洛杉矶的50万学生先体验到了这个变化。"
+      "title": "三星SmartTag3追踪距离提升 但非GPS定位器",
+      "source_url": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
+      "text": "三星发布了第三代Galaxy SmartTag蓝牙追踪器，叫SmartTag3。它最大的改进是探测距离，三星说大约是前代的三倍，近距离指南针视图可以在约200英尺内提供距离和方向指引。但要注意，它并不是GPS追踪器，超出蓝牙范围后，得依靠附近加入Galaxy Find网络的设备来回传位置。 来龙去脉是，三星称Galaxy Find网络覆盖全球超过9亿台Galaxy设备，设备越多，定位更新越快；但在三星手机较少的地区，更新可能会滞后。另外，SmartTag3单颗纽扣电池续航最长550天，不过它取消了内置钥匙孔，需要另购保护套，实际成本就上升了。 影响方面，如果你用三星手机，并且经常在人多的地方找东西，SmartTag3的远距离探测和指南针视图会挺方便。但如果你需要真正的GPS追踪，或者不想额外买保护套，那可能得考虑一下。"
     },
     {
       "type": "story",
       "article_index": 20,
       "category": "Apple",
-      "title": "智利对苹果提起反垄断诉讼 寻求8000万美元罚款",
-      "source_url": "https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile/",
-      "text": "智利对苹果提起了反垄断诉讼，要罚苹果8000万美元。智利国家经济检察院指控苹果滥用iOS应用分发和应用内购买市场的主导地位。具体来说，苹果禁止侧载和第三方应用商店，强制开发者使用它的应用内购买系统，还限制开发者告诉用户其他支付方式。检察院在50页的诉状里引用了巴西、欧盟数字市场法、澳大利亚Epic诉苹果案以及日本等地的监管和司法先例，认为苹果的这些限制具有反竞争性，而且苹果说的隐私和安全目标，其实可以通过限制更少的方式实现。除了罚款，检察院还请求法院命令苹果修改App Store政策，善意落实整改措施，并承担诉讼费用。这对智利用户和开发者来说，意味着如果诉讼成功，未来可能有机会用上第三方应用商店或者别的支付方式，苹果的抽成模式也会受到挑战。"
+      "title": "OpenAI反诉苹果 指其窃取商业机密并施压供应商",
+      "source_url": "https://appleinsider.com/articles/26/11/27/openai-counter-sues-apple-over-trade-secret-theft?utm_source=rss",
+      "text": "苹果和OpenAI的商业机密纠纷又升级了。OpenAI现在反过来起诉苹果，说苹果自己也窃取商业机密，还对同时跟两家公司合作的供应商施压。事情的起点是苹果先起诉OpenAI，称有前苹果员工离职时带走了商业机密。OpenAI这次反诉，把矛头指向苹果对供应商的影响力，涉及两家公司共同的供应链伙伴。简单说，商业机密就是公司内部不公开的技术和经营信息，员工离职带走这类信息，通常就是这类诉讼的核心。这起纠纷的影响在于，两家公司本来在供应链上有交集，供应商夹在中间会很难做。目前这还只是诉讼层面的指控，双方的说法都还没有经过法院认定。"
     },
     {
       "type": "story",
       "article_index": 21,
       "category": "Apple",
-      "title": "OpenAI反诉苹果 指控窃取商业秘密并施压供应商",
-      "source_url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
-      "text": "OpenAI在加州法院对苹果提起了反诉，指控苹果窃取商业秘密，还胁迫和威胁与OpenAI合作的硬件供应商，说苹果这是不择手段进行不公平竞争。这起反诉让双方从今年7月苹果起诉OpenAI以来的法律争端进一步升级。苹果回应说，OpenAI的反诉是明显试图转移对苹果诉讼实质的注意力。苹果原来的起诉把OpenAI、io Products以及两名前苹果员工Chang Liu和Tang Tan列为被告，指控他们把机密工程信息和硬件开发细节带到了OpenAI的消费设备项目里。OpenAI之前还说过，一名返回苹果的员工把超过100份未发布的硬件机密文件发送到了个人账户，但苹果表示调查没有发现OpenAI的机密信息。苹果已经申请了初步禁令，并在证据开示中获得了扩大查阅权。这场纠纷的核心是双方在硬件合作中的商业秘密归属，结果可能影响未来AI硬件领域的竞争格局。"
+      "title": "苹果调整iPhone Duo屏幕开裂处理：优先维修而非整机更换",
+      "source_url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/",
+      "text": "iPhone Duo内屏开裂，苹果的处理方式变了。以前遇到这个问题，苹果直接给用户整机更换，现在改成先尝试维修。Apple Store和授权服务商已经可以订购iPhone Duo的零件，维修会涉及更换内屏、含铰链的内屏组件，还有两块电池。这其实是苹果在维修零件到位之后，停止默认整机更换的标准流程。对用户来说，影响主要在维修方式和时间上。如果你有AppleCare+，还是可以通过Express Replacement Service付费换机，美国定价99美元，按意外损坏计算。也就是说，想直接换新机仍然有渠道，只是要付费，走维修则要看具体损坏情况。"
     },
     {
       "type": "story",
       "article_index": 22,
       "category": "Apple",
-      "title": "双11中国智能手机销量苹果居首 前十机型占六席",
-      "source_url": "https://9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day/",
-      "text": "今年双11期间，苹果在中国智能手机市场销量还是排第一。Counterpoint Research的报告显示，虽然iPhone销量同比下降了8%，但市场整体降幅是17%，苹果的表现明显好于大盘。在畅销机型前十名里，苹果占了六个席位，而且包揽了前五名，iPhone 18 Pro Max排名第一，10月23日才开售的iPhone Duo排在第九。报告说，智能手机价格上涨和促销折扣有限拖累了整体需求。华为是唯一实现增长的主要厂商，同比增长29%，主要靠Enjoy 90 Pro Max和Pura X View带动，其中Enjoy 90 Pro Max是唯一进入前十的华为机型，排名第六。这说明在整体市场疲软的情况下，苹果的品牌号召力仍然很强，但华为的回升势头也值得关注。"
+      "title": "宝马重申不支持CarPlay Ultra：要保留用户数据",
+      "source_url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
+      "text": "宝马明确表示，不打算采用苹果的CarPlay Ultra。宝马数字技术经理Claudia Maier给出的理由是，希望把用户数据保留在内部，以确保安全。不过她也确认，宝马不会像通用汽车那样，放弃基础CarPlay和Android Auto支持。这里解释一下，CarPlay Ultra是苹果更深度接管车载屏幕和功能的版本，跟普通CarPlay不是一回事。目前它只搭载在阿斯顿·马丁车型上，苹果还没有公布其他车企的上车时间。宝马此前就说过这个平台不太令人兴奋，这次是把立场进一步说清楚了。对宝马车主来说，基础CarPlay还能继续用，但短期内看不到Ultra版本。"
     },
     {
       "type": "story",
       "article_index": 23,
       "category": "Apple",
-      "title": "iPhone 18与iPhone Air 2预计2027年初发布",
-      "source_url": "https://www.macrumors.com/2026/11/27/the-macrumors-show-iphone-air-2-and-18/",
-      "text": "据The MacRumors Show节目汇总，苹果预计在2027年2月或3月推出iPhone 18和iPhone 18e，iPhone Air 2可能稍晚跟进。这样一来，苹果就完成了秋季Pro系列和Duo之后的拆分发布周期。另外据AppleInsider报道，iPhone 18和18e会在2027年1月开始量产，比原定的10月计划推迟了几个月，但仍赶得上春季发布窗口。传闻说，iPhone Air 2会新增4800万像素超广角镜头、大约3500mAh电池、A20 Pro芯片和均热板散热；iPhone 18可能搭载A20芯片、C2调制解调器并增加内存。两款A20系列芯片预计采用2纳米制程。对消费者来说，这意味着明年春季会有新机可选，但秋季旗舰和春季机型的定位差异会更明显。"
+      "title": "Telegram向旧版iOS用户发安全警告 称iPhone遭大规模攻击",
+      "source_url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
+      "text": "Telegram向运行旧版iOS的用户发出安全提醒，敦促他们更新系统。创始人Pavel Durov说，iPhone用户正遭到大规模攻击，仅打开网站就可能被入侵。不过他没有说明攻击的性质，也没有点出具体漏洞。背景是，苹果今年已经在13个不同日期发布带安全公告的iOS更新，2025年同期是12次，2024年是9次。这些更新修复的iPhone漏洞达到707个，2025年全年是334个，2024年是302个。苹果6月确认，因为AI黑客工具能力增强，公司加快了安全修复的推送。需要说明的是，苹果没有表示这些漏洞曾被实际利用。对普通用户来说，最直接的动作就是检查系统版本，尽快更新。"
     },
     {
       "type": "story",
       "article_index": 24,
       "category": "Apple",
-      "title": "MacWhisper 16支持跨录音识别说话人声音",
-      "source_url": "https://9to5mac.com/2026/11/27/macwhisper-now-remembers-speakers-voices-across-recordings/",
-      "text": "开发者Jordi Bruin发布了转录应用MacWhisper 16更新，新增了一个很实用的功能：根据以往转录记录中的声音自动识别说话人。应用会为你之前标注过的说话人建立声纹，处理新录音时作为参照，匹配置信度足够时就自动标注姓名，否则会请你确认。所有声纹处理与存储都在设备本地完成，不上传云端。这个功能也适用于已有的转录记录，设置里新增了语音识别板块，你可以生成声纹、清除某个说话人的存储语音数据，或者直接关闭功能。实时会议转录同样支持，但自动姓名标注是在会议结束后进行的。要用这个功能，需要MacWhisper Pro授权、Apple silicon Mac，并开启带说话人检测的本地转录。对于经常整理会议记录或采访录音的人来说，这能省去不少手动标注的麻烦。"
+      "title": "苹果macOS 27.2修复Rosetta升级被移除问题",
+      "source_url": "https://9to5mac.com/2026/11/28/apple-quietly-fixes-the-rosetta-problem-it-created-in-golden-gate/",
+      "text": "苹果在macOS 27.2里修复了一个升级问题：升到macOS 27时，Rosetta不会再被移除。此前的情况是，升级后Rosetta会消失，导致部分Intel应用无法启动。这里解释一下，Rosetta是苹果让Intel架构应用在自研芯片Mac上运行的工具。之前文档说它在macOS 27期间继续作为通用兼容工具，但升级后不会自动恢复。这个问题曾让企业IT收到大量工单，用户启动Intel应用时会收到提示，要求重新安装Rosetta，部分企业工具和代理程序则直接打不开。苹果计划从macOS 28起，把Rosetta缩减为面向旧游戏和工具的有限子集。同一版本还调整了Platform SSO的登录体验、HTTP标头传递和密码同步。"
     },
     {
       "type": "closing",
@@ -216,158 +216,158 @@
   ],
   "sources": [
     {
-      "title": "国常会部署资本市场改革与安全生产治理",
-      "url": "https://tv.cctv.com/2026/11/27/VIDEQ6oiWZqeXBfAiprXg8FS261127.shtml",
+      "title": "2027年度国考开考 345万人过审报录比97:1",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "大额存单认购门槛减半 个人降至10万元",
-      "url": "https://finance.caixin.com/2026-11-27/102509400.html",
+      "title": "广电新规实施 运营商IPTV开机广告被禁",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34584706",
       "category": "国内新闻"
     },
     {
-      "title": "河长制推行十年 全国地表水优良断面达91.4%",
-      "url": "https://tv.cctv.com/2026/11/27/VIDEtCWSnV7DFSFM3ZqtIl64261127.shtml",
+      "title": "神舟二十三号完成在轨交接 巴基斯坦航天员将乘该飞船返航",
+      "url": "https://www.zaobao.com.sg/news/china/story20261129-10074139",
       "category": "国内新闻"
     },
     {
-      "title": "国家医保局上线连续用药管理与药品比价功能",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739098.shtml",
+      "title": "水利部：强化防范应对极端性水旱灾害",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739463.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "太空数据中心在轨技术试验平台上线运行",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-27/10739083.shtml",
+      "title": "快递员牵扯8家公司 法院穿透认定用工关系",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34586325",
       "category": "国内新闻"
     },
     {
-      "title": "标普将法国主权信用展望下调至“负面”",
-      "url": "https://www.france24.com/en/france/20261127-s-p-revises-france-s-outlook-from-stable-to-negative",
+      "title": "乌克兰限制媒体报道俄军打击关键基础设施后果",
+      "url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
       "category": "国际政治"
     },
     {
-      "title": "普京主持新型核潜艇入列 称将再添五艘",
-      "url": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss",
+      "title": "八国敦促巴勒斯坦权力机构2027年初举行选举",
+      "url": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027",
       "category": "国际政治"
     },
     {
-      "title": "德国联邦议院通过2027年预算 支出5560亿欧元",
-      "url": "https://www.dw.com/en/germany-news-lawmakers-approve-debt-laden-2027-budget/live-80071074?maca=en-rss-en-all-1573-rdf",
+      "title": "英国就业与养老金部确认遭网络攻击",
+      "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
       "category": "国际政治"
     },
     {
-      "title": "近29万加拿大人联署要求驱逐美国大使",
-      "url": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
+      "title": "阿富汗库纳尔省学校附近爆炸致至少10名学生死亡",
+      "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
       "category": "国际政治"
     },
     {
-      "title": "肯尼亚邪教头目因123名信徒饿死被判过失杀人",
-      "url": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
+      "title": "希腊两岛48小时接收约千名移民 2人死亡",
+      "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "《印度往事》等三部印度电影25周年 IFFI主创回顾",
-      "url": "https://variety.com/2026/film/festivals/farhan-akhtar-ashutosh-gowariker-madhur-bhandarkar-iffi-goa-1236959836/",
+      "title": "内森·菲利安透露《萤火虫》动画重启仍在推进",
+      "url": "https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/",
       "category": "娱乐文化"
     },
     {
-      "title": "灵魂列车音乐奖停办三年后回归 首次在CBS播出",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-soul-train-awards-2026-free-bet-cbs-live-stream-1236764242/",
+      "title": "儿童节目主持人瑞秋女士因爆粗口支持巴勒斯坦引争议",
+      "url": "https://deadline.com/2026/11/ms-rachel-not-sorry-saying-fck-stop-killing-kids-1237234735/",
       "category": "娱乐文化"
     },
     {
-      "title": "《挑战》前选手达克沃斯死因公布 为高血压性心血管病",
-      "url": "https://deadline.com/2026/11/tyler-duckworth-cause-of-death-the-challenge-mtv-1237234390/",
+      "title": "汤浅政明新片《雏菊的人生》暂定2027年5月至6月日本上映",
+      "url": "https://www.hollywoodreporter.com/movies/movie-features/anime-legend-masaaki-yuasa-1236764367/",
       "category": "娱乐文化"
     },
     {
-      "title": "《波西·杰克逊》第三季开播 主演谈灰瞳设定",
-      "url": "https://variety.com/2026/tv/news/percy-jackson-season-3-gray-contacts-finale-1236958463/",
+      "title": "罗伯·劳称《新罕布什尔旅馆》导演鼓励演员互生关系",
+      "url": "https://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054/",
       "category": "娱乐文化"
     },
     {
-      "title": "布沙雷布新片《雷加内》定档2027年4月开机",
-      "url": "https://variety.com/2026/film/global/rachid-bouchareb-reggane-1236959750/",
+      "title": "尼日利亚版《达洛维夫人》改编电影《克拉丽莎》12月11日北美上映",
+      "url": "https://variety.com/2026/film/global/clarissa-sophie-okonedo-neon-lagos-mrs-dalloway-1236959943/",
       "category": "娱乐文化"
     },
     {
-      "title": "智利对苹果提起反垄断诉讼 寻求8000万美元罚款",
-      "url": "https://www.ithome.com/1/033/783.htm",
+      "title": "专家称AI实验室或握有加密学“重磅”突破",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
       "category": "消费科技"
     },
     {
-      "title": "香港八达通遭网络攻击 7500名客户及2.2万商户资料受影响",
-      "url": "https://www.ithome.com/1/033/773.htm",
+      "title": "OpenAI反诉苹果 指其不当施压供应商",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "category": "消费科技"
     },
     {
-      "title": "英国就业和养老金部发生网络安全事件 系统紧急暂停",
-      "url": "https://www.ithome.com/1/033/779.htm",
+      "title": "报道称伊朗在对美军事行动中使用星链",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
       "category": "消费科技"
     },
     {
-      "title": "SpaceX有意收购Anterix 900MHz频谱 拓展卫星直连手机业务",
-      "url": "https://www.ithome.com/1/033/776.htm",
+      "title": "迪士尼推出Infinity Vision影院认证 对标IMAX",
+      "url": "https://www.engadget.com/2326046/infinity-vision-vs-imax-whats-the-difference-comparison/",
       "category": "消费科技"
     },
     {
-      "title": "洛杉矶学区屏蔽谷歌AI搜索概览功能",
-      "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
+      "title": "三星SmartTag3追踪距离提升 但非GPS定位器",
+      "url": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
       "category": "消费科技"
     },
     {
-      "title": "智利对苹果提起反垄断诉讼 寻求8000万美元罚款",
-      "url": "https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile/",
+      "title": "OpenAI反诉苹果 指其窃取商业机密并施压供应商",
+      "url": "https://appleinsider.com/articles/26/11/27/openai-counter-sues-apple-over-trade-secret-theft?utm_source=rss",
       "category": "Apple"
     },
     {
-      "title": "OpenAI反诉苹果 指控窃取商业秘密并施压供应商",
-      "url": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
+      "title": "苹果调整iPhone Duo屏幕开裂处理：优先维修而非整机更换",
+      "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/",
       "category": "Apple"
     },
     {
-      "title": "双11中国智能手机销量苹果居首 前十机型占六席",
-      "url": "https://9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day/",
+      "title": "宝马重申不支持CarPlay Ultra：要保留用户数据",
+      "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
       "category": "Apple"
     },
     {
-      "title": "iPhone 18与iPhone Air 2预计2027年初发布",
-      "url": "https://www.macrumors.com/2026/11/27/the-macrumors-show-iphone-air-2-and-18/",
+      "title": "Telegram向旧版iOS用户发安全警告 称iPhone遭大规模攻击",
+      "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
       "category": "Apple"
     },
     {
-      "title": "MacWhisper 16支持跨录音识别说话人声音",
-      "url": "https://9to5mac.com/2026/11/27/macwhisper-now-remembers-speakers-voices-across-recordings/",
+      "title": "苹果macOS 27.2修复Rosetta升级被移除问题",
+      "url": "https://9to5mac.com/2026/11/28/apple-quietly-fixes-the-rosetta-problem-it-created-in-golden-gate/",
       "category": "Apple"
     }
   ],
-  "audio_url": "podcast/60ec1ec0045d0c03.mp3",
+  "audio_url": "podcast/f714c4c0b7e12ca1.mp3",
   "article_audio": {
-    "0": "podcast/60ec1ec0045d0c03/article-01.mp3",
-    "1": "podcast/60ec1ec0045d0c03/article-02.mp3",
-    "2": "podcast/60ec1ec0045d0c03/article-03.mp3",
-    "3": "podcast/60ec1ec0045d0c03/article-04.mp3",
-    "4": "podcast/60ec1ec0045d0c03/article-05.mp3",
-    "5": "podcast/60ec1ec0045d0c03/article-06.mp3",
-    "6": "podcast/60ec1ec0045d0c03/article-07.mp3",
-    "7": "podcast/60ec1ec0045d0c03/article-08.mp3",
-    "8": "podcast/60ec1ec0045d0c03/article-09.mp3",
-    "9": "podcast/60ec1ec0045d0c03/article-10.mp3",
-    "10": "podcast/60ec1ec0045d0c03/article-11.mp3",
-    "11": "podcast/60ec1ec0045d0c03/article-12.mp3",
-    "12": "podcast/60ec1ec0045d0c03/article-13.mp3",
-    "13": "podcast/60ec1ec0045d0c03/article-14.mp3",
-    "14": "podcast/60ec1ec0045d0c03/article-15.mp3",
-    "15": "podcast/60ec1ec0045d0c03/article-16.mp3",
-    "16": "podcast/60ec1ec0045d0c03/article-17.mp3",
-    "17": "podcast/60ec1ec0045d0c03/article-18.mp3",
-    "18": "podcast/60ec1ec0045d0c03/article-19.mp3",
-    "19": "podcast/60ec1ec0045d0c03/article-20.mp3",
-    "20": "podcast/60ec1ec0045d0c03/article-21.mp3",
-    "21": "podcast/60ec1ec0045d0c03/article-22.mp3",
-    "22": "podcast/60ec1ec0045d0c03/article-23.mp3",
-    "23": "podcast/60ec1ec0045d0c03/article-24.mp3",
-    "24": "podcast/60ec1ec0045d0c03/article-25.mp3"
+    "0": "podcast/f714c4c0b7e12ca1/article-01.mp3",
+    "1": "podcast/f714c4c0b7e12ca1/article-02.mp3",
+    "2": "podcast/f714c4c0b7e12ca1/article-03.mp3",
+    "3": "podcast/f714c4c0b7e12ca1/article-04.mp3",
+    "4": "podcast/f714c4c0b7e12ca1/article-05.mp3",
+    "5": "podcast/f714c4c0b7e12ca1/article-06.mp3",
+    "6": "podcast/f714c4c0b7e12ca1/article-07.mp3",
+    "7": "podcast/f714c4c0b7e12ca1/article-08.mp3",
+    "8": "podcast/f714c4c0b7e12ca1/article-09.mp3",
+    "9": "podcast/f714c4c0b7e12ca1/article-10.mp3",
+    "10": "podcast/f714c4c0b7e12ca1/article-11.mp3",
+    "11": "podcast/f714c4c0b7e12ca1/article-12.mp3",
+    "12": "podcast/f714c4c0b7e12ca1/article-13.mp3",
+    "13": "podcast/f714c4c0b7e12ca1/article-14.mp3",
+    "14": "podcast/f714c4c0b7e12ca1/article-15.mp3",
+    "15": "podcast/f714c4c0b7e12ca1/article-16.mp3",
+    "16": "podcast/f714c4c0b7e12ca1/article-17.mp3",
+    "17": "podcast/f714c4c0b7e12ca1/article-18.mp3",
+    "18": "podcast/f714c4c0b7e12ca1/article-19.mp3",
+    "19": "podcast/f714c4c0b7e12ca1/article-20.mp3",
+    "20": "podcast/f714c4c0b7e12ca1/article-21.mp3",
+    "21": "podcast/f714c4c0b7e12ca1/article-22.mp3",
+    "22": "podcast/f714c4c0b7e12ca1/article-23.mp3",
+    "23": "podcast/f714c4c0b7e12ca1/article-24.mp3",
+    "24": "podcast/f714c4c0b7e12ca1/article-25.mp3"
   },
   "tts_model": "qwen-audio-3.1-tts-flash",
   "tts_voice": "longshuo_v3.1",
