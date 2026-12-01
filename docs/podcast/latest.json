@@ -1,213 +1,213 @@
 {
-  "date": "2026-12-01",
-  "edition_id": "01bbef3968fa754c",
+  "date": "2026-12-02",
+  "edition_id": "fd49b84a2bbb11b5",
   "status": "audio_ready",
   "narration_style": "podcast",
-  "title": "THE DAILY NOISE · 2026-12-01",
+  "title": "THE DAILY NOISE · 2026-12-02",
   "segments": [
     {
       "type": "opening",
-      "text": "欢迎收听每日噪音。现在是12月1日的新闻时间。接下来，聊聊今天值得关注的几件事。"
+      "text": "欢迎收听每日噪音。现在是12月2日的新闻时间。接下来，聊聊今天值得关注的几件事。"
     },
     {
       "type": "story",
       "article_index": 0,
       "category": "国内新闻",
-      "title": "习近平就法治宣传教育作重要指示 全国法治宣传教育大会召开",
-      "source_url": "https://tv.cctv.com/2026/11/30/VIDE3sV4uVNh8zTeeNk9d5yY261130.shtml",
-      "text": "全国法治宣传教育大会最近在北京召开，习近平对法治宣传教育工作作出重要指示。这件事跟普通人有什么关系？简单说，就是国家要把普法这件事做得更细、更持久。 指示里提到，要弘扬社会主义法治精神，深入实施法治宣传教育法，落实普法责任制，推进公民终身法治教育，让全社会形成尊法学法守法用法的氛围。赵乐际出席了大会并讲话，会议还表彰了先进集体和先进个人。 这里解释一下，法治宣传教育法就是专门规范普法工作的一部法律，而“九五”普法规划指的是第九个五年周期的全民普法安排。这次指示特别强调分层分类、精准普法，也就是不同人群用不同方式讲法，并且把普法融入立法、执法、司法和法律服务的全过程。 对听众来说，这意味着以后学法用法的渠道会更贴近日常生活，普法不再只是发传单、挂横幅，而是贯穿到办事、打官司、找法律服务的各个环节里。"
+      "title": "广电总局部署微短剧专项治理 剑指低俗同质化",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/12-02/10741034.shtml",
+      "text": "微短剧这两年火得不行，但乱象也不少。12月1日，国家广播电视总局开了一个专项治理推进会，会上公布了一组数字：今年以来，全网下线有害低俗微短剧19.5万部次，清理同质化作品28万部次，清理有害低俗引流素材95.9万余条。什么叫微短剧？就是那种单集几分钟、剧情反转特别快、主要在手机上刷的小短剧。这次治理的重点，包括纠治有害低俗内容，降低“霸总”“重生”这类题材的占比，加强未成年人保护。还有一个跟普通用户直接相关的：年底前全量取消“看剧送现金”功能。另外，会议部署了八个方面的治理举措，要求“凡播必审”“全量人审”，就是每部剧播出前都要审核，而且全部要人工审。接下来还会加快制定《微短剧发展管理办法》实施细则，实施精品创作传播计划。抖音、红果短剧、腾讯、快手、爱奇艺、优酷、哔哩哔哩等平台负责人都参加了会。专项治理期间，违规的会被通报批评、暂停节目更新。"
     },
     {
       "type": "story",
       "article_index": 1,
       "category": "国内新闻",
-      "title": "《跨境赌博防治条例》公布 2027年起施行",
-      "source_url": "https://www.zaobao.com.sg/news/china/story20261201-10083902",
-      "text": "中国制定了《跨境赌博防治条例》，从2027年1月1日起施行。看点在于，条例不只管参与赌博的人，还把提供支持的一方纳入进来。 条例明确，任何组织和个人都不得参与跨境赌博，也不得为跨境赌博提供资金服务、代理推广、技术运维等支持。因跨境赌博被行政拘留或受到刑事处罚的人员，可以在六个月到三年内被决定不准出境。 背景上，跨境赌博往往通过非法平台支付结算、虚假贸易、虚拟货币等方式转移涉赌资金，这次条例要求金融管理、公安、网信等部门加强监管，堵住这些通道，同时还限制旅行社提供相关旅游产品。 影响很直接：过去一些人觉得只是帮忙转账、做推广、维护技术，不算赌博，现在这些行为都被明确禁止。对普通旅客来说，旅行社相关产品也会受到约束。条例2027年才施行，但信号已经很清楚了。"
+      "title": "DeepSeek开源华为昇腾平台生产级推理代码",
+      "source_url": "https://www.caixin.com/2026-12-02/102510689.html",
+      "text": "12月1日晚间，DeepSeek宣布开源他们自研推理框架DeepInfer在华为昇腾平台上的生产级推理代码。简单说，推理就是大模型回答用户问题的那一步，生产级意味着这套代码已经在真实业务里跑起来了。DeepSeek说，开源版本针对核心算子、通信与内存管理、推理流程与任务调度做了系统性优化，这个平台已经在实际生产环境中承接DeepSeek V4.1 Flash模型的大规模用户流量，推理时延和经济性达到全球第一梯队水平。开源之后，国内厂商可以在自己的昇腾卡上部署同等质量的DeepSeek模型。背景是，美国持续收紧对华先进AI芯片出口管制，国内大模型厂商正加快在国产算力平台上部署和优化。这次开源意味着国产芯片上的大模型推理能力可以被更多厂商复用，降低对进口算力的依赖。对行业来说，国产算力生态又多了一块拼图。"
     },
     {
       "type": "story",
       "article_index": 2,
       "category": "国内新闻",
-      "title": "首个生物制造产业五年规划发布 2030年产值力争翻番",
-      "source_url": "https://www.caixin.com/2026-12-01/102510252.html",
-      "text": "工信部、国家发改委、教育部和中国科学院联合发布了《生物制造产业发展“十五五”规划》，这是我国首个生物制造产业的五年规划。目标很具体：到2030年，生物制造产值规模力争比“十四五”末翻一番。 规划还提出，要培育10个年营业收入超过500亿元、20个超过100亿元的特色产业集聚区。同时要求重点生产企业研发投入强度达到5%，非粮原料生产使用量占比超过15%。 先解释一下，生物制造简单说就是用生物体或生物系统来生产产品，比如用微生物发酵做材料、化学品，原料不一定靠粮食。所以“非粮原料占比”这个指标，关系到产业不跟人争粮。 资金方面，规划提出发挥国家级产业基金作用，创新信贷和科技保险产品，支持企业上市融资。对行业来说，这意味着未来几年政策、资金和产业园区会一起发力，生物制造企业的融资渠道和集聚发展空间都会更明确。"
+      "title": "农村饮水工程成摆设 央视曝光后两地成立调查组",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34605752",
+      "text": "11月29日，央视曝光了一些地方农村供水工程没发挥应有作用，有的长期闲置荒废。其中提到河南省洛宁县和湖南省新化县存在相关问题。节目播出后，两地第一时间成立调查组开展调查处置。工人日报的评论指出，有的项目中标人主业竟然是养猪，并没有水利建设资质，验收环节也缺少对能否稳定可持续使用的刚性核验。今年3月，水利部等六部门印发文件，明确农村供水要实现有人管、有钱管、有制度管。评论认为，个别地方把民生工程异化成应对考核的载体，投资建设立竿见影，管护运维却难以在短期考核中体现，导致“重建轻用、建而不用”。这件事的影响在于，农村饮水工程直接关系到村民日常用水，建了不用不仅是浪费财政资金，更影响群众生活。曝光和调查组成立，说明问题正在被追责，但后续能不能建立长效管护机制，才是关键。"
     },
     {
       "type": "story",
       "article_index": 3,
       "category": "国内新闻",
-      "title": "12月1日起铁路12306可为他人代开电子发票",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-01/10740362.shtml",
-      "text": "从12月1日起，铁路12306多了一个新功能：购票人可以直接为乘车人线上开具电子发票。以前帮别人买票，开票还得联系乘车人或者跑车站，现在不用了。 具体来说，购票人通过12306为乘车人办理购票、退票、改签之后，可以在“电子发票”专区直接开票。 背景是这样的：铁路客运电子发票从2024年11月起逐步推广，2025年10月1日起全面使用电子发票。车站线下开票渠道全部保留，不会用手机的人照样可以去窗口办。新规同时明确，12306是电子发票的唯一正规渠道。 影响主要在报销环节。经常帮同事、家人买票的人，开票流程会省事不少；单位财务也能拿到更规范的电子发票。需要提醒的是，认准12306官方渠道，别通过其他平台开票，以免遇到问题。"
+      "title": "“中餐”申遗成功 中国非遗项目增至46项",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/12-02/10741045.shtml",
+      "text": "12月1日，中国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”在福建厦门召开的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上通过评审，列入人类非物质文化遗产代表作名录。至此，中国共有46个项目列入联合国教科文组织非物质文化遗产名录、名册。非物质文化遗产，简单说就是被公认有文化价值的传统实践、知识和技能。这次申遗文本覆盖中国大陆各省份及港澳台地区，包含汉、蒙古、回、朝鲜、维吾尔等多个民族的饮食技艺与习俗。海外中式餐饮门店近70万家，遍布180余个国家和地区。这是非遗大会首次在中国举办。中餐申遗成功，意味着中餐的烹饪知识和实践得到国际认可，对餐饮行业和文化传播都有推动作用，也让更多人关注到中餐背后的多样性和传承。"
     },
     {
       "type": "story",
       "article_index": 4,
       "category": "国内新闻",
-      "title": "金正恩将对中国进行国事访问",
-      "source_url": "https://tv.cctv.com/2026/11/30/VIDEZL00uMIozvq64eOtRdU3261130.shtml",
-      "text": "应中共中央总书记、国家主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩将对中国进行国事访问。 这条消息由央视《新闻联播》在11月30日播发，内容比较简短，没有披露访问的具体日期和议程。 来龙去脉上，这是中朝高层近期又一次重要互动。国事访问通常属于最高规格的外交安排，一般会涉及双边关系和共同关心的问题，但这次访问的具体安排还有待官方进一步发布。 对听众来说，目前能确认的就是访问本身和邀请方，日期、议题这些细节都还没有公开。后续可以关注官方渠道的进一步消息，不用轻信没有来源的猜测。"
+      "title": "中共中央举行纪念朱德诞辰140周年座谈会",
+      "source_url": "https://tv.cctv.com/2026/12/01/VIDE8a09zDahXGJYM1DoBRlf261201.shtml",
+      "text": "中共中央1日上午在人民大会堂举行座谈会，纪念朱德同志诞辰140周年。习近平发表重要讲话，回顾朱德的光辉一生和卓越贡献，号召学习其崇高思想品德和精神风范。赵乐际主持座谈会。这类座谈会属于党和国家最高规格的纪念活动。习近平讲话涉及坚定理想信念、强军兴军、发展全过程人民民主、全面从严治党等方面，对当前政治议程具有定调意义。朱德是中国人民解放军的主要缔造者之一，纪念他诞辰140周年，既是对历史的回顾，也传递出当前强调的一些方向。对普通听众来说，这类活动更多是政治信号，讲话中提到的几个方面，往往对应着接下来一段时间的重点工作。"
     },
     {
       "type": "story",
       "article_index": 5,
       "category": "国际政治",
-      "title": "九国签署全球首个防务银行章程",
-      "source_url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
-      "text": "加拿大牵头的“防务安全与韧性银行”，11月30日在卢森堡签了创始章程。九个创始成员是加拿大、阿尔巴尼亚、比利时、希腊、拉脱维亚、卢森堡、罗马尼亚、土耳其和乌克兰。这个银行想筹大约一千亿欧元，用比较低的成本，给政府和防务承包商提供项目贷款。 简单说，它就是一个专门做防务融资的多边银行，让成员国和军工企业能以更便宜的钱做防务项目。但眼下有个现实问题：它已经拿到大约四十亿欧元的前期承诺，离两百亿欧元的实缴资本目标还差不少。而且欧洲五大经济体都没加入，英国也说会专注自己的防务融资机制。 这意味着什么？银行章程签了，算是起步，但资金盘子还没真正撑起来。大经济体缺席，会影响它的筹资能力和放贷规模。对乌克兰、土耳其这些创始成员来说，多了一个融资渠道，但能拿到多少低成本贷款，还得看后续有多少国家愿意掏钱。一千亿欧元是计划，不是已经到账的钱。"
+      "title": "强风暴袭击南加州 引发洪水山体滑坡一人失踪",
+      "source_url": "https://www.france24.com/en/americas/20261201-california-storm-prompts-emergency-rescues-flooding-intensifies",
+      "text": "南加州这次遭遇的强风暴，已经不只是下雨那么简单。洛杉矶地区道路被淹，山洪和山体滑坡同时出现，一名居民被泥石流冲走，失踪后推定死亡。数百万人处在洪水预警之下，救援人员动用直升机、船只和梯子去营救被困的人。文图拉县部分地区24小时降雨超过7英寸。 为什么影响这么大？因为圣莫尼卡山区岩石滑落、急流封路，部分受2025年山火影响的社区发布了疏散令。洛杉矶联合学区大部分校园维持开放，但洛杉矶动物园等场所关闭。DoorDash暂停疏散区配送，Waymo也暂停了无人驾驶出租车服务。死亡谷国家公园单日降雨可能超过其全年总量。 对普通居民来说，这意味着出行受阻、部分服务中断，山区和火后社区的风险尤其高。洪水预警还在持续，救援和疏散工作仍在进行。"
     },
     {
       "type": "story",
       "article_index": 6,
       "category": "国际政治",
-      "title": "波兰总统否决放宽堕胎限制法案",
-      "source_url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
-      "text": "波兰总统纳夫罗茨基在11月30日否决了两项法案，一项是允许因胎儿异常终止妊娠，另一项是免除协助他人堕胎的刑事责任。总理图斯克说，这是对女性身体自主权的攻击。但执政联盟现在没有足够的票数推翻这个否决，因为推翻总统否决需要议会三分之二多数。 这件事的背景是，波兰从2021年开始，经宪法法院裁决，实施了近乎全面的堕胎禁令。也就是说，只有在强奸、乱伦，或者危及孕妇生命健康的情况下，堕胎才是合法的。图斯克在2023年胜选时承诺要放宽这些限制。而纳夫罗茨基2025年8月就职后，已经否决了数十项政府法案。 对普通波兰女性来说，这意味着什么？简单说，即使胎儿有严重异常，目前也不能合法终止妊娠。而帮助别人堕胎，仍然可能面临刑事责任。图斯克政府想改，但议会里凑不齐三分之二，所以短期内这个禁令很难松动。"
+      "title": "也门政府军多线猛攻胡塞武装 马里卜激战持续",
+      "source_url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
+      "text": "也门国际承认的政府正在多条战线对胡塞武装发动攻势，首都萨那和马里卜省都是重点。政府军称“也门黎明”行动已实施576次袭击，击毙78名指挥官和战斗人员。胡塞方面则说，沙特领导的联军空袭波及平民设施，阿贾济拉表示无法独立核实这些说法。马里卜多条战线激战持续，胡塞修筑的壕沟让战斗变得极其复杂。 要理解这件事，得回到2014年。那一年胡塞武装夺取萨那，也门内战爆发，沙特领导的联军2015年介入支持政府。这次攻势集中在萨那和马里卜等关键战场，双方都在为可能更激烈的对抗做准备。 影响在于，冲突可能进一步外溢，人道局势也会更受关注。目前双方说法不一，具体战果难以独立核实。"
     },
     {
       "type": "story",
       "article_index": 7,
       "category": "国际政治",
-      "title": "美法官裁定亲巴学者可被驱逐",
-      "source_url": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
-      "text": "一位美国移民法官刚刚裁定，乔治城大学的学者巴达尔·汗·苏里可以被驱逐出境。这件事之所以受关注，是因为苏里并不是因为普通的移民问题被盯上的，而是因为他公开支持巴勒斯坦权利，被特朗普政府视为目标。他的律师说，这个裁决受到了行政部门的主导，苏里现在必须在12月28日之前提出上诉。 把时间线捋一下。苏里是2025年3月在弗吉尼亚州自己家里被移民执法人员逮捕的，之后在得克萨斯州被拘留了好几个月，后来联邦法院裁定释放。特朗普政府还请求最高法院，把他的案子和哥伦比亚大学活动人士马哈茂德·哈利勒的案子放在一起审理。 这里需要解释一下，移民法官的驱逐裁决并不是最终结果，当事人还可以上诉，所以12月28日这个截止日期很关键。对普通听众来说，这件事的影响在于，它不只是一个学者的去留问题，还涉及美国政府能不能用移民程序来处理它不喜欢的政治表达。"
+      "title": "爱沙尼亚以国家安全为由关闭俄罗斯边境至少半年",
+      "source_url": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage",
+      "text": "爱沙尼亚周一关闭了与俄罗斯的边境口岸，至少持续六个月。官方给出的理由是国家安全，以及指称的破坏活动。这一关，等于关掉了欧盟与俄罗斯之间为数不多的陆路通道之一。 背景是，爱沙尼亚既是北约成员国，也是欧盟成员国，在乌克兰战争期间对俄立场强硬，多次指责俄方对欧洲发动“混合战争”。所谓混合战争，通常指军事手段之外，配合网络攻击、信息战、破坏活动等方式施压。 这次封边，进一步收紧了欧盟与俄罗斯的陆路联系。对边境居民和往来人员来说，通行选择会更少，绕行成本更高。六个月之后是否延长，目前还没有明确说法。"
     },
     {
       "type": "story",
       "article_index": 8,
       "category": "国际政治",
-      "title": "伊朗女博主因分享导弹照片被终审判死刑",
-      "source_url": "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
-      "text": "伊朗一名32岁的女博主，因为把一张导弹落点的照片发给境外媒体，被终审判处死刑。最高法院已经核准了这个判决。她叫塞夫达·埃布拉希米，平时还拍视频博客，记录生活成本这些日常话题。人权组织说，她现在面临很快被处决的风险。 这件事的来龙去脉是这样的。据法国24台报道，她是在去年9月被定罪的，罪名包括危害国家安全，以及向境外媒体发送军事地点的图像。那张照片拍的是美国—以色列战争期间，伊朗南部她家乡一带的导弹落点。总部在美国的反对派人物礼萨·巴列维的办公室也说，她面临迫在眉睫的处决风险。 这里需要解释一个词，所谓“尘世腐败”，是伊朗司法体系里一项很重的罪名，适用范围比较宽，常被用来处理被认定严重危害国家和社会秩序的行为，最高可以判死刑。人权组织还指出，伊朗在1月抗议和战争之后，加大了对他们视为政治犯的人的死刑适用。对普通听众来说，这意味着什么呢？"
+      "title": "福特将结束德国科隆整车生产 约2300个岗位受影响",
+      "source_url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf",
+      "text": "福特汽车确认，预计到2028年结束德国科隆工厂的整车生产，约2300个岗位面临风险。福特欧洲运营负责人说，科隆所产车型的回报，已经无法支撑工厂继续运营。工会IG Metall指责公司战略失误，并表示将抗争保住岗位。 科隆工厂1931年投产，有近百年历史，高峰期员工约两万人。福特去年已经关闭萨尔路易工厂，大众、奔驰等德国车企也面临裁员压力。 这背后是几股力量叠加：劳动力与能源成本高企，中国电动车竞争加剧，电动化转型需要大量投入，美国关税也在冲击德国汽车业。对科隆当地来说，这不只是一家工厂的问题，还关系到供应链和就业。最终能否保住部分岗位，目前仍不确定。"
     },
     {
       "type": "story",
       "article_index": 9,
       "category": "国际政治",
-      "title": "刚果（金）埃博拉疫情死亡人数超6000",
-      "source_url": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
-      "text": "刚果（金）的埃博拉疫情，死亡人数已经超过6000人。这是该国历史上最严重的一次埃博拉暴发，宣布到现在已经六个多月了。 先解释一下，埃博拉是一种由病毒引起的严重传染病，主要通过接触感染者或死者的体液传播，病死率可以很高。刚果（金）这次疫情之所以被称作史上最严重，是因为暴发持续的时间长，死亡规模也超过了以往。 六个多月里，死亡人数一路升到6000以上，这个数字背后是大量家庭失去亲人，也给当地医疗系统带来很大压力。对普通听众来说，需要知道的是，疫情持续越久，防控难度越大，周边地区和国家也面临输入风险。 同一档节目里还提到，尼日尔军方正经历致命的一周，冈比亚这个周末要举行总统选举。这些事放在一起看，西非和中非地区近期的局势都不太平。 回到刚果（金），6000多人死亡是一个沉重的节点。"
+      "title": "巴拉圭前第一夫人因乌埃诺银行案被捕",
+      "source_url": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
+      "text": "巴拉圭前总统圣地亚哥·培尼亚的妻子莱蒂西亚·奥坎波斯·比利亚特，因涉嫌非法致富和洗钱被捕。这起案件的源头是乌埃诺银行上月倒闭，约300万客户账户被冻结，涉及约8.5亿美元养老金等公共资金。国会已经罢免培尼亚，并将他审前羁押，他的弟弟和前经济部长等人也相继被捕。 来龙去脉是这样的：巴拉圭央行11月3日宣布乌埃诺银行资不抵债并接管，引发大规模抗议。国会11月6日弹劾罢免培尼亚，法官下令将他羁押在军事设施。检方称，培尼亚涉嫌利用职权向该行输送政府资金并掩盖财务问题。他本人否认不当行为，称已于2025年出售母公司股份。 案件还在扩大，已经成为巴拉圭重大的金融与政治危机。"
     },
     {
       "type": "story",
       "article_index": 10,
       "category": "娱乐文化",
-      "title": "苹果公布2026年度播客榜单 《犯罪迷》登顶",
-      "source_url": "https://deadline.com/2026/11/apple-top-podcasts-2026-crime-junkie-joe-rogan-giggly-squad-1237235829/",
-      "text": "苹果刚公布了2026年度热门播客榜单，结果有点出人意料。长期霸榜的《The Joe Rogan Experience》这次掉到了第三，而第一名换成了Ashley Flowers主持的真实犯罪播客《Crime Junkie》。《纽约时报》的《The Daily》排在第二。真实犯罪就是讲述真实案件、犯罪调查那一类节目，这几年一直很火。苹果今年还第一次推出了视频播客榜单，就是能看画面的播客，排第一的是Paige DeSorbo和Hannah Berner的《Giggly Squad》。其他上榜的还有《The Mel Robbins Podcast》《Good Hang with Amy Poehler》等等，视频榜里还有米歇尔·奥巴马参与的《IMO》。"
+      "title": "橙县机场移除约翰·韦恩冠名",
+      "source_url": "https://www.hollywoodreporter.com/news/general-news/john-wayne-name-stripped-orange-county-airport-1236766632/",
+      "text": "橙县机场不再叫约翰·韦恩机场了。加州橙县监事会周二投票，决定把韦恩的名字从机场移除，恢复原名“橙县机场”。投票结果是3比2，按党派划线，三名民主党监事赞成，两名共和党监事反对。投票前，几十名居民发言超过一小时，支持移除的人主要引用韦恩1971年《花花公子》采访中涉及种族和性取向的言论。机场1979年因韦恩去世而用他的名字命名，他生前在纽波特海滩住了十几年。2019年那段采访在社交媒体上重新流传，引发改名呼声。2020年橙县民主党曾通过决议要求更名，但监事会没行动。投票当天，加州共和党众议员肯·卡尔弗特提出法案，要求联邦层面保留“约翰·韦恩机场”的名称。机场正式更名的程序还有待讨论。"
     },
     {
       "type": "story",
       "article_index": 11,
       "category": "娱乐文化",
-      "title": "昆汀·塔伦蒂诺松口：或不再拍完第十部就退休",
-      "source_url": "https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
-      "text": "昆汀·塔伦蒂诺以前总说，拍完第十部电影就退休。但最近他跟大卫·芬奇、布拉德·皮特聊天时改口了，说现在63岁，“拍老人电影”听起来也没那么糟，甚至不确定会不会有第11部。他之前已经写完第十部电影的剧本，但要等他的新剧《The Popinjay Cavalier》结束之后再做决定。塔伦蒂诺上一部导演作品还是2019年的《好莱坞往事》。他参与编剧、芬奇执导、皮特主演的《The Further Mis-Adventures of Cliff Booth》已经在11月25日上映。所以影迷们可能还有机会看到他更多作品，退休计划没那么绝对了。"
+      "title": "《星球大战：星际战机》预告片创纪录",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/star-wars-starfighter-trailer-ryan-gosling-1236766648/",
+      "text": "《星球大战》新电影的先导预告片火了。发布24小时内，各平台观看量达到1.26亿次。迪士尼内部人士说，这是卢卡斯影业和《星球大战》系列史上观看量最高的预告片，超过了2017年《最后的绝地武士》的1.2亿次。这部片子叫《星球大战：星际战机》，由肖恩·利维执导，瑞恩·高斯林主演，定在2027年5月28日上映。预告片还获得大约16.7万次社交提及。这是《星球大战》系列自2019年《天行者崛起》之后第一部全新院线电影，采用全新角色，和天行者传奇无关。此前2026年上映的《曼达洛人与古古》全球票房3.45亿美元，让外界对这个系列的电影前景有些怀疑。新片上映时正好赶上《星球大战》50周年。"
     },
     {
       "type": "story",
       "article_index": 12,
       "category": "娱乐文化",
-      "title": "第36届哥谭奖揭晓 颁奖季正式启动",
-      "source_url": "https://variety.com/2026/film/awards/gotham-awards-winners-1236961168/",
-      "text": "第36届哥谭奖11月30日晚在纽约华尔街的Cipriani举行，这被视为2026-27颁奖季的起点。有五部电影各拿到四项提名，领跑名单，包括滨口龙介的《All of a Sudden》、Arie与Chuko Esiri的《Clarissa》、Marine Atlan的《La Gradiva》、奥利维亚·王尔德的《The Invite》和迈克·李的《Tender Loving Care》。哥谭奖由编剧、导演、演员、制片人和剪辑组成的独立评审团评出，共11个类别，涉及42部长片和25个表演。今年还恢复了停办六年的哥谭观众奖，会员可以在《Project Hail Mary》《Michael》《Backrooms》等片单中投票。哥谭奖之后一周内，纽约影评人协会奖、美国国家评论协会奖等会接连公布，被看作独立影片冲击奥斯卡的第一轮风向标。"
+      "title": "《巨兽！》配乐被奥斯卡取消资格",
+      "source_url": "https://variety.com/2026/film/awards/behemoth-score-ineligible-oscars-tony-gilroy-slams-decision-1236962570/",
+      "text": "电影《巨兽！》的配乐被奥斯卡取消了参评资格。美国电影艺术与科学学院裁定，这部由托尼·吉尔罗伊执导的影片，原创配乐不能参加第99届奥斯卡评选，片方在感恩节前得知。问题出在作曲方式上：片子没有聘用单一作曲家，而是由九位作曲家组成“巨兽！合集”分头创作。吉尔罗伊批评这个决定“基于恐惧、反想象力”。不过，影片的原创歌曲《你的上帝在沉睡》仍然有参评资格。学院规则第十九条要求，原创配乐必须由提交作曲家为影片专门创作，而且不能“由一位以上作曲家的音乐汇编而成”。学院没有说明具体违反哪一条款，并表示所有决定为最终结果。这部电影以好莱坞配乐行业为题材，由佩德罗·帕斯卡主演，10月作为纽约电影节中心展映影片首映。"
     },
     {
       "type": "story",
       "article_index": 13,
       "category": "娱乐文化",
-      "title": "DirecTV推出Netflix、HBO Max与Apple TV捆绑套餐",
-      "source_url": "https://variety.com/2026/shopping/news/directv-svod-netflix-hbo-max-apple-tv-bundle-deal-dec-2026-1236961257/",
-      "text": "DirecTV本周推出流媒体捆绑优惠，把Netflix、HBO Max和Apple TV打包在一起。含广告版每月27.99美元，比单独订阅节省约20%；无广告的“豪华版”每月43.49美元，节省约24%。这个优惠新老用户都能用，但前提是要先订阅DirecTV的流媒体套餐，入门套餐每月20.99美元起。DirecTV说这是为了在直播频道之外拓展点播内容，用户可以通过手机、平板、电脑或智能电视观看。传统付费电视运营商正在通过聚合第三方流媒体来留住用户，DirecTV以前以直播频道为主，现在把三家点播平台并入同一账单，反映流媒体捆绑销售成了行业趋势。对消费者来说，捆绑价低于分别订阅，但得先订基础套餐，划不划算要看个人需求。"
+      "title": "演员迈克尔·凯恩去世 享年93岁",
+      "source_url": "https://variety.com/2026/film/news/michael-caine-best-films-stream-online-1236962207/",
+      "text": "英国演员迈克尔·凯恩去世了，享年93岁。他1964年凭《祖鲁》成名，曾六次获得奥斯卡提名，凭《汉娜姐妹》和《苹果酒屋法则》两次拿到最佳男配角奖。很多观众熟悉他，是因为他在诺兰的《黑暗骑士》三部曲里饰演阿尔弗雷德。凯恩2023年宣布息影。他是英国影坛的常青树，从《阿尔菲》《意大利任务》到《星际穿越》，横跨文艺片和商业片。他的去世引发了对一代英国演员职业生涯的回顾。"
     },
     {
       "type": "story",
       "article_index": 14,
       "category": "娱乐文化",
-      "title": "亚马逊纪录片聚焦SBF 导演解释片名问号",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-features/the-boy-who-stole-billions-director-explains-question-mark-1236765087/",
-      "text": "亚马逊Prime Video上线了三集纪录片《The Boy Who Stole Billions?》，聚焦FTX创始人萨姆·班克曼-弗里德。导演Nanette Burstein在片中采访了他审判前、中、后的过程。片名里的问号不是质疑他有没有偷数十亿美元，而是追问这到底是“伯尼·麦道夫式的高度蓄意欺诈”，还是“一场巨大的失误”。班克曼-弗里德因七项欺诈与共谋重罪被判25年监禁，并被责令赔偿约110亿美元，今年6月上诉被一致驳回。FTX于2022年崩盘，他被认定挪用约80亿美元客户资金偿还关联交易公司Alameda的贷款。这部纪录片和Netflix剧情剧《The Altruists》同期推出，形成对同一事件的双线呈现。导演说班克曼-弗里德至今仍自认未犯罪。"
+      "title": "《十一罗汉》新作导演大卫·雷奇称计划交付该片 布拉德·皮特此前称2027年底才可能开拍",
+      "source_url": "https://variety.com/2026/film/columns/oceans-14-director-david-leitch-four-months-to-shoot-1236962648/",
+      "text": "《十一罗汉》新作有了新消息。导演大卫·雷奇确认执导《Ocean's 14》，他说剧组“计划交付”这部片子，预计拍摄四个月。不过，布拉德·皮特之前透露，影片可能要到2027年底才开拍。剧本由乔治·克鲁尼和格兰特·赫斯洛夫撰写，克鲁尼、皮特、朱莉娅·罗伯茨、马特·达蒙等原班人马回归。这是《十一罗汉》系列的第五部，原定本月开拍，之前已经从6月推迟。另外，布拉德利·库珀同时在执导一部《十一罗汉》前传，由他和玛格特·罗比主演，饰演丹尼·奥申的父母。"
     },
     {
       "type": "story",
       "article_index": 15,
       "category": "消费科技",
-      "title": "Anthropic称发现可破解抗量子加密标准的方法 并推迟下一代模型预训练",
-      "source_url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-      "text": "Anthropic说他们发现了一种能破解抗量子加密标准的方法，同时把下一代模型的预训练推迟了至少六周。先别慌，这个破解方法需要量子计算机才能执行，短期内不太可能造成直接混乱。涉及的是美国国家标准与技术研究院推广的ML-KEM和ML-DSA标准，也就是后量子加密标准。但使用这些标准的云服务商、VPN和通讯应用，未来可能面临迁移成本。Anthropic首席执行官阿莫代伊说，推迟预训练不是因为具体的安全事件或可信担忧，而是主动提高标准，为了提升模型权重安全和对齐质量。如果对齐进展不令人满意，推迟还会延长。据《卫报》了解，这个算法在后量子时代可能仍难以部署，直接影响还不明确。目前更常用的RSA加密没有受到影响。"
+      "title": "家长就谷歌校园AI政策提起集体诉讼",
+      "source_url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
+      "text": "一群美国家长把谷歌告了，要求它给学生提供不含AI的教育产品。这事儿的起因是谷歌之前说，AI已经深度融入搜索，学校如果禁止AI，就没法用它的服务。这话一出，学区、美国政府还有谷歌自己的员工都反弹了。诉状里提到，美国80%的学校都在用Chromebook。这起诉讼由Tech Justice Law等律所提起，他们关注的是AI对未成年人的安全风险，以及谷歌把学生当成商业机会。说白了，这就是针对谷歌把AI塞进搜索工具的最新抗议。对普通家庭来说，孩子在学校用的设备可能不知不觉就接入了AI功能，家长担心什么？无非是隐私和安全。谷歌这边呢，一边推AI，一边又拿服务绑定学校，压力自然不小。"
     },
     {
       "type": "story",
       "article_index": 16,
       "category": "消费科技",
-      "title": "谷歌调整政策：搜索历史与AI训练权限解耦",
-      "source_url": "https://www.ithome.com/1/034/771.htm",
-      "text": "谷歌宣布调整政策，把搜索历史记录功能和AI数据训练权限分开。以后用户可以保留搜索记录，同时单独禁止后续搜索活动数据用于生成式AI模型训练。新设置会在未来几个月全球逐步上线。之前用户只能通过完全关闭搜索历史来阻止AI训练，这个政策受到电子前沿基金会等组织批评，还有消费者保护律所启动了相关调查。这次调整意味着用户不必在保留搜索便利和拒绝AI训练之间二选一，对隐私控制更灵活。"
+      "title": "Meta的AI挂件Muse Charm正式开售",
+      "source_url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "text": "Meta的AI挂件Muse Charm这周开卖了，售价299美元。扎克伯格周二在Threads上发的消息，说最早周四就能在Meta门店买到，也可以从Muse应用下单。这个设备长得像秒表，得跟Meta今年推出的消费级AI系统Muse配对用。Muse应用今夏推出后，几个月下载量就达到数百万，Meta最近说月活已经超过1000万，还在涨。这是Meta在AI硬件市场的新尝试，之前这个领域倒了不少初创公司。Meta已经有AI智能眼镜，但独立的AI设备还是头一回。对想尝鲜的人来说，299美元不算便宜，而且它得依赖Muse系统，买之前得想清楚自己是不是真需要这么个挂件。"
     },
     {
       "type": "story",
       "article_index": 17,
       "category": "消费科技",
-      "title": "中国扩大机器人及零部件出口管制 12月29日生效",
-      "source_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "text": "中国商务部11月30日宣布扩大出口管制，覆盖双用途机器人、集成关节等零部件以及多种机器人软件，出口需要申请许可，新规12月29日生效。双用途指的是既能民用也能军用。报道称特斯拉等美国企业仍严重依赖中国机器人供应链。摩根士丹利研究人员称，2025年从中国采购人形机器人执行器约需2.2万美元，从中国以外采购均价约5.8万美元。此举距美国收紧中国获取先进AI芯片技术约两周。这意味着相关企业进口中国机器人部件成本可能上升，供应链需要调整。"
+      "title": "携程第三财季营收192.53亿元 净利同比降75.75%",
+      "source_url": "https://www.ithome.com/1/035/383.htm",
+      "text": "携程发了2026财年第三财季报告，7月到9月营收192.53亿元，同比增长5%，环比增长23%。毛利率81.06%。但归母净利润48.24亿元，同比下降75.75%，不过环比扭亏为盈。分业务看，住宿预订85.39亿元，交通票务62.22亿元，旅游度假18.34亿元，商旅管理8.22亿元。国际平台预订同比增长约50%，入境游预订同比增长高双位数。净利润同比大降主要是上年同期基数太高；环比扭亏是因为上季度有反垄断处罚和投资公允价值变动的一次性扰动。剔除股权激励、投资公允价值变动等影响，非公认会计准则归母净利润是56.67亿元。一般及行政费用环比大幅下降，主要因为上季度被市场监管总局罚了反垄断款。管理层说会继续推进科技驱动的全球化战略，加大AI投入。对投资者来说，营收稳住了，利润波动更多是一次性因素，关键还得看国际业务和AI投入的长期效果。"
     },
     {
       "type": "story",
       "article_index": 18,
       "category": "消费科技",
-      "title": "英国首相伯纳姆证实：养老金部门网络攻击很可能由AI助力实施",
-      "source_url": "https://www.ithome.com/1/034/765.htm",
-      "text": "英国首相安迪·伯纳姆确认，针对英国福利与养老金部门的网络攻击很可能是借助AI工具实施的。他说目前没有证据显示个人数据遭到窃取，常规福利发放正常，但新申领业务仍处于中断状态。英国福利与养老金部门负责为全英数百万民众发放政府福利与养老金，在检测到网络攻击后于当地时间上周四关停了大量对外服务系统。今年早些时候，开源AI渗透测试工具在网上广泛流传，这起事件是自此之后英国中央政府遭遇的影响范围最大、与AI相关的网络攻击之一。上周，英国政府网络安全部门曾警示，Artex、Cairn这类开源AI工具正在暴露长期积累的网络安全短板，黑客可借助它们快速利用弱密码等简单漏洞发起攻击。伯纳姆表示，英国即将担任G20轮值主席国，明年会把AI安全列为核心讨论议题。"
+      "title": "关税与税收推高锂电池价格 五年来第二次上涨",
+      "source_url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+      "text": "锂离子电池组均价涨了，从2025年的每千瓦时111美元升到2026年的117美元，涨幅5%。这是2010年开始统计以来第二次上涨。彭博新能源财经的数据显示，涨价原因有几个：美国加征关税，中国下调出口退税并对新电芯征收消费税，再加上中国储能需求超预期，一起推高了成本。不过别看短期涨了，电池组实际价格从2010年到现在已经累计降了92%。彭博新能源财经预测，到本十年末价格会降到每千瓦时88美元，2035年进一步降到71美元。采用廉价原材料的磷酸铁锂电池目前均价已经是每千瓦时88美元。对普通消费者来说，电池成本直接影响电动车和储能产品的价格，短期涨价可能会让一些产品降价慢一点，但长期趋势还是往下走。"
     },
     {
       "type": "story",
       "article_index": 19,
       "category": "消费科技",
-      "title": "Valve取消明年2月Steam Next Fest 称审核积压严重",
-      "source_url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "text": "Valve宣布取消原定2027年2月的Steam Next Fest试玩推广活动，原因是Steam新游戏数量大增导致审核流程积压，活动期间大量试玩版集中送审会进一步加剧延迟。Steam Next Fest是让玩家提前试玩即将发布游戏的推广活动。有统计称2026年Steam上约四成新游戏含自报AI内容披露，10月新游数量从上年约2000款增至3765款。Valve称正改进提交流程并增聘人手，6月Next Fest仍按计划举行。这意味着开发者少了一个集中曝光的窗口，玩家也少了一次集中试玩新作的机会。"
+      "title": "施乐打印机二维码过期域名跳转色情网站",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "text": "施乐警告说，英国部分打印机上的二维码贴纸会跳转到中文色情网站。这些二维码原本指向施乐2020年收购的Arena Group运营的支持网站，但旧域名过期了，10月12日被匿名方买下。施乐说不是系统或账户被入侵，已经建议受影响客户别扫旧标签，并启动替换标签计划。旧域名过期后被抢注并指向不当内容，这不是第一次。2015年美国联邦调查局一个域名过期后被黑帽SEO人员买下，亨氏番茄酱瓶身上的二维码也曾因为促销域名过期跳转到色情网站。这次事件暴露的是企业对印在硬件和服务手册上的客户服务基础设施维护不力。过期域名要是落到恶意行为者手里，可能带来比误开色情内容更严重的风险。对用户来说，看到旧标签最好别扫，等施乐换新的。"
     },
     {
       "type": "story",
       "article_index": 20,
       "category": "Apple",
-      "title": "苹果升级对OpenAI诉讼 指控前硬件高管离职前克隆工作Mac",
-      "source_url": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
-      "text": "苹果和OpenAI的商业秘密官司又升级了。苹果这周一向法院提交了一份拟议的修订诉状，指控OpenAI的硬件负责人Tang Tan在离开苹果之前，把大量机密文件拷到了自己的个人电脑上。具体是怎么回事呢？苹果说，2024年1月，也就是Tan离开苹果不到两周的时候，他用迁移助理把数万份机密文件，还有整个苹果工作邮箱，都复制到了一台个人的MacBook Air上。苹果还说，法院命令的证据开示帮他们的取证专家确认，Tan离职之后访问了数百份机密文件，里面包括未来产品的样机信息、零部件成本，还有员工的薪资评级记录。这里得交代一下背景。Tan在苹果干了24年，做到过iPhone和Apple Watch产品设计的副总裁，后来去了OpenAI花65亿美元收购的硬件初创公司io Products。"
+      "title": "苹果Apple Pay反垄断集体诉讼获准继续推进",
+      "source_url": "https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case/",
+      "text": "苹果在Apple Pay上的反垄断官司，现在可以继续以集体诉讼的方式往下打了。美国第九巡回上诉法院以二比一驳回了苹果的中间上诉申请，也就是说，苹果想拦住这个集体诉讼，但没拦住。原告是谁呢？是几家美国信用社，最早在2022年就提起了诉讼。他们指控苹果在iOS的非接触支付市场滥用支配地位，向发卡机构收钱：信用卡交易每笔收0.15%，借记卡每笔收0.005美元。而Google Pay、Samsung Pay这些竞品不收这类费用。这里说的集体诉讼，就是把所有情况相似的原告打包成一个集体一起告，判决结果对集体成员都有效。这次获批的集体，涵盖所有和苹果签约使用Apple Pay并支付交易费用的美国金融机构。苹果当然还可以在最终判决之后再上诉。主审法官上个月提出，可能在2027年12月开庭。"
     },
     {
       "type": "story",
       "article_index": 21,
       "category": "Apple",
-      "title": "间谍软件伪装成网络测试应用在App Store存活六个月",
-      "source_url": "https://www.macrumors.com/2026/11/30/app-store-spyware-issue/",
-      "text": "一款间谍软件伪装成网络测试应用，在苹果App Store上活了大约六个月。据404 Media报道，这款软件由意大利监控软件厂商Robco开发，据称是卖给政府客户的，上架时叫MySupport，看起来就是个测网速的工具。它主要针对意大利用户，能偷偷打开iPhone麦克风、追踪位置、访问照片和视频，在部分设备上还能读WhatsApp聊天记录。意大利数字权利组织Osservatorio Nessuno的研究人员发现了它，给它起名叫UltraMob。这里解释一下它怎么骗过审核的。这个应用宣称能检测通话质量和网络速度，但监控功能藏得很深，用户要输入一个叫Pro的访问代码才会激活，研究人员认为这个代码是通过短信或者电话发给特定目标的。它还以音频测试为名骗取麦克风权限，然后用一个静音MP3让应用在后台一直跑着，手机解锁时就暂停录音，好避开麦克风指示灯。"
+      "title": "报告：iPhone Duo第三周销量反超三星折叠屏37%",
+      "source_url": "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week/",
+      "text": "iPhone Duo和三星折叠屏的销量对比，出现了一个有意思的转折。Counterpoint Research的报告说，iPhone Duo上市头两周，周销量落后于Galaxy Z Fold8和Z Fold8 Ultra两款机型的合计，差距从第一周的20%收窄到第二周的14%。但到了第三周，iPhone Duo反超了这两款三星机型合计37%。不过要注意口径：如果按各自上市前三周的累计销量算，两款三星机型合计仍领先单款iPhone Duo大约2%。而且这两组数据的时间段差了两个多月，并不是完全同口径的对比。Counterpoint的分析师解释说，折叠屏手机通常上市初期销量高，第三周明显回落；而iPhone Duo在供应紧张的情况下，随着预订单交付持续攀升。如果这个趋势延续，iPhone Duo可能在第四周累计销量上就超过三星系列。"
     },
     {
       "type": "story",
       "article_index": 22,
       "category": "Apple",
-      "title": "苹果Apple TV应用启动18天假日每日特惠促销",
-      "source_url": "https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion/",
-      "text": "苹果在美国区的Apple TV应用里搞了个假日每日特惠，接下来18天，每天推一个不同的影视内容折扣。活动上线的时候，打头阵的是《欢乐酒店》全11季275集，卖14.99美元。苹果没有公布完整的优惠清单，不过Reddit上已经有用户发现，疑似第二项是4K版的《蝙蝠侠》四部经典合集，9.99美元。这里说一下背景。苹果过去几年的假日促销，经常拿整部剧或者系列电影合集来打折，比如《广告狂人》《绝命毒师》《黑名单》《豪斯医生》，还有《疾速追杀》《王牌大贱谍》《饥饿游戏》这些系列。所以这个活动算是苹果的一个年末传统。现在用户正根据促销横幅里部分露出来的海报猜后面的优惠，有人猜会有《超感神探》全剧和《十一罗汉》三部曲。对喜欢收藏数字版影视的人来说，这18天可以每天去商店标签页看一眼，碰到想看的整剧低价拿下，比平时划算不少。"
+      "title": "苹果App Store将支持团体与机构多席位订阅",
+      "source_url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/",
+      "text": "苹果App Store要支持一种新的订阅方式了：团体和机构可以批量购买多席位订阅。简单说，就是一份订阅可以分给多个人用。苹果新的StoreKit文档说明了开发者怎么配置和销售这类订阅。团体购买允许用户为最多100人购买订阅，包括自己，然后邀请成员加入。机构则可以通过Apple Business和Apple School Manager批量购买不限数量的席位，再分配给个人用户。这个功能在今年WWDC上已经预告过。规则上有几点值得注意：购买团体订阅的人要为全部席位付费，不管席位有没有被使用，所有席位同一天续订；增加席位随时可以，减少席位要等到续订时生效。支持家庭共享的订阅，只有购买者能和家人共享，其余席位仅供个人使用。开发者可以在低至iOS 15、iPadOS 15、macOS 12的设备上支持团体购买，但部分新接口需要iOS 27.3等新系统。"
     },
     {
       "type": "story",
       "article_index": 23,
       "category": "Apple",
-      "title": "WhatsApp停止支持旧版iOS 警告安全漏洞风险",
-      "source_url": "https://www.macrumors.com/2026/11/30/whatsapp-drops-support-older-iphones/",
-      "text": "WhatsApp把最低支持的iOS版本从15.1提高到了15.5，这意味着一些老iPhone用户可能没法继续用了。受影响的机型包括iPhone 6s、iPhone 6s Plus、第一代iPhone SE、iPhone 7和iPhone 7 Plus，这些设备最高只能升级到iOS 15.8.8，达不到15.5以上的要求。WhatsApp给出的理由很直接：他们的安全团队检测到有恶意软件正在利用旧版iOS的漏洞感染设备。所以他们已经对检测到受损的账户强制登出，用户必须更新系统之后才能重新登录。这里交代一下来龙去脉。WhatsApp今年6月就预告过要淘汰部分iOS版本，更早在2025年6月，已经彻底停止支持iPhone 5s、iPhone 6和iPhone 6 Plus。这次调整针对的是还在用这些旧机型的用户。"
+      "title": "Anthropic推出首款Apple Watch版Claude应用",
+      "source_url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
+      "text": "Anthropic把Claude带到了Apple Watch上，这是它的首款手表应用。用户可以在手表上用语音发起新对话，或者继续已有的会话，还能切换模型、选择语音、更改语言、调整语速。应用提供表盘复杂功能，可以快速唤起语音模式。它可以根据设置访问位置、日历和提醒事项，但不能创建或修改日历与提醒。所有套餐都能用，包括免费版，需要watchOS 26及以上，配对手表还得安装最新版iPhone端Claude应用。背景上，9to5Mac说Anthropic由此先于OpenAI把AI助手带到了Apple Watch，Meta此前已经把Muse助手引入这个平台。Anthropic表示，手表端在连接Wi-Fi或蜂窝网络时可以脱离iPhone使用，但登录状态大约两周后需要用iPhone刷新一次。"
     },
     {
       "type": "story",
       "article_index": 24,
       "category": "Apple",
-      "title": "Beats 360 降至 249 美元 成 AirPods Max 2 的 Cyber Monday 替代选择",
-      "source_url": "https://appleinsider.com/articles/26/11/30/at-just-249-beats-360-are-a-great-cyber-monday-alternative-to-airpods-max-2?utm_source=rss",
-      "text": "Cyber Monday促销期间，Beats 360无线降噪耳机在亚马逊降到了249美元，比350美元的常规零售价便宜了100多美元，黑色和云色都有货。报道说这是这款耳机迄今的最低价，并把它定位成AirPods Max 2之外的一个替代选择。当然，AirPods Max 2同期也有自己的Cyber Monday优惠。这里简单说一下背景。Beats是苹果旗下的耳机品牌，Beats 360是头戴式的主动降噪产品，定位上和AirPods Max有重叠，但价格通常更低。这次降价属于美国年末购物季Cyber Monday的限时促销。报道没有给出促销的截止时间，也没有披露销量或者库存数据，所以想入手的话得留意活动什么时候结束。对消费者来说，如果你在找一款头戴降噪耳机，又觉得AirPods Max 2偏贵，那249美元的Beats 360在价格上确实有吸引力。"
+      "title": "代码显示本田汽车或将支持苹果钱包车钥匙",
+      "source_url": "https://appleinsider.com/articles/26/12/01/apple-car-key-could-soon-make-its-way-to-select-honda-vehicles?utm_source=rss",
+      "text": "有代码迹象显示，本田汽车可能快要支持苹果钱包车钥匙了。MacRumors撰稿人Aaron Perris在苹果后端代码里发现，本田新被列为数字车钥匙支持厂商。这意味着部分本田车型可能即将支持用iPhone或Apple Watch锁车、解锁和启动车辆。不过目前还没有具体车型和上线时间的信息。背景是，苹果车钥匙功能2020年推出，现在已经有奥迪、宝马、现代、丰田、沃尔沃、保时捷、梅赛德斯-奔驰等30多家厂商支持。苹果在WWDC 2025上曾列出计划加入车钥匙支持的品牌，其中就包括本田旗下豪华品牌讴歌。按以往规律，厂商出现在后端代码后，功能通常在数周到数月内上线。对本田车主来说，如果车型支持，以后出门可能就不用带实体车钥匙了；但具体哪些车能用，还得等官方公布。"
     },
     {
       "type": "closing",
@@ -216,158 +216,158 @@
   ],
   "sources": [
     {
-      "title": "习近平就法治宣传教育作重要指示 全国法治宣传教育大会召开",
-      "url": "https://tv.cctv.com/2026/11/30/VIDE3sV4uVNh8zTeeNk9d5yY261130.shtml",
+      "title": "广电总局部署微短剧专项治理 剑指低俗同质化",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741034.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "《跨境赌博防治条例》公布 2027年起施行",
-      "url": "https://www.zaobao.com.sg/news/china/story20261201-10083902",
+      "title": "DeepSeek开源华为昇腾平台生产级推理代码",
+      "url": "https://www.caixin.com/2026-12-02/102510689.html",
       "category": "国内新闻"
     },
     {
-      "title": "首个生物制造产业五年规划发布 2030年产值力争翻番",
-      "url": "https://www.caixin.com/2026-12-01/102510252.html",
+      "title": "农村饮水工程成摆设 央视曝光后两地成立调查组",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34605752",
       "category": "国内新闻"
     },
     {
-      "title": "12月1日起铁路12306可为他人代开电子发票",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740362.shtml",
+      "title": "“中餐”申遗成功 中国非遗项目增至46项",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741045.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "金正恩将对中国进行国事访问",
-      "url": "https://tv.cctv.com/2026/11/30/VIDEZL00uMIozvq64eOtRdU3261130.shtml",
+      "title": "中共中央举行纪念朱德诞辰140周年座谈会",
+      "url": "https://tv.cctv.com/2026/12/01/VIDE8a09zDahXGJYM1DoBRlf261201.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "九国签署全球首个防务银行章程",
-      "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+      "title": "强风暴袭击南加州 引发洪水山体滑坡一人失踪",
+      "url": "https://www.france24.com/en/americas/20261201-california-storm-prompts-emergency-rescues-flooding-intensifies",
       "category": "国际政治"
     },
     {
-      "title": "波兰总统否决放宽堕胎限制法案",
-      "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
+      "title": "也门政府军多线猛攻胡塞武装 马里卜激战持续",
+      "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "美法官裁定亲巴学者可被驱逐",
-      "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
+      "title": "爱沙尼亚以国家安全为由关闭俄罗斯边境至少半年",
+      "url": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage",
       "category": "国际政治"
     },
     {
-      "title": "伊朗女博主因分享导弹照片被终审判死刑",
-      "url": "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
+      "title": "福特将结束德国科隆整车生产 约2300个岗位受影响",
+      "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf",
       "category": "国际政治"
     },
     {
-      "title": "刚果（金）埃博拉疫情死亡人数超6000",
-      "url": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
+      "title": "巴拉圭前第一夫人因乌埃诺银行案被捕",
+      "url": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "苹果公布2026年度播客榜单 《犯罪迷》登顶",
-      "url": "https://deadline.com/2026/11/apple-top-podcasts-2026-crime-junkie-joe-rogan-giggly-squad-1237235829/",
+      "title": "橙县机场移除约翰·韦恩冠名",
+      "url": "https://www.hollywoodreporter.com/news/general-news/john-wayne-name-stripped-orange-county-airport-1236766632/",
       "category": "娱乐文化"
     },
     {
-      "title": "昆汀·塔伦蒂诺松口：或不再拍完第十部就退休",
-      "url": "https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
+      "title": "《星球大战：星际战机》预告片创纪录",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/star-wars-starfighter-trailer-ryan-gosling-1236766648/",
       "category": "娱乐文化"
     },
     {
-      "title": "第36届哥谭奖揭晓 颁奖季正式启动",
-      "url": "https://variety.com/2026/film/awards/gotham-awards-winners-1236961168/",
+      "title": "《巨兽！》配乐被奥斯卡取消资格",
+      "url": "https://variety.com/2026/film/awards/behemoth-score-ineligible-oscars-tony-gilroy-slams-decision-1236962570/",
       "category": "娱乐文化"
     },
     {
-      "title": "DirecTV推出Netflix、HBO Max与Apple TV捆绑套餐",
-      "url": "https://variety.com/2026/shopping/news/directv-svod-netflix-hbo-max-apple-tv-bundle-deal-dec-2026-1236961257/",
+      "title": "演员迈克尔·凯恩去世 享年93岁",
+      "url": "https://variety.com/2026/film/news/michael-caine-best-films-stream-online-1236962207/",
       "category": "娱乐文化"
     },
     {
-      "title": "亚马逊纪录片聚焦SBF 导演解释片名问号",
-      "url": "https://www.hollywoodreporter.com/tv/tv-features/the-boy-who-stole-billions-director-explains-question-mark-1236765087/",
+      "title": "《十一罗汉》新作导演大卫·雷奇称计划交付该片 布拉德·皮特此前称2027年底才可能开拍",
+      "url": "https://variety.com/2026/film/columns/oceans-14-director-david-leitch-four-months-to-shoot-1236962648/",
       "category": "娱乐文化"
     },
     {
-      "title": "Anthropic称发现可破解抗量子加密标准的方法 并推迟下一代模型预训练",
-      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "title": "家长就谷歌校园AI政策提起集体诉讼",
+      "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
       "category": "消费科技"
     },
     {
-      "title": "谷歌调整政策：搜索历史与AI训练权限解耦",
-      "url": "https://www.ithome.com/1/034/771.htm",
+      "title": "Meta的AI挂件Muse Charm正式开售",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
       "category": "消费科技"
     },
     {
-      "title": "中国扩大机器人及零部件出口管制 12月29日生效",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "title": "携程第三财季营收192.53亿元 净利同比降75.75%",
+      "url": "https://www.ithome.com/1/035/383.htm",
       "category": "消费科技"
     },
     {
-      "title": "英国首相伯纳姆证实：养老金部门网络攻击很可能由AI助力实施",
-      "url": "https://www.ithome.com/1/034/765.htm",
+      "title": "关税与税收推高锂电池价格 五年来第二次上涨",
+      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
       "category": "消费科技"
     },
     {
-      "title": "Valve取消明年2月Steam Next Fest 称审核积压严重",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "title": "施乐打印机二维码过期域名跳转色情网站",
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
       "category": "消费科技"
     },
     {
-      "title": "苹果升级对OpenAI诉讼 指控前硬件高管离职前克隆工作Mac",
-      "url": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
+      "title": "苹果Apple Pay反垄断集体诉讼获准继续推进",
+      "url": "https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case/",
       "category": "Apple"
     },
     {
-      "title": "间谍软件伪装成网络测试应用在App Store存活六个月",
-      "url": "https://www.macrumors.com/2026/11/30/app-store-spyware-issue/",
+      "title": "报告：iPhone Duo第三周销量反超三星折叠屏37%",
+      "url": "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week/",
       "category": "Apple"
     },
     {
-      "title": "苹果Apple TV应用启动18天假日每日特惠促销",
-      "url": "https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion/",
+      "title": "苹果App Store将支持团体与机构多席位订阅",
+      "url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/",
       "category": "Apple"
     },
     {
-      "title": "WhatsApp停止支持旧版iOS 警告安全漏洞风险",
-      "url": "https://www.macrumors.com/2026/11/30/whatsapp-drops-support-older-iphones/",
+      "title": "Anthropic推出首款Apple Watch版Claude应用",
+      "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
       "category": "Apple"
     },
     {
-      "title": "Beats 360 降至 249 美元 成 AirPods Max 2 的 Cyber Monday 替代选择",
-      "url": "https://appleinsider.com/articles/26/11/30/at-just-249-beats-360-are-a-great-cyber-monday-alternative-to-airpods-max-2?utm_source=rss",
+      "title": "代码显示本田汽车或将支持苹果钱包车钥匙",
+      "url": "https://appleinsider.com/articles/26/12/01/apple-car-key-could-soon-make-its-way-to-select-honda-vehicles?utm_source=rss",
       "category": "Apple"
     }
   ],
-  "audio_url": "podcast/01bbef3968fa754c.mp3",
+  "audio_url": "podcast/fd49b84a2bbb11b5.mp3",
   "article_audio": {
-    "0": "podcast/01bbef3968fa754c/article-01.mp3",
-    "1": "podcast/01bbef3968fa754c/article-02.mp3",
-    "2": "podcast/01bbef3968fa754c/article-03.mp3",
-    "3": "podcast/01bbef3968fa754c/article-04.mp3",
-    "4": "podcast/01bbef3968fa754c/article-05.mp3",
-    "5": "podcast/01bbef3968fa754c/article-06.mp3",
-    "6": "podcast/01bbef3968fa754c/article-07.mp3",
-    "7": "podcast/01bbef3968fa754c/article-08.mp3",
-    "8": "podcast/01bbef3968fa754c/article-09.mp3",
-    "9": "podcast/01bbef3968fa754c/article-10.mp3",
-    "10": "podcast/01bbef3968fa754c/article-11.mp3",
-    "11": "podcast/01bbef3968fa754c/article-12.mp3",
-    "12": "podcast/01bbef3968fa754c/article-13.mp3",
-    "13": "podcast/01bbef3968fa754c/article-14.mp3",
-    "14": "podcast/01bbef3968fa754c/article-15.mp3",
-    "15": "podcast/01bbef3968fa754c/article-16.mp3",
-    "16": "podcast/01bbef3968fa754c/article-17.mp3",
-    "17": "podcast/01bbef3968fa754c/article-18.mp3",
-    "18": "podcast/01bbef3968fa754c/article-19.mp3",
-    "19": "podcast/01bbef3968fa754c/article-20.mp3",
-    "20": "podcast/01bbef3968fa754c/article-21.mp3",
-    "21": "podcast/01bbef3968fa754c/article-22.mp3",
-    "22": "podcast/01bbef3968fa754c/article-23.mp3",
-    "23": "podcast/01bbef3968fa754c/article-24.mp3",
-    "24": "podcast/01bbef3968fa754c/article-25.mp3"
+    "0": "podcast/fd49b84a2bbb11b5/article-01.mp3",
+    "1": "podcast/fd49b84a2bbb11b5/article-02.mp3",
+    "2": "podcast/fd49b84a2bbb11b5/article-03.mp3",
+    "3": "podcast/fd49b84a2bbb11b5/article-04.mp3",
+    "4": "podcast/fd49b84a2bbb11b5/article-05.mp3",
+    "5": "podcast/fd49b84a2bbb11b5/article-06.mp3",
+    "6": "podcast/fd49b84a2bbb11b5/article-07.mp3",
+    "7": "podcast/fd49b84a2bbb11b5/article-08.mp3",
+    "8": "podcast/fd49b84a2bbb11b5/article-09.mp3",
+    "9": "podcast/fd49b84a2bbb11b5/article-10.mp3",
+    "10": "podcast/fd49b84a2bbb11b5/article-11.mp3",
+    "11": "podcast/fd49b84a2bbb11b5/article-12.mp3",
+    "12": "podcast/fd49b84a2bbb11b5/article-13.mp3",
+    "13": "podcast/fd49b84a2bbb11b5/article-14.mp3",
+    "14": "podcast/fd49b84a2bbb11b5/article-15.mp3",
+    "15": "podcast/fd49b84a2bbb11b5/article-16.mp3",
+    "16": "podcast/fd49b84a2bbb11b5/article-17.mp3",
+    "17": "podcast/fd49b84a2bbb11b5/article-18.mp3",
+    "18": "podcast/fd49b84a2bbb11b5/article-19.mp3",
+    "19": "podcast/fd49b84a2bbb11b5/article-20.mp3",
+    "20": "podcast/fd49b84a2bbb11b5/article-21.mp3",
+    "21": "podcast/fd49b84a2bbb11b5/article-22.mp3",
+    "22": "podcast/fd49b84a2bbb11b5/article-23.mp3",
+    "23": "podcast/fd49b84a2bbb11b5/article-24.mp3",
+    "24": "podcast/fd49b84a2bbb11b5/article-25.mp3"
   },
   "tts_model": "qwen-audio-3.1-tts-flash",
   "tts_voice": "longshuo_v3.1",
