@@ -147,7 +147,7 @@ class PublicImageRedirects(HTTPRedirectHandler):
         return super().redirect_request(request, fp, code, msg, headers, newurl)
 
 
-def load_image(url):
+def download_image(url):
     public_image_host(url)
     request = Request(url, headers={"User-Agent": "TheDailyNoise/1.0", "Accept": "image/*"})
     opener = build_opener(PublicImageRedirects(), HTTPSHandler(context=ssl.create_default_context()))
@@ -164,6 +164,10 @@ def load_image(url):
         mime = "image/webp"
     else:
         raise ValueError("Unsupported image data")
+    return data, mime
+
+
+def image_data_url(data, mime):
     return f"data:{mime};base64," + base64.b64encode(data).decode("ascii")
 
 
@@ -188,13 +192,14 @@ def review_image(article, sources, url, key, excluded=(), model="qwen3-vl-flash"
             "\n提供图片的文章：" + source["title"]
         )
         try:
+            data, mime = download_image(image)
             result = chat(url, key, model, [{"role": "user", "content": [
-                {"type": "image_url", "image_url": {"url": load_image(image)}},
+                {"type": "image_url", "image_url": {"url": image_data_url(data, mime)}},
                 {"type": "text", "text": prompt},
             ]}], temperature=0.1, max_tokens=380)
             caption = result.get("caption")
             if result.get("match") is True and isinstance(caption, str) and 10 <= len(caption.strip()) <= 100:
-                accepted.append((image, source["publisher"], source["url"], caption.strip()))
+                accepted.append((image, source["publisher"], source["url"], caption.strip(), data))
                 break
         except (OSError, ValueError, KeyError, TypeError, IndexError, AttributeError) as error:
             print("Image review unavailable:", error.code if isinstance(error, HTTPError) else type(error).__name__, flush=True)
@@ -215,7 +220,7 @@ def vision_connection():
     probe_image = "https://p1.img.cntv.cn/photoworkspace/contentimg/2026/11/23/2026112319595746517.jpg"
     if key:
         try:
-            probe_data = load_image(probe_image)
+            probe_data = image_data_url(*download_image(probe_image))
         except (OSError, ValueError):
             print("Visual review probe photo unavailable", flush=True)
             return "", "", ""
@@ -265,11 +270,11 @@ def audit_edition_images(articles, items):
     published, seen_images = [], set()
     for (article, _), approved in zip(reviewed, images):
         article["image"] = ""
-        for image, publisher, source_url, caption in approved:
+        for image, publisher, source_url, caption, data in approved:
             identity = image_identity(image)
             if identity not in seen_images:
                 seen_images.add(identity)
-                article.update(image=image, image_publisher=publisher, image_source_url=source_url, image_caption=caption)
+                article.update(image=image, image_data=data, image_publisher=publisher, image_source_url=source_url, image_caption=caption)
                 break
         published.append(article)
     print("Prepublication review:", len(published), "stories;",

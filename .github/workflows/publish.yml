@@ -100,12 +100,15 @@ jobs:
           DEEPSEEK_MODEL: deepseek-chat
           DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
           DASHSCOPE_WORKSPACE_ID: ${{ secrets.DASHSCOPE_WORKSPACE_ID }}
-        run: python3 scripts/publish.py
+        run: |
+          python3 -m pip install --quiet 'Pillow>=11,<14'
+          python3 scripts/publish.py
       - name: Validate generated artifacts
         if: ${{ steps.edition.outputs.already_published != 'true' }}
         run: |
           python3 - <<'PY'
           from pathlib import Path
+          import re
           import xml.etree.ElementTree as ET
           html=Path('docs/index.html').read_text(encoding='utf-8')
           assert html.lower().startswith('<!doctype html>')
@@ -115,6 +118,13 @@ jobs:
           assert len(items)==25, f'Expected 25 stories (5 categories × 5), got {len(items)}'
           assert html.count('class="category-panel"') == 5, 'Expected five category panels'
           assert html.count('class="story"') == 25, 'Expected twenty-five article cards'
+          photos = re.findall(r'<figure><img src="([^"]+)"', html)
+          assert all(re.fullmatch(r'news-images/[a-f0-9]{64}\.webp', photo)
+                     and (Path('docs') / photo).is_file() for photo in photos), 'Missing site-hosted news image'
+          feed_photos = root.findall('.//{http://search.yahoo.com/mrss/}content')
+          assert [node.get('url') for node in feed_photos] == [
+              'https://the-daily-noise.pages.dev/' + photo for photo in photos
+          ], 'News images differ between HTML and RSS'
           PY
       - name: Install audio tools
         if: ${{ steps.edition.outputs.already_published != 'true' && !inputs.preview_only }}
@@ -172,6 +182,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/index.html docs/feed.xml docs/apple-touch-icon.png docs/icon.svg docs/podcast/latest.json docs/podcast/latest.txt
           git add -A docs/podcast/
+          if [ -d docs/news-images ]; then
+            git add -A docs/news-images/
+          fi
           if [ -f scripts/cosyvoice-v3.5-flash.voice ]; then
             git add scripts/cosyvoice-v3.5-flash.voice
           fi

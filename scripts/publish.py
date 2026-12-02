@@ -15,6 +15,7 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 
 from editorial_review import UnverifiedStory, audit_edition_images, audit_story, non_chinese_fields
+from news_images import store_image
 from text_completion import text_completion
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -675,7 +676,7 @@ def render(articles, version):
         context = a["context"].strip()
         article_entities = {e["name"]: e["definition"] for e in a.get("entities", [])}
         seen_terms = set()
-        image = safe_image(a.get("image", ""))
+        image = a.get("image", "")
         photo = ""
         if image:
             credit = esc(a.get("image_publisher", a["publisher"]))
@@ -1032,7 +1033,7 @@ podcastAudio.addEventListener('ended',()=>{podcastStatus.textContent='播放完�
     for a in articles:
         item = ET.SubElement(channel, "item")
         if a.get("image"):
-            ET.SubElement(item, "{http://search.yahoo.com/mrss/}content", {"url": a["image"], "medium": "image"})
+            ET.SubElement(item, "{http://search.yahoo.com/mrss/}content", {"url": urllib.parse.urljoin(BASE, a["image"]), "medium": "image"})
         for tag, value in (("title", a["title"]), ("link", a["source_url"]), ("guid", a["source_url"]), ("pubDate", email.utils.format_datetime(dt.datetime.fromisoformat(a["published"]))), ("description", a["summary"] + "\n\n来龙去脉：" + a["context"] + "\n来源：" + a["publisher"])):
             node = ET.SubElement(item, tag)
             node.text = value
@@ -1063,6 +1064,14 @@ def main():
     articles = audit_edition_images(articles, items)
     if len(articles) != len(CATEGORIES) * STORIES_PER_CATEGORY:
         raise ValueError("Incomplete edition: expected " + str(len(CATEGORIES) * STORIES_PER_CATEGORY) + " stories")
+    for article in articles:
+        approved_data = article.pop("image_data", None)
+        article["image"] = ""
+        if approved_data is not None:
+            try:
+                article["image"] = store_image(approved_data, DOCS)
+            except ValueError as error:
+                print("Approved image could not be prepared:", str(error), flush=True)
     version = next_version()
     render(articles, version)
     print("Published articles:", len(articles), "version:", version)
