@@ -1,213 +1,213 @@
 {
-  "date": "2026-12-03",
-  "edition_id": "1f280f42252192b9",
+  "date": "2026-12-04",
+  "edition_id": "eee4661366abef45",
   "status": "audio_ready",
   "narration_style": "podcast",
-  "title": "THE DAILY NOISE · 2026-12-03",
+  "title": "THE DAILY NOISE · 2026-12-04",
   "segments": [
     {
       "type": "opening",
-      "text": "欢迎收听每日噪音。现在是12月3日的新闻时间。接下来，聊聊今天值得关注的几件事。"
+      "text": "欢迎收听每日噪音。现在是12月4日的新闻时间。接下来，聊聊今天值得关注的几件事。"
     },
     {
       "type": "story",
       "article_index": 0,
       "category": "国内新闻",
-      "title": "中办国办发文：扭转唯分应试导向，2030年扩大免费教育",
-      "source_url": "https://www.zaobao.com.sg/news/china/story20261203-10096410",
-      "text": "中央和国务院发了一份文件，要扭转基础教育里唯分数的倾向。简单说，就是以后不能再拿升学率、中高考状元、名校率来评价和奖励学校、老师、学生了。地方党委和政府也不能再给教育部门和学校下达升学指标。这份文件还定了两个时间点：到2030年，九年义务教育优质均衡水平要显著提升，免费教育范围稳步扩大，普通高中学位持续增加；到2035年还有更长远的目标。这背后其实是全国性的顶层设计，直接约束地方政府的考核方式。文件还提到要稳慎推进人工智能应用，加强学生的人工智能素养教育，同时涉及双减、校外培训治理、小班化教学和教师队伍建设。对普通家庭来说，最直接的影响是评价学校的尺子要变了，不再只看分数和升学率，孩子的成长路径可能会更多元。"
+      "title": "30余家平台和支付机构因“无感借贷”被约谈",
+      "source_url": "https://finance.caixin.com/2026-12-04/102511515.html",
+      "text": "你在网上买东西、扫码付款的时候，有没有过这种经历：稀里糊涂就开通了一笔贷款，或者付款时贷款排在第一位，想关掉还特别麻烦。这就是所谓的“无感借贷”，用户在自己没明显察觉的情况下，被动开通或使用了信贷服务。12月2日，中国互联网金融协会和中国支付清算协会在北京联合约谈了30多家主要互联网平台和支付机构，央行有关司局负责人也到场指导。会议通报的问题很具体：有的平台默认开通贷款产品，有的把贷款设成首选付款方式，有的退出贷款流程特别繁琐，还有的订单和收银台页面把付款和信贷服务混在一起，不说明这是金融产品、服务主体是谁，免密支付里也没充分保障客户的知情权和选择权。说白了，这些做法都碰到了消费者的知情权和选择权。下一步，两协会要开展常态化专项监测和排查，逐项核验整改成效，发布负面典型案例，通报违规机构名单，整改不力的还要移送金融管理部门。"
     },
     {
       "type": "story",
       "article_index": 1,
       "category": "国内新闻",
-      "title": "工信部拟制定人形机器人伦理设计强制性国家标准",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
-      "text": "工信部12月2日发了一个公示，要给人形机器人制定伦理设计的强制性国家标准，现在正在公开征求意见。这个标准打算覆盖人形机器人的全生命周期，围绕数据隐私、算法、人机交互、社会公平、责任追溯这些方面提出规范，目的是补上国内人形机器人伦理领域强制标准的空白。为什么现在要管？因为人形机器人正快速进入家庭陪护、养老医疗、儿童看护、公共服务这些高频贴身交互的场景，但行业一直缺少统一的刚性伦理规范。拟议的标准里有一些具体要求，比如开机要持续提示机器人身份，限制过度情感陪伴，亲密肢体交互需要用户主动确认，还要配备情感模式一键关闭功能，禁止诱导用户产生情感依赖，设备要绑定唯一不可篡改的编码。对普通人来说，这意味着未来机器人陪在身边时，会有更明确的边界和保护。"
+      "title": "外交部要求日方停止海空领域侵权挑衅",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml",
+      "text": "12月3日，外交部发言人毛宁在例行记者会上回应了近期日方在海空领域的动作。她说，针对日方的侵权挑衅行为，中方已经提出交涉，日方对此是清楚的。毛宁还表示，日方应当深刻反思纠错，立即停止一切侵权挑衅举动。这里需要说明的是，外交部例行记者会是官方对外表态的常规场合，这类表态通常代表中方对相关问题的正式立场。不过，这次发布没有披露挑衅行为的具体时间、地点和方式，也没有说明中方交涉是在哪个层级、具体谈了什么。所以目前能确认的是中方已经交涉、态度明确，后续进展还要看官方进一步发布。对关注中日关系的人来说，这条消息的分量在于，它把近期海空领域的分歧摆到了台面上，也说明中方要求日方先停下来。"
     },
     {
       "type": "story",
       "article_index": 2,
       "category": "国内新闻",
-      "title": "数字人民币薪资发放扩容，多所江苏高校工资走数币钱包",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-03/10741750.shtml",
-      "text": "江苏多所高校最近通知，从11月起，教职工的工资和绩效会逐步通过数字人民币钱包发放。涉及的学校包括扬州大学、南通大学、江苏师范大学等。数字人民币发工资的好处是，钱从银行端直达个人钱包，环节更少，支付不需要经过第三方平台中转，还支持弱网甚至离线支付。但有一个现实问题：房贷、信用卡、水电这些绑定银行卡的自动代扣，目前普遍不能直接从数字人民币钱包划扣。其实数字人民币发薪之前已经在深圳、雄安、常熟、梅州、福建等地零星落地过，这次是多所高校同步推进，覆盖在编和人事代理人员，从补贴转向稳定薪资的主渠道。截至今年9月末，全国已开展数字人民币业务的地区累计交易43亿笔，金额约31万亿元。对教职工来说，工资到账方式变了，日常支付更方便，但自动扣款还得另想办法。"
+      "title": "中老铁路开通运营五周年 客货运输双增长",
+      "source_url": "https://www.news.cn/world/20261204/c08400c8b988421f918c75e5ab1efa43/c.html",
+      "text": "中老铁路到12月3日正好开通运营五周年。这条铁路2021年12月3日正式通车，连接中国昆明和老挝万象。五年下来，成绩单挺亮眼：累计发送旅客超过8200万人次，运输货物超过9600万吨，进出口货值突破1000亿元。客运方面，全线单月旅客发送量从开通初期的60万人次，最高涨到225万人次；昆明和万象之间的国际旅客列车从每天2列增加到4列，跨境席位从250个增加到420个，磨憨铁路口岸通关时间压缩到50分钟。货运方面，跨境货物品类从最初的10多种扩展到4000多种，运输范围通达国内31个省区市和老挝、泰国等25个国家和地区。这些数字背后是实实在在的成本变化：货物走中老铁路，万象到昆明的陆路运输成本下降40%到50%，老挝境内物流成本降低20%到40%。沿线还建了40多个产业物流园区，串联560多个旅游景点，带动景区、酒店、餐饮等消费增长超过35%。"
     },
     {
       "type": "story",
       "article_index": 3,
       "category": "国内新闻",
-      "title": "三件疑似中国被盗青铜器现身巴黎拍卖市场后撤拍",
-      "source_url": "https://international.caixin.com/2026-12-03/102511147.html",
-      "text": "三件疑似中国被盗的春秋时期青铜器，最近出现在法国巴黎的拍卖市场。国际拍卖行邦瀚斯原定12月10日拍卖，但因为拍品来源受到质疑，已经撤拍，联合国教科文组织也介入了。这三件青铜器被发现和中国被盗丢失文物信息发布平台公布的三件器物高度相似，形制、铭文甚至部分锈蚀痕迹都吻合。它们可能涉及1993年甘肃礼县和2009年山东枣庄的两起古墓盗掘案，拍卖估价合计约合人民币80万到123万元。撤拍发生在拍卖图录公布之后、正式开拍之前，来源质疑正是来自和官方被盗文物信息平台的比对。对关注文物回流的人来说，这次撤拍说明公开的被盗文物数据库正在发挥作用，但后续归属和追索还需要进一步确认。"
+      "title": "我国加快建设先进制造业集群",
+      "source_url": "https://tv.cctv.com/2026/12/03/VIDEElscbdnTqSQIAlsB26RI261203.shtml",
+      "text": "先进制造业集群这个词，听起来有点专业，其实可以理解成把一条产业链上的企业、科研机构集中布局、互相配合，形成规模效应。央视《新闻联播》的系列报道说，今年国家通过集群竞赛遴选、动态优胜劣汰等机制，深化“国家级引领、省级壮大、市级培育”三级发展格局，国家级先进制造业集群已经实现重点产业链全域贯通。报道举了几个例子：安徽智能网联新能源汽车集群有4000家企业协同布局，合肥、芜湖主攻整车和智能驾驶，安庆、宣城深耕动力电池和电驱底盘；徐州工程机械集群把160多万台设备接入同一个工业互联网平台，故障率下降四成；武汉光电子信息集群围绕院校布局，推动实验室成果就地转化。报道还说，今年国家级先进制造业集群累计培育了2500多家绿色工厂，集群正成为制造业智能化、绿色化升级的重要平台。"
     },
     {
       "type": "story",
       "article_index": 4,
       "category": "国内新闻",
-      "title": "李强在厦门与主要国际经济组织负责人举行“1+10”对话会",
-      "source_url": "https://tv.cctv.com/2026/12/02/VIDEi9Cl6xooFkxPn91nYOvl261202.shtml",
-      "text": "12月2日，国务院总理李强在厦门和主要国际经济组织负责人举行了一场“1+10”对话会。参加的有新开发银行、世界银行、国际货币基金组织、世贸组织、联合国贸发会议、国际劳工组织、经合组织、国际清算银行、金融稳定理事会和亚投行的负责人。李强在会上说，世界经济面临结构改革缓慢、技术壁垒增多、资本过度集中这些深层次问题，呼吁推进结构性改革、推动新技术普及共享与开放合作、加强国际金融风险防控与监管合作。各组织负责人表示，中国经济是世界经济的稳定力量和重要引擎，中国的“十五五”规划为世界提供了合作机遇。“1+10”对话会是中国总理和主要国际经济组织负责人之间的年度高层沟通机制。这次对话正值中国“十五五”开局之年，中方强调高质量发展对世界经济的贡献从规模与数量向质量与效益跃升，也回应了各方对多边主义和供应链稳定的关切。"
+      "title": "大额存单新规落地 多家银行集中上新三年期产品",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-04/10742409.shtml",
+      "text": "大额存单要变规则了。个人和机构投资者的认购起点金额都下调一半，转让渠道也扩宽，新规明年3月施行。大额存单可以简单理解成门槛较高、利率通常比普通定期存款更有优势的存款产品，过去起点金额不低，转让也不太方便。这次起点减半、转让渠道扩宽，等于降低了个人和机构参与的门槛，也提升了存单的流动性。进入四季度以来，已经有不少商业银行加快大额存单上新步伐，近期这波“发行潮”里，三年期产品被更多银行集中发售。这背后反映的是银行在存款竞争和负债久期管理上的安排，也就是银行要提前锁定更长期限的存款资金。需要注意的是，新规明年3月才施行，具体执行节奏还要看各家银行的细则。对储户来说，门槛降低、转让更方便是好事，但买之前还是要看清利率、期限和提前支取规则，别只看起点低了就冲动下手。"
     },
     {
       "type": "story",
       "article_index": 5,
       "category": "国际政治",
-      "title": "美参议院将表决阻止美沙民用核协议",
-      "source_url": "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss",
-      "text": "美国参议院可能最早本周投票，要阻止特朗普政府和沙特阿拉伯签的一份民用核合作协议。推动这件事的是民主党参议员马基和默克利，他们提了联合决议。反对的人担心什么？担心这份协议会让沙特更接近有能力造核武器，还可能引发地区军备竞赛。这份协议是30年的框架，依据美国《原子能法》第123条，允许美国向沙特出口民用核材料、设备和技术，里面还包括一项两年可行性研究，看沙特要不要在国内搞铀浓缩。特朗普7月宣布协议，8月提交国会，国会有90个连续会期日审查，协议最早12月生效。要拦下来，参众两院得在审查期结束前通过联合决议，并成为法律；如果特朗普否决，国会需要两院三分之二多数才能推翻。沙特王储穆罕默德·本·萨勒曼说过，如果伊朗获得核武器，沙特也会寻求核武器。所以这次表决，不只是程序问题，它关系到中东核扩散的风险。"
+      "title": "中国拟规范人与机器人情感关系",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "text": "中国正在给人和机器人的情感关系立规矩。工业和信息化部提出了一份规则草案，核心目标是遏制“过度情感陪伴”。什么意思呢？就是要求人形机器人必须持续提醒用户，自己不是人类。如果用户想和机器人有身体接触，得先表示同意。另外，机器人还得设一个“一键”关闭情感模式的功能。这份草案接下来会进入公开征求意见阶段。 为什么要管这个？工信部说，这个行业长期缺乏统一严格的伦理标准，人机情感纽带一旦扭曲，会威胁个人尊严和身心健康。中国是全球最大的人形机器人生产国，今年预计产量超过10万台。机器人正在快速进入家庭，用于养老、医疗和育儿。其实今年7月，中国已经实施过针对AI情感陪伴应用的规则，禁止未成年人使用虚拟伴侣。这次是把范围扩展到了人形机器人身上。 对普通用户来说，这意味着未来你家里的机器人可能会更频繁地“提醒”你它没有感情。想拥抱或者触碰它，需要你明确同意。"
     },
     {
       "type": "story",
       "article_index": 6,
       "category": "国际政治",
-      "title": "黎巴嫩向法国引渡叙利亚前将军哈桑",
-      "source_url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
-      "text": "黎巴嫩把叙利亚前总统巴沙尔·阿萨德的高级军事与安全顾问巴萨姆·哈桑引渡到了法国。哈桑11月18日在贝鲁特被捕，周三乘商业航班抵达巴黎戴高乐机场，由法国宪兵战争罪行办公室接管。法国2023年11月就对他发出逮捕令，指控他涉嫌共谋战争罪和反人类罪，涉及2013年8月大马士革附近古塔地区的沙林毒气袭击。联合国确认那个地区使用了沙林；美方估计袭击造成超过1400人死亡，包括400多名儿童。哈桑曾主管叙利亚总统府军事与安全办公室，是总统府和化学武器项目核心军事研究中心之间的联络人，还担任亲阿萨德“国防力量”的参谋长，并协助管理叙利亚与伊朗的军事关系。这次引渡依据的是普遍管辖权原则，也就是一个国家可以对严重国际罪行行使管辖，不管罪行发生在哪里。这是阿萨德政府2024年12月被推翻后，追究前官员责任的重要进展。"
+      "title": "加沙医院燃料短缺威胁透析等医疗服务",
+      "source_url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss",
+      "text": "加沙的医院快没燃料了，这直接威胁到透析这类救命的医疗服务。加沙卫生部12月2日宣布，因为世界卫生组织告知后续燃料供应的资金没有着落，对加沙医疗机构的燃料运送已经停止。卫生部启动了最高级别的应急计划，开始配给剩下的燃料。他们警告说，只能维持最低限度的医疗服务五到六天。具体措施包括手术室容量减半、取消非紧急手术、氧气产量减半。 背景是，加沙城中央救护站的主发电机已经在12月3日因为缺燃料停运。加沙城的希法医院有270名肾衰竭患者依赖透析，但只有58台透析机。世卫组织总干事谭德塞警告，燃料短缺可能让加沙关键的救生医疗停摆。加沙卫生部门称，自2023年10月战争爆发以来，已有74808名巴勒斯坦人死亡、176416人受伤。 对当地居民来说，这意味着接下来几天，非紧急的手术会被推迟，需要透析的病人可能无法得到及时治疗，氧气供应也会减少。"
     },
     {
       "type": "story",
       "article_index": 7,
       "category": "国际政治",
-      "title": "毛里塔尼亚近海移民船倾覆，逾百人恐死亡",
-      "source_url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-      "text": "联合国说毛里塔尼亚近海发生了一起“悲惨船只事故”。一艘载有300多人的船，大约两周前从塞内加尔渔镇巴尔尼出发，试图前往欧洲，途中遇到恶劣海况后搁浅。一名当地官员告诉BBC，大约224人失踪，死亡人数恐怕超过一百。不过各方对具体伤亡数字还存在混乱，当局正在核实。国际移民组织上个月说，今年西非海岸已经记录了至少454人死亡或失踪。西非移民常走大西洋路线前往欧洲，近年因为冲突、专制统治和贫困，持续有人外流。这次事故是近期该海域又一起重大船难，塞内加尔出发地巴尔尼的社区受到直接冲击。对普通听众来说，需要知道的是，这类数字往往在救援和核实过程中会变化，但超过百人恐死亡，已经是很严重的悲剧。"
+      "title": "加拿大人权博物馆馆长因巴勒斯坦展览争议辞职",
+      "source_url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+      "text": "加拿大人权博物馆的馆长辞职了，导火索是一场关于巴勒斯坦的展览。位于温尼伯的这家博物馆的首席执行官伊莎·汗周四向员工宣布辞职，结束六年任期。争议焦点是今年6月开幕的展览《巴勒斯坦被连根拔起：灾难的过去与现在》。这个展览探讨的是1948年约75万巴勒斯坦人流离失所的历史。部分犹太裔加拿大团体批评展览咨询不足、视角过窄。汗表示，董事会环境已经不再尊重和富有成效。 来龙去脉是，批评方欢迎辞职，并要求暂停展览；支持方对汗离职表示难过，呼吁捍卫策展独立性。加拿大文化部长感谢了汗的服务。这件事反映出西方国家围绕巴以叙事在公共文化机构中的持续张力。 对普通观众来说，这场争议不只是关于一个展览。它关系到公共博物馆能不能独立策展，也关系到不同社群的历史叙事如何被呈现。汗的离职让展览的命运变得不确定，但争论不会就此结束。"
     },
     {
       "type": "story",
       "article_index": 8,
       "category": "国际政治",
-      "title": "美国八州家长起诉谷歌，要求校园产品移除Gemini",
-      "source_url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss",
-      "text": "美国八个州的一群家长在得克萨斯州联邦法院对谷歌提起集体诉讼，说谷歌的课堂产品“极其危险”，通过学校渠道向学生推广Gemini人工智能，损害学生的批判性思维能力。诉讼不寻求金钱赔偿，而是要求法院命令谷歌从校园产品中移除Gemini，或者让家长自己决定是否启用。诉状称，谷歌Chromebook在美国课堂占有率约80%，全球超过1.5亿学生在校使用谷歌产品，并指谷歌8月在未通知家长和校方的情况下，对所有学校默认开启Gemini。谷歌回应说，其工具旨在支持课堂学习，并已向学校和教育者提供控制权；11月谷歌宣布对中小学生账户默认关闭Gemini。此前纽约和洛杉矶两大校区已经宣布暂停学生使用生成式AI一年。这件事的影响在于，它把校园里AI工具的使用边界，推到了法庭上。"
+      "title": "美国北卡罗来纳州清真寺遭炸弹威胁",
+      "source_url": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
+      "text": "美国北卡罗来纳州罗利伊斯兰协会据报收到炸弹威胁，协会出于预防关闭了设施。美国伊斯兰关系委员会公布了疑似威胁的副本，称爆炸物已安放在伊斯兰宗教中心，并警告“将流血”。当局尚未核实威胁的真实性，也没有人被捕。 背景是，该委员会2026年的民权报告称，2025年收到的涉穆斯林侵权投诉是1996年首份报告以来最多的。本周联邦调查局还在调查得州两座清真寺的火灾，地方官员怀疑是纵火。国会议员罗斯谴责了威胁，并承诺打击伊斯兰恐惧症。 对当地穆斯林社区来说，这意味着宗教场所的安全压力在上升。威胁虽然还没被证实，但协会选择关闭设施，说明他们不敢冒险。执法部门需要判断威胁是否可信，同时社区也在等待一个更安全的信号。"
     },
     {
       "type": "story",
       "article_index": 9,
       "category": "国际政治",
-      "title": "网传乌克兰“飞剑”无人机视频实为AI伪造",
-      "source_url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261202-ukraine-war-viral-flying-sword-bladed-drones-are-ai-fakes",
-      "text": "网上流传一段所谓乌克兰测试“飞剑”刀片无人机的视频，法国24电视台事实核查栏目指出，这段视频是人工智能生成的。原始素材来自波兰一个专门制作虚构军事科技的YouTube频道。相关帖文在X平台获得数百万次浏览，其中一条声称无人机攻击速度可达每小时450公里。原始视频里其实明确标注了使用AI生成，但社交平台传播的版本把说明删掉了。报道说，名为ShadowBreak International的公司曾试验过一款带刀片的无人机，并称其为“飞剑”，但该公司已经停止运营，没有公开证据显示这个装置已投入商用或供应给乌克兰军方。核查的关键线索是视频中无人机上的“AIRO”标识：美国确有一家同名无人机制造商，但标识不同，产品目录里也没有类似设备；而“AIRO”同时是波兰一个YouTube频道的名称，原视频比社交平台版本早数小时发布。"
+      "title": "联合国教科文组织将阿尔及利亚马赛克艺术列入非遗 摩洛哥不满",
+      "source_url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
+      "text": "联合国教科文组织12月3日把阿尔及利亚的釉面陶瓷马赛克艺术列入了人类非物质文化遗产名录，这引发了摩洛哥的不满。这种艺术叫zellige，是一种用复杂几何图案装饰宫殿、清真寺和传统民居的釉面陶瓷。阿尔及利亚驻联合国教科文组织大使梅拉贝称，该决定体现对“文化主权”的保护，并暗指摩洛哥；阿尔及利亚文化部长称这是“民族认同的新胜利”。教科文组织发言人表示，列入名录不等于承认所有权，双方应该“庆祝这一共享遗产”。摩洛哥官方尚未回应，多家摩洛哥媒体淡化了其意义。 来龙去脉是，zellige在马格里布地区流传数百年。阿尔及利亚与摩洛哥自2021年断交后关系持续紧张，核心争端包括西撒哈拉地位问题。两国此前还曾围绕长袍、饮食等文化传统发生争执。2022年阿迪达斯为阿尔及利亚国家队设计的球衣图案也引发过类似争议。"
     },
     {
       "type": "story",
       "article_index": 10,
       "category": "娱乐文化",
-      "title": "莱恩·约翰逊：下一部电影优先院线上映",
-      "source_url": "https://variety.com/2026/film/news/rian-johnson-movie-theaters-priority-knives-out-netflix-deal-1236962053/",
-      "text": "导演莱恩·约翰逊说，他的下一部电影会优先在院线上映。他之前和Netflix合作了两部《利刃出鞘》续集，但这次新片还没定发行方。约翰逊觉得，在流媒体上看电影太碎片化，让家庭观影“贬值”了。对他来说，一群人一起在影院看电影的体验最重要。2019年第一部《利刃出鞘》全球票房3.11亿美元，之后他和Netflix签了两部续集协议，《玻璃洋葱》和《唤醒死者》只做了有限院线上映。约翰逊还公开不认同Netflix联合CEO说影院模式“过时”的说法。所以这次表态，可以看作是他对影院体验的明确站队。对观众来说，如果新片优先院线，意味着能更早在大银幕上看到，而不是等流媒体上线。"
+      "title": "迪士尼增补沃尔玛前CEO麦克米伦进入董事会",
+      "source_url": "https://deadline.com/2026/12/disney-walmart-doug-mcmillon-board-directors-bob-iger-exits-1237240170/",
+      "text": "迪士尼的董事会要换人了。沃尔玛前首席执行官道格·麦克米伦将加入迪士尼董事会，2027年2月2日生效，接替即将离任的鲍勃·伊格尔。伊格尔的合同今年年底到期，本周他已经出席了最后一次董事会会议。麦克米伦今年1月刚从沃尔玛退休，在那家公司干了四十多年，2014年起担任首席执行官。他在任期间做过一个引发关注的决定：埃尔帕索枪击案发生后，沃尔玛宣布停售部分枪支弹药。迪士尼董事会保持12人规模，现任首席执行官乔什·达马罗今年早些时候已经进入董事会。这次人事安排的意义在于，伊格尔彻底退出后，迪士尼董事会将进入新的构成阶段，而麦克米伦带来的，是大型零售企业长期管理和公共议题应对的经验。"
     },
     {
       "type": "story",
       "article_index": 11,
       "category": "娱乐文化",
-      "title": "泰勒·斯威夫特获好莱坞女性领导力奖",
-      "source_url": "https://www.hollywoodreporter.com/news/general-news/taylor-swift-mindy-kaling-women-in-entertainment-event-1236766145/",
-      "text": "泰勒·斯威夫特在《好莱坞报道》女性娱乐盛典上拿到了雪莉·兰辛领导力奖。这个奖以首位执掌好莱坞制片厂的女性雪莉·兰辛命名，之前奥普拉·温弗瑞、梅丽尔·斯特里普都拿过。斯威夫特在演讲里说，女性在娱乐业长期成功仍然会被视为“可疑”，挑战旧体系会遭到体系反扑。同场活动上，明迪·卡灵获娱乐平等奖，还发布了年度女性权力百人榜，并向高中生颁发全额大学奖学金。斯威夫特这番话，其实点出了行业里一个现实：女性取得成就时，常被额外审视。这个奖和她的发言，也让更多人关注到娱乐业性别平等的问题。"
+      "title": "英国演员迈克尔·凯恩去世 享年93岁",
+      "source_url": "https://www.hollywoodreporter.com/lists/michael-caine-top-12-performances/",
+      "text": "英国演员迈克尔·凯恩去世了，享年93岁，时间是12月1日。他从影数十年，作品跨度很大，既有奥斯卡级别的剧情片，也有超级英雄电影和节日经典。他凭《汉娜姐妹》拿过奥斯卡奖，还和导演克里斯托弗·诺兰合作了八部影片。凯恩的职业生涯常被视为工作型演员的典范：他演过《阿尔菲》《教育丽塔》这样的严肃作品，也接演过大量B级片，后来因为《蝙蝠侠》三部曲里的管家阿尔弗雷德，被新一代观众熟知。诺兰称他是自己的幸运符。对普通观众来说，凯恩的意义在于他几乎贯穿了几代人的观影记忆，从文艺片影迷到超级英雄片观众，都能在银幕上认出他。"
     },
     {
       "type": "story",
       "article_index": 12,
       "category": "娱乐文化",
-      "title": "艾丽西亚·凯斯与Swizz Beatz宣布联合专辑",
-      "source_url": "https://variety.com/2026/music/news/alicia-keys-swizz-beatz-collaborative-album-lovers-rose-1236963651/",
-      "text": "艾丽西亚·凯斯和丈夫、制作人Swizz Beatz宣布要发联合专辑了，名字叫《Lovers Rose》，定在2027年2月5日发行，一共七首歌，融合R&B、奇卡诺灵魂乐和拉丁音乐。这是两人2010年结婚以来第一次推出完整合作专辑。凯斯还会在2月14日超级碗开幕式上演出。她说在超级碗前数日发片“意义特殊”，希望用音乐传递爱的力量。对歌迷来说，这既是夫妻俩首次完整合作，又赶上超级碗表演，曝光度会很高。专辑风格跨了R&B和拉丁音乐，也让人好奇他们会怎么融合。"
+      "title": "越南短片《梦是蜗牛》首闯戛纳短片竞赛 李美敬、杨燕子、吴建民任执行监制",
+      "source_url": "https://variety.com/2026/film/news/miky-lee-janet-yang-cannes-short-dream-is-a-snail-1236965150/",
+      "text": "一部越南短片闯进了戛纳。导演阮善安的《梦是蜗牛》成为首部入围戛纳短片金棕榈竞赛的越南短片。CJ集团副会长李美敬、前美国电影艺术与科学学院主席杨燕子、华美银行董事长兼首席执行官吴建民担任执行监制。影片由越南和韩国合拍，讲一名失意群演在抗衰老课堂上必须一动不动、任由蜗牛爬过身体的故事。它从3184部报名短片中入选戛纳短片竞赛的10部作品之一，在戛纳全球首映，此后在约40个电影节展映并获奖。该片获得CJ短片扶持计划支持，三位监制通过First Light StoryHouse投资亚洲创作者作品。这件事的影响在于，越南短片第一次站上戛纳短片竞赛的舞台，亚洲创作者的国际通道又多了一个具体案例。"
     },
     {
       "type": "story",
       "article_index": 13,
       "category": "娱乐文化",
-      "title": "Angie Martinez公开尘封30年图帕克访谈",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-features/tupac-tapes-interview-revelations-angie-martinez-1236767700/",
-      "text": "纽约电台主持人Angie Martinez把一段尘封30年的图帕克·夏库尔访谈完整公开了，做成四集Netflix视频播客《The Tupac Tapes With Angie Martinez》。访谈录制于1996年，是图帕克在拉斯维加斯遭枪击身亡前三个月。内容涉及东西海岸说唱对立、他对Biggie的报复动机，以及对Mobb Deep的露骨威胁。Martinez说当年如果播出，可能伤害他人、加剧危险局势。图帕克1996年9月遭枪击身亡，此案和东西海岸说唱之争长期被视为说唱史关键节点。访谈里图帕克说海岸对立“很蠢”，却又详述针对Biggie的报复动机；他对Faith Evans的说法和对方多次否认相矛盾。节目还请了Charlamagne Tha God、Joe Budden、RZA等首次收听并回应。"
+      "title": "美国诺氏百乐坊夜班清洁工投票成立工会",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/night-custodians-union-knotts-berry-farm-1236768632/",
+      "text": "美国加州诺氏百乐坊主题公园的夜班清洁工投票成立了工会。结果是26票赞成、9票反对，他们将加入国际劳工联盟Local 724。参与投票的35名员工包括全职、兼职和季节性工人。这个工会代表影视、主题公园等行业的工人，近年一直在推动诺氏百乐坊多个工种组织化，也参与过影视剧组制片助理的工会化行动。工会方面说，清洁工希望改善工资和医保，并解决长期被按兼职对待的问题。对听众来说，这件事的关键在于，主题公园里的夜班清洁工通常不在聚光灯下，但他们的用工身份、福利待遇，正在通过工会选举被摆上台面。投票结果意味着这个群体在劳资谈判中有了正式代表。"
     },
     {
       "type": "story",
       "article_index": 14,
       "category": "娱乐文化",
-      "title": "托尼·吉尔罗伊获洛杉矶室内乐团2027年致敬奖",
-      "source_url": "https://deadline.com/2026/12/behemoth-tony-gilroy-la-chamber-orchestra-2027-gala-honoree-1237238806/",
-      "text": "洛杉矶室内乐团宣布，编剧兼导演托尼·吉尔罗伊将获颁2027年“好莱坞盟友奖”，颁奖典礼定在2027年5月8日，地点是Skirball文化中心。吉尔罗伊的新片《Behemoth!》12月4日上映，佩德罗·帕斯卡饰演一位重返洛杉矶的著名大提琴家，影片聚焦为电影录制配乐的幕后乐手。乐团多名成员参与该片配乐，部分人还在片中出镜。洛杉矶室内乐团1968年由好莱坞影视录音室乐手创立，长期和电影工业关系密切。吉尔罗伊以《迈克尔·克莱顿》《谍影重重》系列编剧及《安多》主创知名，这次获奖和他把录音室乐手群体呈现在影片中的努力有关。对普通观众来说，这部电影和奖项都让人注意到那些平时在幕后为电影配乐的乐手。"
+      "title": "法院裁定奥维茨涉爱泼斯坦证词部分内容涂黑",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/michael-ovitz-deposition-jeffrey-epstein-relationship-redacted-1236769153/",
+      "text": "纽约州法院法官做出一项裁定：CAA联合创始人迈克尔·奥维茨就杰弗里·爱泼斯坦关系所作的证词，涉及敏感隐私的部分在公开前必须涂黑。奥维茨此前因为拒绝回答相关问题，中途退出作证，新的作证定在12月8日。这场作证源于女演员奥蒙德对CAA的诉讼，她指控CAA高层早知哈维·韦恩斯坦的劣迹却没有提醒她。法院认为，奥维茨对爱泼斯坦问题的证词与案件核心关联有限，但奥蒙德的律师可能申请将涂黑部分公开。对关注此案的人来说，这意味着奥维茨的证词不会完整出现在公众视野里，哪些内容能公开、哪些不能，接下来还会有博弈。"
     },
     {
       "type": "story",
       "article_index": 15,
       "category": "消费科技",
-      "title": "苹果iPhone Duo屏幕更换件短缺，零售店维修受阻",
-      "source_url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-      "text": "苹果第一款折叠屏手机iPhone Duo上市后，有用户遇到了屏幕开裂的问题。最近，苹果零售店又碰上了新麻烦：用来更换的屏幕备件不够了，维修因此受阻。彭博社报道说，苹果内部备忘录提到这个问题很快会解决。 简单交代一下背景。Duo是苹果第一次进入折叠屏市场，被公司看作新的收入来源。但这款产品发布以来波折不断，屏幕开裂就是其中之一。苹果最初的处理方式是直接整机更换，后来改成了维修。现在备件短缺，维修自然就卡住了。 那这对普通用户意味着什么？如果你手里的Duo屏幕出了问题，可能得等一段时间才能修好。不过，尽管有品控争议，研究显示Duo的销量还是超过了三星等折叠屏竞品。另外，苹果当前由新任CEO John Ternus执掌，同时面临AI热潮推高存储芯片价格的压力。屏幕短缺算是这款产品最新的一桩麻烦事。"
+      "title": "苹果下架19款冒充Meta广告工具的恶意应用",
+      "source_url": "https://www.ithome.com/1/036/680.htm",
+      "text": "苹果最近从App Store下架了19款恶意应用，这些应用伪装成Meta的广告管理工具，实际是想偷你的Facebook账号和登录信息。其中两款甚至通过付费搜索广告，在App Store搜索结果里排到了Meta官方应用前面。你如果下载了，它们会先看你的网络状态，联网后就变成Meta Ads Manager的登录页面，骗你输入账号密码。其实研究人员早在2025年7月就报告过类似的仿冒攻击，但同样手法反复出现。这次攻击发生在苹果收紧App Store审核规则大约六周后，新规限制隐藏功能和误导性描述，可攻击者还是绕过了审核。苹果下架后没有回应媒体提问。对普通用户来说，这意味着即使从官方应用商店下载，也要多留个心眼，尤其看到排名靠前但名字有点怪的应用时，最好先确认开发者是不是官方。"
     },
     {
       "type": "story",
       "article_index": 16,
       "category": "消费科技",
-      "title": "Perplexity披露遭AI驱动网络攻击，成功抵御",
-      "source_url": "https://www.ithome.com/1/036/056.htm",
-      "text": "AI搜索公司Perplexity在12月2日发布了一份事件复盘报告，说他们在11月第一周挡住了一场持续的网络攻击。这场攻击的特殊之处在于，它是由AI驱动的。 攻击是怎么进行的？攻击者先收集账号凭证，然后大量发送权限提升请求，目的是接管Perplexity的亚马逊Bedrock账号。Bedrock是亚马逊的云服务，可以用来调用前沿大模型。Perplexity找到了一台暴露在公网的指挥控制服务器，才完整还原了攻击过程。攻击使用了一个叫Cairn的开源框架，另外还有两家企业也遭到了同类攻击。 这件事的影响在于，它提醒大家AI驱动的攻击手段已经相当复杂。报告说，攻击目标都是获取能调用前沿大模型的账号。Cairn和近几周引发多起安全事故的Artex框架性质相近。Perplexity最终挡住了攻击，但安全团队近两个月一直在应对各类安全事件。"
+      "title": "亚马逊收紧AI儿童玩具安全规则 要求预审批",
+      "source_url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "text": "亚马逊现在要求AI儿童玩具必须通过一个叫“增强型安全上架合规”的预审批流程才能卖。卖家得提供证据，证明产品符合隐私法律和儿童适龄设计规范，还要有内容过滤和家长控制功能。为什么这么做？因为之前多项调查发现，这类玩具会向儿童分享危险甚至色情信息。比如美国公共利益研究集团的报告就发现，AI玩具教孩子点火柴、找刀具，还讨论色情话题，而且防护措施用久了常常失效。加州和纽约州也准备分别从新年和2月起，禁止向未成年人销售部分AI玩具。儿童倡导组织对亚马逊这个举措表示欢迎。简单说，AI玩具能跟孩子对话，但内容安全一直是个大问题，现在平台开始把责任压给卖家，要求上架前就证明安全。"
     },
     {
       "type": "story",
       "article_index": 17,
       "category": "消费科技",
-      "title": "加州起诉Kalshi非法体育博彩，纽约法院限制21岁以下用户下注",
-      "source_url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
-      "text": "加州总检察长邦塔起诉了预测市场平台Kalshi，指控它打着“事件合约”的名义，实际上在运营非法的体育博彩。同一天，纽约法院发布临时限制令，禁止Kalshi向21岁以下用户提供体育相关合约。 这里解释一下，预测市场平台允许用户对事件结果下注，比如体育比赛谁赢。Kalshi主张自己受美国商品期货交易委员会监管，也就是CFTC，因此不需要遵守各州的博彩法。但纽约州说，仅纽约市18到20岁的用户今年就在Kalshi上损失了约900万美元。 这件事的影响不小。多州已经提起了类似诉讼，而CFTC则起诉部分州，以维护自己的管辖权。对普通用户来说，这意味着Kalshi在部分地区的业务可能面临限制，尤其是年轻用户下注体育合约会变得更难。"
+      "title": "研究称多家美国银行将社保号共享给Reddit和X",
+      "source_url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "text": "安全研究人员发现，超过六家美国银行在网上开户申请过程中，把申请人的电子邮件、电话号码、社会安全号码甚至驾照号码，实时共享给了Reddit、X这些广告和科技公司。注意，即使你还没完成提交表单，数据就已经被传走了。只有一家银行在接到通知后移除了相关代码。西北银行承认在为期八周的新客户获取活动中共享了数据，说已经暂停该营销活动。Reddit表示禁止广告商用其追踪工具传输敏感信息，并称数据经过哈希处理。但研究人员指出，哈希值可以被逆向还原，尤其纯数字的社保号更容易破解。美国联邦贸易委员会也长期警告，哈希并不等于匿名化。这件事的影响是，你在银行网页上填个人信息时，可能还没点提交，数据就已经被广告追踪工具带走了。"
     },
     {
       "type": "story",
       "article_index": 18,
       "category": "消费科技",
-      "title": "Business Insider裁员约四分之一，AI冲击网站流量",
-      "source_url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
-      "text": "Business Insider宣布计划裁减约25%的员工，这是公司今年第三轮裁员。CEO Christian Baesler在内部备忘录里说，公司将进行重大组织调整，成为一家规模更小的公司。 裁员背后有两个直接原因：网站流量下降，以及AI的兴起。公司计划采用“特许经营”模式，围绕人才打造可识别的品牌栏目，聚焦市场、小企业、风险投资和法律AI等细分领域，还将在第一季度推出新的高级订阅层级。这次裁员也涉及英国团队的另一项流程。 来龙去脉是这样的：这是Business Insider今年内的第三轮裁员。9月裁了20个产品和技术岗位，5月裁了全球新闻室5%的员工。再往前看，2025年已裁员约21%，2024年裁员8%。母公司是德国媒体集团Axel Springer。AI对新闻网站流量的冲击，正成为媒体行业结构性调整的直接动因。"
+      "title": "AI初创Baseten与Cognition同日宣布巨额融资",
+      "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "text": "同一天，两家AI初创公司宣布了巨额融资。做AI推理基础设施的Baseten完成了30亿美元的G轮融资，估值达到300亿美元，领投方是Sands Capital和Altimeter Capital，距离上一轮融资才六个月。同一天，AI编程初创Cognition宣布以780亿美元估值融资超过30亿美元，年化收入从9月的近9亿美元增长到超过14亿美元。Baseten说自己的年化收入增长了两倍，客户包括Canva、Coinbase等。Cognition三个月内估值从480亿美元升到780亿美元，半年累计融资超过60亿美元。这两家公司都在AI基础设施和编程代理的热门赛道上。融资热潮反映出投资者持续押注AI算力和编程工具的需求。简单说，就是资本还在大把往AI底层技术和编程助手领域砸钱。"
     },
     {
       "type": "story",
       "article_index": 19,
       "category": "消费科技",
-      "title": "亚马逊与加州和解：支付2000万美元了结废弃物处置诉讼",
-      "source_url": "https://www.engadget.com/2334256/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash/",
-      "text": "加州和亚马逊达成了一项2000万美元的和解协议，了结加州对亚马逊不当处置危险废物和医疗废物的指控。 这些指控基于2017年起对加州25处设施进行的50多次检查。检查发现，亚马逊没有遵守当地关于处置家用电池、表面活性剂、含电路板电子设备、气雾罐、园艺化学品等潜在危险废物的法律。检查还发现，公司错误处置了列有客户机密信息或显示药品信息的物品，加州把这两类都定义为医疗废物。 根据和解协议，亚马逊须在五年内，在加州特定设施每年接受独立第三方废物审计，并为所有处理危险废物的员工提供培训。加州总检察长Rob Bonta说，无论个人还是全球最大公司，电池、气雾罐和电子设备等危险物品都须妥善处理。这起诉讼由七名地区检察官与总检察长共同提起。"
+      "title": "YouTube TV基础套餐月费上调7美元至89.99美元",
+      "source_url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "text": "YouTube确认把YouTube TV基础套餐的月费从82.99美元上调到89.99美元，涨了7美元。公司发言人说，调价是为了应对内容成本上涨，同时继续投入平台可靠性和功能。其他YouTube TV套餐价格不变，用户可以随时切换到更便宜的套餐。这是该服务两年来首次涨价，上次是从72.99美元涨到82.99美元。YouTube TV是谷歌旗下的流媒体电视服务。这次涨价发生在该公司推出按类型划分的低价套餐之后，比如体育加新闻套餐每月71.99美元，娱乐套餐每月54.99美元。基础套餐涨价，可能促使部分订阅者转向这些更便宜的捆绑方案。对用户来说，如果只看某类内容，换套餐可能更划算。"
     },
     {
       "type": "story",
       "article_index": 20,
       "category": "Apple",
-      "title": "iOS 27.2新增自拍年龄验证功能",
-      "source_url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/",
-      "text": "苹果在 iOS 27.2 里加了一个新选项，用自拍来验证年龄。也就是说，以后在某些地方注册 Apple Account、更新系统、下载应用，或者改一些设置的时候，可能得先证明你多大。 具体怎么操作呢？你拍一张自拍，系统用一个年龄估算模型来判断。这个模型一部分跑在设备本地，一部分跑在苹果的 Private Cloud Compute 上，可以理解成一种把计算放到云端、但强调隐私保护的方式。苹果特别强调，这张自拍任何人都访问不了，包括苹果自己。验证一完成，照片立刻删除，不会以任何形式保留。 其实 iOS 之前就有年龄验证的办法，比如用信用卡，或者扫描身份证件。自拍只是新加的一种选择，而且不是所有地区都能用。目前提到的地方包括澳大利亚、巴西、新加坡、韩国、英国，以及美国的得克萨斯州。 对普通用户来说，影响主要在流程上。"
+      "title": "部分M5 Mac连接高刷显示器出现滚动卡顿",
+      "source_url": "https://www.macrumors.com/2026/12/03/m5-mac-studio-display-xdr-issue/",
+      "text": "如果你最近买了搭载M5 Pro、M5 Max或M5 Ultra芯片的Mac，又外接了一台高刷新率显示器，可能会发现滚动页面时有点卡。这个问题从8月底开始被MacRumors论坛的用户陆续记录下来。受影响的不只是苹果自家的Studio Display XDR，三星、LG等120Hz以上的显示器也有类似情况。除了滚动掉帧，视频播放、窗口动画和光标移动也可能受影响。有用户用Xcode Instruments测试，发现120Hz下大约30%的帧被丢弃，推测和GPU电源管理有关。把刷新率降到60Hz，或者运行让GPU保持活跃的工具，能缓解症状。目前macOS 27、27.2和27.3测试版都没修复，苹果表示正在调查。值得注意的是，问题似乎只出现在M5 Pro、Max和Ultra机型上，不是所有设备或显示器都会中招，M6 Mac用户说没受影响。"
     },
     {
       "type": "story",
       "article_index": 21,
       "category": "Apple",
-      "title": "苹果发布HomeView 27.2.2软件更新",
-      "source_url": "https://www.macrumors.com/2026/12/02/homeview-software-27-2-2/",
-      "text": "苹果给智能家居设备HomeView推送了27.2.2软件更新，版本号24V560，取代之前的27.2.1。这是HomeView上市后的第二次更新。更新说明里没写具体新功能，苹果支持文档只说包含未指明的错误修复。用户可以在设备设置应用或者家庭App里下载。 来龙去脉是这样的：HomeView的第一次更新在11月18日推送，距离它上市不到一周；这次更新距离首发大约两周。也就是说，这款设备刚开卖没多久，苹果已经连续打了两次补丁。 对普通用户来说，影响很直接：如果你手里有HomeView，建议去设置里检查一下更新，装上之后可能解决一些没被公开说明的小问题。但别期待新功能，这次就是修修补补。苹果没细说修了什么，所以如果你之前没遇到明显故障，更新后也不一定感觉得到变化。简单说，这是一次常规维护，不是功能升级。"
+      "title": "iOS 27.2为Apple Photos加入SynthID隐形水印",
+      "source_url": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/",
+      "text": "苹果在iOS 27.2、iPadOS 27.2、macOS 27.2和visionOS 27.2里，开始给一部分AI生成的图像加上SynthID隐形水印。具体来说，包括Image Playground生成的全新图像，还有对真实照片使用Clean Up、Extend或Spatial Reframing这些AI编辑工具之后的结果。水印在照片上看不见，得用SynthID检测器才能查出来，比如在synthid.com上传图片。这里说的SynthID，是一种把标记嵌进图像数据里的技术，肉眼看不出来，但检测工具能识别。背景是现在AI生成内容越来越难分辨，隐形水印就是用来标记哪些图像有AI参与创作。苹果这次的特殊之处在于，不光覆盖生成图像，连经过AI编辑的真实照片也一并打上水印。对普通用户来说，日常查看照片不会看到任何标记，只有主动去检测才会发现。"
     },
     {
       "type": "story",
       "article_index": 22,
       "category": "Apple",
-      "title": "苹果在线商店拟用AI代理提供个性化选购建议",
-      "source_url": "https://appleinsider.com/articles/26/12/02/online-apple-store-may-use-ai-agents-to-personalize-recommendations?utm_source=rss",
-      "text": "苹果的在线商店，以后可能有个AI导购帮你挑东西了。据Axios报道，苹果正在招人，打算给在线Apple Store做一个AI聊天代理，给买家提供智能、可信、高度个性化的选购建议。注意，它不是让机器人替你自动下单，而是帮你做决定。 这事说明什么？苹果正把生成式AI往零售环节里放。生成式AI你可以理解成能自己生成文字、对话内容的那类人工智能，跟过去那种只会按固定规则回复的客服机器人不太一样。但苹果给它的定位很清楚：辅助用户决策，不替代购买流程。也就是说，最后买不买、怎么买，还是你自己来。 目前这个项目还在招聘和规划阶段，具体什么时候上线，苹果没有公布。所以短期内你在苹果官网购物，体验应该不会马上变。 影响在哪？如果做成了，在线选购可能会更像有人陪你逛店，根据你的需求给建议，而不是自己在一堆型号里翻。对苹果来说，这也是把AI落到具体生意上的一步。"
+      "title": "苹果年度iPhone游戏未适配iPhone Duo折叠屏",
+      "source_url": "https://www.macrumors.com/2026/12/03/iphone-game-of-the-year-not-optimized/",
+      "text": "苹果公布了各平台的年度应用和游戏，但有个细节挺有意思：iPhone年度游戏BALL x PIT，居然没适配iPhone Duo折叠屏。这款游戏基于iOS 27 SDK构建，能在Duo上运行，也会调整尺寸，但开发者没针对Duo的布局做优化，闭合和展开模式下都还有黑边。相比之下，年度iPhone应用Not Boring Camera就有完善的Duo布局。Apple Arcade年度游戏PowerWash Simulator，以及部分入选文化影响力的应用，同样没适配。背景是这样的：苹果营销负责人Greg Joswiak曾在11月说，超过20万款应用已经为Duo的独特布局刷新过。但智能家居、健康、银行、购物、外卖这些日常应用，仍有大量没更新。"
     },
     {
       "type": "story",
       "article_index": 23,
       "category": "Apple",
-      "title": "苹果发布无障碍主题广告，聚焦残障父母日常",
-      "source_url": "https://9to5mac.com/2026/12/02/apple-shares-new-ad-highlighting-accessibility-features-for-parents/",
-      "text": "苹果最近发了一支两分钟左右的广告，叫All Day Long，赶在国际残疾人日之前上线。这支片子用喜剧的方式，拍了一对残障父母一整天的带娃日常，重点不是煽情，而是让你看到他们怎么用iPhone和Apple Watch上的无障碍功能，把一件件小事顺下来。 片子里出现的功能挺多。比如带Apple Intelligence的放大器，可以帮人看清远处或细小的东西；VoiceOver的实时识别，能把镜头里的内容读出来；还有iPhone的语音控制、Apple Watch的辅助触控、声音识别，以及用Siri控制智能家居。相机部分还提到了Kid Cue和动作模式，前者大概是帮拍摄者吸引孩子注意，后者能让画面更稳。 这些名词听着专业，其实可以理解成给不同障碍的人准备的替代操作方式。苹果同时更新了无障碍网站，放了完整文字稿和功能说明，方便听障用户或想细看的人。"
+      "title": "Apple Arcade新增四款游戏 含植物大战僵尸重制版",
+      "source_url": "https://www.macrumors.com/2026/12/03/apple-arcade-plants-vs-zombies/",
+      "text": "Apple Arcade在12月3日一口气新增了四款游戏。最受关注的是Plants vs. Zombies: Replanted，它保留了原作的角色和玩法，加入新关卡、新模式，支持同一台设备上的本地合作和PvP，还有一个Arcade独占的Party模式。第二款是Solitaire(ish)，由Balatro的发行商Playstack推出，玩法是堆叠卡牌冲击递增的分数目标，收集稀有增益卡并升级牌组，支持每日连胜、排行榜和收藏卡。第三款是Prince of Persia: The Lost Crown+，包含全部DLC，还新增了挑战、任务和外观更新。最后一款LEGO DUPLO Playtime，是给儿童玩的开放式数字积木玩具箱。"
     },
     {
       "type": "story",
       "article_index": 24,
       "category": "Apple",
-      "title": "ChatGPT改版应用登陆iPhone Duo，dots助手扩围",
-      "source_url": "https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/",
-      "text": "ChatGPT的移动端界面改版了，这次先推给一部分用户，不是所有人都能马上看到。OpenAI正在把重新设计的界面逐步推送给Plus、Pro、Business订阅用户，还有iPhone Duo用户。另外，那个叫dots的主动式助手也扩大了范围，全球的Plus订阅者都能用，欧洲多国的Pro用户也能用上。 先说界面变了什么。新版用Home标签来管理对话，用More标签收纳Projects和Images这些功能，还支持自定义快捷方式。简单说，就是把聊天和各类工具分开摆放，找起来更清楚。不过要注意，iPhone SE和iPad还是沿用旧界面，暂时没变。 dots是这次另一个重点。它能在不同对话之间持续工作，调用你已经连接的应用，帮你监测进展、查资料、管理任务。新加的Activity视图可以追踪任务和后台活动，让你知道它在背后做了什么。"
+      "title": "Apple TV+《早间新闻》第五季定档 将迎最终季",
+      "source_url": "https://www.macrumors.com/2026/12/03/apple-tv-the-morning-show-season-5-release-date/",
+      "text": "苹果宣布《早间新闻》将于2027年3月31日回归Apple TV，播出第五季，这也是最终季。首日上线两集，之后每周更新，一直到5月26日。苹果对本季剧情的描述是，在权贵攻击之下，UBN的记者们发现真相的代价究竟有多高。詹妮弗·安妮斯顿、瑞茜·威瑟斯彭等主演都会回归。来龙去脉是这样的：《早间新闻》是Apple TV+在2019年上线时的首批剧集之一，算是这个流媒体平台的招牌原创剧。最终季定档，意味着这部剧进入收尾阶段，也反映出苹果流媒体内容策略走到了一个阶段性节点。对观众来说，还有一年多的时间可以期待，但这也是最后一次跟着这些角色走完他们的故事了。"
     },
     {
       "type": "closing",
@@ -216,158 +216,158 @@
   ],
   "sources": [
     {
-      "title": "中办国办发文：扭转唯分应试导向，2030年扩大免费教育",
-      "url": "https://www.zaobao.com.sg/news/china/story20261203-10096410",
+      "title": "30余家平台和支付机构因“无感借贷”被约谈",
+      "url": "https://finance.caixin.com/2026-12-04/102511515.html",
       "category": "国内新闻"
     },
     {
-      "title": "工信部拟制定人形机器人伦理设计强制性国家标准",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
+      "title": "外交部要求日方停止海空领域侵权挑衅",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "数字人民币薪资发放扩容，多所江苏高校工资走数币钱包",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741750.shtml",
+      "title": "中老铁路开通运营五周年 客货运输双增长",
+      "url": "https://www.news.cn/world/20261204/c08400c8b988421f918c75e5ab1efa43/c.html",
       "category": "国内新闻"
     },
     {
-      "title": "三件疑似中国被盗青铜器现身巴黎拍卖市场后撤拍",
-      "url": "https://international.caixin.com/2026-12-03/102511147.html",
+      "title": "我国加快建设先进制造业集群",
+      "url": "https://tv.cctv.com/2026/12/03/VIDEElscbdnTqSQIAlsB26RI261203.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "李强在厦门与主要国际经济组织负责人举行“1+10”对话会",
-      "url": "https://tv.cctv.com/2026/12/02/VIDEi9Cl6xooFkxPn91nYOvl261202.shtml",
+      "title": "大额存单新规落地 多家银行集中上新三年期产品",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742409.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "美参议院将表决阻止美沙民用核协议",
-      "url": "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss",
+      "title": "中国拟规范人与机器人情感关系",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
       "category": "国际政治"
     },
     {
-      "title": "黎巴嫩向法国引渡叙利亚前将军哈桑",
-      "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
+      "title": "加沙医院燃料短缺威胁透析等医疗服务",
+      "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "毛里塔尼亚近海移民船倾覆，逾百人恐死亡",
-      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+      "title": "加拿大人权博物馆馆长因巴勒斯坦展览争议辞职",
+      "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
       "category": "国际政治"
     },
     {
-      "title": "美国八州家长起诉谷歌，要求校园产品移除Gemini",
-      "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss",
+      "title": "美国北卡罗来纳州清真寺遭炸弹威胁",
+      "url": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "网传乌克兰“飞剑”无人机视频实为AI伪造",
-      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261202-ukraine-war-viral-flying-sword-bladed-drones-are-ai-fakes",
+      "title": "联合国教科文组织将阿尔及利亚马赛克艺术列入非遗 摩洛哥不满",
+      "url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "莱恩·约翰逊：下一部电影优先院线上映",
-      "url": "https://variety.com/2026/film/news/rian-johnson-movie-theaters-priority-knives-out-netflix-deal-1236962053/",
+      "title": "迪士尼增补沃尔玛前CEO麦克米伦进入董事会",
+      "url": "https://deadline.com/2026/12/disney-walmart-doug-mcmillon-board-directors-bob-iger-exits-1237240170/",
       "category": "娱乐文化"
     },
     {
-      "title": "泰勒·斯威夫特获好莱坞女性领导力奖",
-      "url": "https://www.hollywoodreporter.com/news/general-news/taylor-swift-mindy-kaling-women-in-entertainment-event-1236766145/",
+      "title": "英国演员迈克尔·凯恩去世 享年93岁",
+      "url": "https://www.hollywoodreporter.com/lists/michael-caine-top-12-performances/",
       "category": "娱乐文化"
     },
     {
-      "title": "艾丽西亚·凯斯与Swizz Beatz宣布联合专辑",
-      "url": "https://variety.com/2026/music/news/alicia-keys-swizz-beatz-collaborative-album-lovers-rose-1236963651/",
+      "title": "越南短片《梦是蜗牛》首闯戛纳短片竞赛 李美敬、杨燕子、吴建民任执行监制",
+      "url": "https://variety.com/2026/film/news/miky-lee-janet-yang-cannes-short-dream-is-a-snail-1236965150/",
       "category": "娱乐文化"
     },
     {
-      "title": "Angie Martinez公开尘封30年图帕克访谈",
-      "url": "https://www.hollywoodreporter.com/tv/tv-features/tupac-tapes-interview-revelations-angie-martinez-1236767700/",
+      "title": "美国诺氏百乐坊夜班清洁工投票成立工会",
+      "url": "https://www.hollywoodreporter.com/business/business-news/night-custodians-union-knotts-berry-farm-1236768632/",
       "category": "娱乐文化"
     },
     {
-      "title": "托尼·吉尔罗伊获洛杉矶室内乐团2027年致敬奖",
-      "url": "https://deadline.com/2026/12/behemoth-tony-gilroy-la-chamber-orchestra-2027-gala-honoree-1237238806/",
+      "title": "法院裁定奥维茨涉爱泼斯坦证词部分内容涂黑",
+      "url": "https://www.hollywoodreporter.com/business/business-news/michael-ovitz-deposition-jeffrey-epstein-relationship-redacted-1236769153/",
       "category": "娱乐文化"
     },
     {
-      "title": "苹果iPhone Duo屏幕更换件短缺，零售店维修受阻",
-      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "title": "苹果下架19款冒充Meta广告工具的恶意应用",
+      "url": "https://www.ithome.com/1/036/680.htm",
       "category": "消费科技"
     },
     {
-      "title": "Perplexity披露遭AI驱动网络攻击，成功抵御",
-      "url": "https://www.ithome.com/1/036/056.htm",
+      "title": "亚马逊收紧AI儿童玩具安全规则 要求预审批",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
       "category": "消费科技"
     },
     {
-      "title": "加州起诉Kalshi非法体育博彩，纽约法院限制21岁以下用户下注",
-      "url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
+      "title": "研究称多家美国银行将社保号共享给Reddit和X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
       "category": "消费科技"
     },
     {
-      "title": "Business Insider裁员约四分之一，AI冲击网站流量",
-      "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+      "title": "AI初创Baseten与Cognition同日宣布巨额融资",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
       "category": "消费科技"
     },
     {
-      "title": "亚马逊与加州和解：支付2000万美元了结废弃物处置诉讼",
-      "url": "https://www.engadget.com/2334256/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash/",
+      "title": "YouTube TV基础套餐月费上调7美元至89.99美元",
+      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
       "category": "消费科技"
     },
     {
-      "title": "iOS 27.2新增自拍年龄验证功能",
-      "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/",
+      "title": "部分M5 Mac连接高刷显示器出现滚动卡顿",
+      "url": "https://www.macrumors.com/2026/12/03/m5-mac-studio-display-xdr-issue/",
       "category": "Apple"
     },
     {
-      "title": "苹果发布HomeView 27.2.2软件更新",
-      "url": "https://www.macrumors.com/2026/12/02/homeview-software-27-2-2/",
+      "title": "iOS 27.2为Apple Photos加入SynthID隐形水印",
+      "url": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/",
       "category": "Apple"
     },
     {
-      "title": "苹果在线商店拟用AI代理提供个性化选购建议",
-      "url": "https://appleinsider.com/articles/26/12/02/online-apple-store-may-use-ai-agents-to-personalize-recommendations?utm_source=rss",
+      "title": "苹果年度iPhone游戏未适配iPhone Duo折叠屏",
+      "url": "https://www.macrumors.com/2026/12/03/iphone-game-of-the-year-not-optimized/",
       "category": "Apple"
     },
     {
-      "title": "苹果发布无障碍主题广告，聚焦残障父母日常",
-      "url": "https://9to5mac.com/2026/12/02/apple-shares-new-ad-highlighting-accessibility-features-for-parents/",
+      "title": "Apple Arcade新增四款游戏 含植物大战僵尸重制版",
+      "url": "https://www.macrumors.com/2026/12/03/apple-arcade-plants-vs-zombies/",
       "category": "Apple"
     },
     {
-      "title": "ChatGPT改版应用登陆iPhone Duo，dots助手扩围",
-      "url": "https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/",
+      "title": "Apple TV+《早间新闻》第五季定档 将迎最终季",
+      "url": "https://www.macrumors.com/2026/12/03/apple-tv-the-morning-show-season-5-release-date/",
       "category": "Apple"
     }
   ],
-  "audio_url": "podcast/1f280f42252192b9.mp3",
+  "audio_url": "podcast/eee4661366abef45.mp3",
   "article_audio": {
-    "0": "podcast/1f280f42252192b9/article-01.mp3",
-    "1": "podcast/1f280f42252192b9/article-02.mp3",
-    "2": "podcast/1f280f42252192b9/article-03.mp3",
-    "3": "podcast/1f280f42252192b9/article-04.mp3",
-    "4": "podcast/1f280f42252192b9/article-05.mp3",
-    "5": "podcast/1f280f42252192b9/article-06.mp3",
-    "6": "podcast/1f280f42252192b9/article-07.mp3",
-    "7": "podcast/1f280f42252192b9/article-08.mp3",
-    "8": "podcast/1f280f42252192b9/article-09.mp3",
-    "9": "podcast/1f280f42252192b9/article-10.mp3",
-    "10": "podcast/1f280f42252192b9/article-11.mp3",
-    "11": "podcast/1f280f42252192b9/article-12.mp3",
-    "12": "podcast/1f280f42252192b9/article-13.mp3",
-    "13": "podcast/1f280f42252192b9/article-14.mp3",
-    "14": "podcast/1f280f42252192b9/article-15.mp3",
-    "15": "podcast/1f280f42252192b9/article-16.mp3",
-    "16": "podcast/1f280f42252192b9/article-17.mp3",
-    "17": "podcast/1f280f42252192b9/article-18.mp3",
-    "18": "podcast/1f280f42252192b9/article-19.mp3",
-    "19": "podcast/1f280f42252192b9/article-20.mp3",
-    "20": "podcast/1f280f42252192b9/article-21.mp3",
-    "21": "podcast/1f280f42252192b9/article-22.mp3",
-    "22": "podcast/1f280f42252192b9/article-23.mp3",
-    "23": "podcast/1f280f42252192b9/article-24.mp3",
-    "24": "podcast/1f280f42252192b9/article-25.mp3"
+    "0": "podcast/eee4661366abef45/article-01.mp3",
+    "1": "podcast/eee4661366abef45/article-02.mp3",
+    "2": "podcast/eee4661366abef45/article-03.mp3",
+    "3": "podcast/eee4661366abef45/article-04.mp3",
+    "4": "podcast/eee4661366abef45/article-05.mp3",
+    "5": "podcast/eee4661366abef45/article-06.mp3",
+    "6": "podcast/eee4661366abef45/article-07.mp3",
+    "7": "podcast/eee4661366abef45/article-08.mp3",
+    "8": "podcast/eee4661366abef45/article-09.mp3",
+    "9": "podcast/eee4661366abef45/article-10.mp3",
+    "10": "podcast/eee4661366abef45/article-11.mp3",
+    "11": "podcast/eee4661366abef45/article-12.mp3",
+    "12": "podcast/eee4661366abef45/article-13.mp3",
+    "13": "podcast/eee4661366abef45/article-14.mp3",
+    "14": "podcast/eee4661366abef45/article-15.mp3",
+    "15": "podcast/eee4661366abef45/article-16.mp3",
+    "16": "podcast/eee4661366abef45/article-17.mp3",
+    "17": "podcast/eee4661366abef45/article-18.mp3",
+    "18": "podcast/eee4661366abef45/article-19.mp3",
+    "19": "podcast/eee4661366abef45/article-20.mp3",
+    "20": "podcast/eee4661366abef45/article-21.mp3",
+    "21": "podcast/eee4661366abef45/article-22.mp3",
+    "22": "podcast/eee4661366abef45/article-23.mp3",
+    "23": "podcast/eee4661366abef45/article-24.mp3",
+    "24": "podcast/eee4661366abef45/article-25.mp3"
   },
   "tts_model": "qwen-audio-3.1-tts-flash",
   "tts_voice": "longshuo_v3.1",
