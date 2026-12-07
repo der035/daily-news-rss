@@ -718,7 +718,6 @@ def render(articles, version):
     category_names = CATEGORIES
     sections = ''.join(
         '<section class="category-panel" id="panel-' + str(j) + '" aria-labelledby="tab-' + str(j) + '" role="tabpanel">'
-        + f'<span class="section-label" aria-hidden="true">{esc(category)}</span>'
         + ''.join(cards[category]) + '</section>'
         for j, category in enumerate(category_names)
     )
