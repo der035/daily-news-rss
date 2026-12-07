@@ -91,8 +91,15 @@
     ctx.fill();
     ctx.fillStyle = '#234bdb';
     ctx.fillRect(left, 66, 45, 5);
-    ctx.font = '750 23px ' + font;
-    ctx.fillText('THE DAILY NOISE.', left, 87);
+    ctx.fillStyle = '#101827';
+    ctx.font = '800 21px ' + font;
+    ctx.fillText('THE DAILY', left, 86);
+    ctx.font = '800 25px ' + font;
+    ctx.fillText('NOISE', left, 109);
+    ctx.fillStyle = '#234bdb';
+    ctx.beginPath();
+    ctx.arc(left + ctx.measureText('NOISE').width + 5, 130, 3.3, 0, 2 * Math.PI);
+    ctx.fill();
     ctx.fillStyle = '#536176';
     ctx.textAlign = 'right';
     ctx.font = '600 22px ' + font;

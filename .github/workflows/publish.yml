@@ -90,9 +90,6 @@ jobs:
               print(f"already_published={str(already_published).lower()}", file=output)
           print(f"Beijing edition {today} already published: {already_published}")
           PY
-      - name: Generate Apple home screen icon
-        if: ${{ steps.edition.outputs.already_published != 'true' && !inputs.audio_only }}
-        run: python3 scripts/make_icon.py
       - name: Generate and review sourced digest
         if: ${{ steps.edition.outputs.already_published != 'true' && (inputs.preview_only || !inputs.audio_only) }}
         env:
@@ -180,7 +177,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/index.html docs/feed.xml docs/apple-touch-icon.png docs/icon.svg docs/podcast/latest.json docs/podcast/latest.txt
+          git add docs/index.html docs/feed.xml docs/podcast/latest.json docs/podcast/latest.txt
           git add -A docs/podcast/
           if [ -d docs/news-images ]; then
             git add -A docs/news-images/

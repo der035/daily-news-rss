@@ -129,14 +129,15 @@ a { color: var(--accent); }
 .masthead-name {
   margin: 0;
   color: var(--heading);
-  font-size: clamp(30px, 6.9vw, 72px);
-  line-height: .99;
-  font-weight: 850;
-  letter-spacing: -.072em;
-  text-wrap: balance;
+  font-size: clamp(35px, 8vw, 76px);
+  line-height: .91;
+  font-weight: 880;
+  letter-spacing: -.075em;
 }
 
-.masthead-name em { color: var(--accent); font-style: normal; }
+.masthead-daily, .masthead-noise { display: block; width: max-content; }
+.masthead-daily { font-size: .86em; }
+.masthead-dot { color: var(--accent); }
 .masthead-date {
   display: inline-block;
   margin-top: 12px;
