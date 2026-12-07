@@ -1,6 +1,7 @@
 :root {
   color-scheme: light;
-  --page: #f5f7fb;
+  --page: #f2f5fb;
+  --surface-shadow: 0 8px 24px rgba(30, 50, 96, .055);
   --paper: #fff;
   --ink: #202735;
   --heading: #101827;
@@ -28,6 +29,7 @@ body {
 body.theme-dark {
   color-scheme: dark;
   --page: #10141e;
+  --surface-shadow: 0 8px 24px rgba(0, 0, 0, .15);
   --paper: #181e2b;
   --ink: #e4eaf5;
   --heading: #f5f7ff;
@@ -120,13 +122,26 @@ a { color: var(--accent); }
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: end;
   gap: 18px;
-  padding-block: clamp(6px, 2vw, 22px) clamp(16px, 2.8vw, 28px);
+  margin-bottom: clamp(10px, 2vw, 17px);
+  padding: clamp(17px, 4vw, 38px);
+  border: 1px solid #2b4078;
+  border-radius: clamp(18px, 3vw, 28px);
+  background: radial-gradient(ellipse at 96% 12%, #304c91 0, transparent 62%), #141f3e;
+  box-shadow: var(--surface-shadow);
 }
 
 .masthead-brand { min-width: 0; }
+.masthead .audio-entry { background: #c4d2ff; color: #101a38; }
+.masthead :is(.toc-open, .theme-toggle) {
+  color: #f1f4ff;
+  background: #ffffff12;
+  border-color: #ffffff40;
+}
+.masthead :is(.toc-open, .theme-toggle):hover { background: #ffffff24; }
+.masthead button:focus-visible { outline-color: #d8e1ff; }
 .masthead-name {
   margin: 0;
-  color: var(--heading);
+  color: #f5f7ff;
   font-size: clamp(35px, 8vw, 76px);
   line-height: .91;
   font-weight: 880;
@@ -141,7 +156,7 @@ a { color: var(--accent); }
   height: .28em;
   margin-left: .09em;
   border-radius: 50%;
-  background: var(--accent);
+  background: #94adff;
   color: transparent;
   overflow: hidden;
 }
@@ -153,9 +168,9 @@ a { color: var(--accent); }
   margin-top: 12px;
 }
 
-.masthead-description { color: var(--muted); font-size: 12px; }
+.masthead-description { color: #c0cbed; font-size: 12px; }
 .masthead-date {
-  color: var(--muted);
+  color: #dfe6ff;
   font-size: 12px;
   font-weight: 650;
   font-variant-numeric: tabular-nums;
@@ -166,9 +181,10 @@ a { color: var(--accent); }
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 4px;
-  background: var(--soft);
+  background: var(--paper);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 15px;
+  box-shadow: var(--surface-shadow);
   margin: 0 0 clamp(16px, 3vw, 28px);
   padding: 4px;
 }
@@ -189,8 +205,7 @@ a { color: var(--accent); }
 
 .category-nav button:hover { color: var(--accent); }
 .category-nav button[aria-selected="true"] {
-  background: var(--paper);
-  border-color: var(--line);
+  background: var(--accent-soft);
   color: var(--accent);
   font-weight: 750;
 }
@@ -202,7 +217,8 @@ a { color: var(--accent); }
   padding: clamp(19px, 5vw, 56px) clamp(17px, 5.5vw, 64px);
   background: var(--paper);
   border: 1px solid var(--line);
-  border-radius: clamp(16px, 2vw, 24px);
+  border-radius: clamp(16px, 2.4vw, 24px);
+  box-shadow: var(--surface-shadow);
   overflow-wrap: anywhere;
 }
 
@@ -210,7 +226,9 @@ a { color: var(--accent); }
   display: flex;
   flex-direction: column;
   gap: 9px;
-  margin-bottom: clamp(16px, 3vw, 25px);
+  margin-bottom: clamp(13px, 2.8vw, 23px);
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
 }
 
 .story h2 {
@@ -271,7 +289,19 @@ a { color: var(--accent); }
 }
 
 .story h3 { margin: 0 0 9px; font-size: 14px; line-height: 1.45; color: var(--heading); }
-.story .standard-block h3 { color: var(--accent); }
+.story .standard-block h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+}
+.story .standard-block h3::before {
+  content: "";
+  width: 12px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
 .story p { margin: 0; font-size: clamp(16px, 2.1vw, 18px); line-height: 1.82; }
 .story .deep-block {
   margin-top: 22px;
@@ -351,9 +381,9 @@ a { color: var(--accent); }
 .toc-item:hover { color: var(--accent); }
 
 @media (max-width: 600px) {
-  .paper { width: calc(100% - 24px); padding-top: 12px; }
-  .masthead { gap: 12px; align-items: center; padding-block: 5px 15px; }
-  .masthead-name { font-size: clamp(30px, 9.8vw, 50px); }
+  .paper { width: calc(100% - 24px); padding-top: 10px; }
+  .masthead { gap: 10px; align-items: center; padding: 15px 12px; }
+  .masthead-name { font-size: clamp(29px, 9vw, 48px); }
   .masthead-meta { margin-top: 8px; gap: 2px 8px; }
   .masthead-description { flex-basis: 100%; font-size: 11px; }
   .masthead-date { font-size: 11px; }
