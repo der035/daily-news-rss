@@ -705,9 +705,13 @@ def render(articles, version):
             ' <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>'
             for x in sources
         )
-        cards[a["category"]].append(
+        category = a["category"]
+        category_label = (
+            f'<span class="story-category">{esc(category)}</span>' if not cards[category] else ""
+        )
+        cards[category].append(
             '<article class="story" id="story-' + str(i) + '" data-story="' + esc(a["source_url"]) + '">'
-            '<div class="story-heading"><h2>' + esc(headline) + '</h2><button type="button" class="story-play" data-audio-index="' + str(i-1) + '" disabled aria-label="播放本篇新闻">播放</button></div>' + photo +
+            '<div class="story-heading">' + category_label + '<h2>' + esc(headline) + '</h2><button type="button" class="story-play" data-audio-index="' + str(i-1) + '" disabled aria-label="播放本篇新闻">播放</button></div>' + photo +
             '<div class="standard-block"><h3>新闻速览</h3><p>' + focus_text(summary, article_entities, seen_terms) + '</p></div>'
             '<div class="deep-block"><h3>背景与影响</h3><p>' + focus_text(context, article_entities, seen_terms) + '</p>'
             '</div>'
