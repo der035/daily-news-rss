@@ -19,11 +19,10 @@ from news_images import store_image
 from text_completion import text_completion
 from archive_editions import archive_previous
 from editorial_selection import review_candidates
+from edition_policy import CATEGORIES, STORIES_PER_CATEGORY, minimum_stories, validate_categories
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
-CATEGORIES = ("国内新闻", "国际政治", "娱乐文化", "消费科技", "Apple")
-STORIES_PER_CATEGORY = 5
 SOURCES = [
     ("Apple", "MacRumors", "https://feeds.macrumors.com/MacRumors-All"),
     ("Apple", "9to5Mac", "https://9to5mac.com/feed/"),
@@ -348,7 +347,7 @@ def generate(items, selection_log):
     key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
     if not key and not os.environ.get("DASHSCOPE_API_KEY", "").strip():
         raise RuntimeError("Text model credentials are missing; keeping previous edition.")
-    if any(sum(item["category"] == category for item in items) < STORIES_PER_CATEGORY for category in CATEGORIES):
+    if any(sum(item["category"] == category for item in items) < minimum_stories(category) for category in CATEGORIES):
         raise RuntimeError("Insufficient recent sourced coverage; keeping previous edition.")
     model = os.environ.get("DEEPSEEK_MODEL", "deepseek-chat")
     numbered = [dict(item, source_id="S" + str(i + 1)) for i, item in enumerate(items)]
@@ -478,16 +477,18 @@ def generate(items, selection_log):
 
     for category in CATEGORIES:
         candidates = [item for item in numbered if item["category"] == category][:32]
-        if len(candidates) < STORIES_PER_CATEGORY:
+        minimum = minimum_stories(category)
+        if len(candidates) < minimum:
             raise ValueError("Insufficient fresh stories for " + category)
         ranked, excluded = review_candidates(ask, category, candidates, [a["title"] for a in output])
-        if len(ranked) < STORIES_PER_CATEGORY:
+        if len(ranked) < minimum:
             raise ValueError(f"Selection review found only {len(ranked)} qualified events for {category}")
         rank_by_url = {
             lookup[sid]["url"]: rank
             for rank, group in enumerate(ranked)
             for sid in group["source_ids"]
         }
+        direct = [item for item in candidates if item.get("source_role") not in (None, "交叉核实")]
         selection = {
             "category": category,
             "candidates": [{field: item[field] for field in ("source_id", "title", "publisher", "url")}
@@ -499,7 +500,6 @@ def generate(items, selection_log):
                             key=lambda item: rank_by_url[item["url"]])
         category_output = []
         accepted_ranks = set()
-        direct = [item for item in candidates if item.get("source_role") not in (None, "交叉核实")]
         use_diverse_desks = category == "国内新闻" and len(direct) >= 8 and len({item["publisher"] for item in direct}) >= 2
         rejected = set()
         for attempt in range(7):
@@ -514,6 +514,11 @@ def generate(items, selection_log):
             needed = STORIES_PER_CATEGORY - len(category_output)
             if needed <= 0:
                 break
+            if category == "Apple" and attempt >= 1:
+                # Present each replacement batch with new, separately reviewed events.
+                reserve_ranks = sorted({rank_by_url[item["url"]] for item in remaining})[:needed + 1]
+                remaining = [item for item in remaining if rank_by_url[item["url"]] in reserve_ranks]
+            remaining_urls = {item["url"] for item in remaining}
             prompt = (
                 "栏目：" + category + "。请选出最重要的" + str(needed) +
                 "个不同事件，优先依复核排序选择；同一事件多来源合并，不能把不同复核组的来源混合。"
@@ -524,12 +529,14 @@ def generate(items, selection_log):
             )
             if category == "Apple":
                 prompt += "\n优先选最近26小时的报道。近期素材不足时，可选候选列表中较早但上期未采用的报道。每篇只用直接支持核心事实的来源，单一来源证据充分时不要附加来源。"
+            if category == "Apple" and attempt >= 1:
+                prompt += "\n替补稿件只陈述原始标题和摘录能直接支持的事实。若只有传闻，明确归因；不要把传闻改写成已发布事实，不添加型号、批次、配置、日期或市场影响。"
             if use_diverse_desks:
                 prompt += "\n有足够原站报道时，中国新闻网最多担任两篇主来源。本轮可再选用中国新闻网作主来源的篇数：" + str(max(0, remaining_chinanews)) + "。若本轮只需补足空缺，按剩余名额选择。优先选同事件有配图的优质原站报道。"
             data = ask([{"role": "system", "content": instructions},
                         {"role": "user", "content": prompt}])
             new = [article for article in validate(data.get("articles", []))
-                   if article["category"] == category and not any(src["url"] in used for src in article["sources"])]
+                   if article["category"] == category and all(src["url"] in remaining_urls for src in article["sources"])]
             new = [article for article in new
                    if len({rank_by_url.get(src["url"]) for src in article["sources"]}) == 1
                    and all(src["url"] in rank_by_url for src in article["sources"])]
@@ -560,8 +567,13 @@ def generate(items, selection_log):
                 if len(category_output) == STORIES_PER_CATEGORY:
                     break
             print("Category", category, "attempt", attempt + 1, "valid", len(category_output))
-        if len(category_output) != STORIES_PER_CATEGORY:
+            if category == "Apple" and attempt >= 1:
+                # Advance past a replacement batch even if the drafting model returns no usable articles.
+                rejected.update(remaining_urls)
+        if len(category_output) < minimum:
             raise ValueError("Cannot publish " + category + ": only " + str(len(category_output)) + " verified events")
+        if len(category_output) < STORIES_PER_CATEGORY:
+            print(f"{category}: publishing {len(category_output)} verified events after checking reserves", flush=True)
         category_output.sort(key=lambda article: rank_by_url[article["source_url"]])
         selection["selected"] = [
             {"title": article["title"], "rank": rank_by_url[article["source_url"]] + 1,
@@ -929,7 +941,7 @@ podcastAudio.addEventListener('ended',()=>{podcastStatus.textContent='播放完�
         item = ET.SubElement(channel, "item")
         if a.get("image"):
             ET.SubElement(item, "{http://search.yahoo.com/mrss/}content", {"url": urllib.parse.urljoin(BASE, a["image"]), "medium": "image"})
-        for tag, value in (("title", a["title"]), ("link", a["source_url"]), ("guid", a["source_url"]), ("pubDate", email.utils.format_datetime(dt.datetime.fromisoformat(a["published"]))), ("description", a["summary"] + "\n\n来龙去脉：" + a["context"] + "\n来源：" + a["publisher"])):
+        for tag, value in (("title", a["title"]), ("category", a["category"]), ("link", a["source_url"]), ("guid", a["source_url"]), ("pubDate", email.utils.format_datetime(dt.datetime.fromisoformat(a["published"]))), ("description", a["summary"] + "\n\n来龙去脉：" + a["context"] + "\n来源：" + a["publisher"])):
             node = ET.SubElement(item, tag)
             node.text = value
             if tag == "guid": node.set("isPermaLink", "false")
@@ -960,8 +972,7 @@ def main():
         if invalid_fields:
             raise ValueError("Non-Chinese story fields: " + ", ".join(invalid_fields) + " · " + article["title"])
     articles = audit_edition_images(articles, items)
-    if len(articles) != len(CATEGORIES) * STORIES_PER_CATEGORY:
-        raise ValueError("Incomplete edition: expected " + str(len(CATEGORIES) * STORIES_PER_CATEGORY) + " stories")
+    validate_categories([article["category"] for article in articles])
     for article in articles:
         approved_data = article.pop("image_data", None)
         article["image"] = ""

@@ -21,7 +21,7 @@ def review_candidates(ask, category, candidates, previous_titles):
         "国际政治：优先外交、政府政策、选举与重大地区事件。娱乐文化：优先有明确行业影响、重要作品或奖项的新闻。"
         "国内新闻：检查政策、财经、外交、科技和民生重大动向及信源分布，重大事件优先，不硬凑配额。"
         "对传闻核实它是否是可归因的新信息，不能把它当成已发布事实。"
-        "选最多12组符合要求的事件，包括至少5组最优选题和有质量的替补（不足则如实返回），按重要性降序。"
+        "选最多16组符合要求的事件，包括至少5组最优选题和有质量的替补（不足则如实返回），按重要性降序。"
         "每组给出能共同支持该事件的1至5个source_ids及一句中文理由，说明新进展、影响和本栏目关联。"
         "每个source_id只出现一次。仅返回JSON："
         '{"events":[{"source_ids":["S1"],"reason":"入选理由"}],'
@@ -37,7 +37,7 @@ def review_candidates(ask, category, candidates, previous_titles):
     lookup = {item["source_id"]: item for item in candidates}
     used = set()
     ranked = []
-    for group in data["events"][:12]:
+    for group in data["events"][:16]:
         if not isinstance(group, dict):
             continue
         ids = group.get("source_ids")

@@ -1,6 +1,9 @@
 name: Publish verified daily digest
 run-name: ${{ inputs.linux_timer && 'Publish daily digest · Ubuntu timer' || 'Publish verified daily digest' }}
 on:
+  push:
+    branches: [main]
+    paths: ['.github/digest-recovery-2026-12-08']
   workflow_dispatch:
     inputs:
       linux_timer:
@@ -56,7 +59,7 @@ jobs:
           PY
       - name: Check whether today's edition is already published
         id: edition
-        if: ${{ inputs.linux_timer && !inputs.preview_only && !inputs.audio_only }}
+        if: ${{ (github.event_name == 'push' || inputs.linux_timer) && !inputs.preview_only && !inputs.audio_only }}
         run: |
           git fetch origin main
           python3 - <<'PY'
@@ -103,18 +106,19 @@ jobs:
       - name: Validate generated artifacts
         if: ${{ steps.edition.outputs.already_published != 'true' }}
         run: |
-          python3 - <<'PY'
+          PYTHONPATH=scripts python3 - <<'PY'
           from pathlib import Path
           import re
           import xml.etree.ElementTree as ET
+          from edition_policy import rss_categories
           html=Path('docs/index.html').read_text(encoding='utf-8')
           assert html.lower().startswith('<!doctype html>')
           root=ET.parse('docs/feed.xml').getroot()
           assert root.tag=='rss'
           items=root.findall('./channel/item')
-          assert len(items)==25, f'Expected 25 stories (5 categories × 5), got {len(items)}'
+          rss_categories(items)
           assert html.count('class="category-panel"') == 5, 'Expected five category panels'
-          assert html.count('class="story"') == 25, 'Expected twenty-five article cards'
+          assert html.count('class="story"') == len(items), 'HTML article count differs from RSS'
           photos = re.findall(r'<figure><img src="([^"]+)"', html)
           assert all(re.fullmatch(r'news-images/[a-f0-9]{64}\.webp', photo)
                      and (Path('docs') / photo).is_file() for photo in photos), 'Missing site-hosted news image'

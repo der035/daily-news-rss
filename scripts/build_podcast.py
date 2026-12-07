@@ -16,12 +16,12 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 from text_completion import text_completion
+from edition_policy import rss_categories
 
 ROOT=Path(__file__).resolve().parents[1]
 DOCS=ROOT/"docs"
 OUT=DOCS/"podcast"
 VOICE_CONFIG=ROOT/"scripts"/"cosyvoice-v3.5-flash.voice"
-CATEGORIES=("国内新闻","国际政治","娱乐文化","消费科技","Apple")
 def spoken_summary(description, limit=190):
     """Use only complete source-grounded sentences."""
     description=re.sub(r"\n来源：[^\n]*$", "", description)
@@ -123,8 +123,7 @@ def build():
     root=ET.parse(DOCS/"feed.xml").getroot()
     channel=root.find("channel")
     items=channel.findall("item")
-    if len(items)!=25:
-        raise ValueError("Refusing incomplete edition: expected 25 articles")
+    categories=rss_categories(items)
     stamp=email.utils.parsedate_to_datetime(channel.findtext("lastBuildDate"))
     local_date=stamp.astimezone(dt.timezone(dt.timedelta(hours=8)))
     date=local_date.strftime("%Y-%m-%d")
@@ -137,7 +136,7 @@ def build():
         url=(item.findtext("link") or "").strip()
         if not title or not desc or not url.startswith("https://"):
             raise ValueError(f"Invalid article {i+1}")
-        category=CATEGORIES[i//5]
+        category=categories[i]
         articles.append({"index":i,"category":category,"title":title,"material":desc})
         segments.append({"type":"story","article_index":i,"category":category,"title":title,"source_url":url})
         sources.append({"title":title,"url":url,"category":category})
