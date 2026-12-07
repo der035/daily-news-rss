@@ -17,6 +17,8 @@ from html.parser import HTMLParser
 from editorial_review import UnverifiedStory, audit_edition_images, audit_story, non_chinese_fields
 from news_images import store_image
 from text_completion import text_completion
+from archive_editions import archive_previous
+from editorial_selection import review_candidates
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -342,7 +344,7 @@ def collect():
         print("Fresh candidates:", category, len(selected), "publishers:", len(per_source), flush=True)
     return [item for category in CATEGORIES for item in per_category[category]]
 
-def generate(items):
+def generate(items, selection_log):
     key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
     if not key and not os.environ.get("DASHSCOPE_API_KEY", "").strip():
         raise RuntimeError("Text model credentials are missing; keeping previous edition.")
@@ -427,7 +429,7 @@ def generate(items):
                 "entities": valid_entities,
             })
         return clean
-    def ask(messages):
+    def ask(messages, array_key="articles"):
         payload = {"model": model, "temperature": 0.15,
                    "response_format": {"type": "json_object"}, "messages": messages}
         # A model may occasionally return truncated or malformed JSON even in
@@ -439,7 +441,7 @@ def generate(items):
                     "上一轮输出无法解析为 JSON。请重新完成同一任务，"
                     "只返回严格合法的 JSON 对象，键名必须用英文双引号，"
                     "不得使用单引号、注释、尾随逗号或 Markdown 代码块。"
-                    "确保完整输出 articles 数组。"
+                    f"确保完整输出 {array_key} 数组。"
                 )}
             ]
             retry_payload = dict(payload, messages=retry_messages)
@@ -448,8 +450,8 @@ def generate(items):
             content = choice.get("message", {}).get("content", "")
             try:
                 data = json.loads(content)
-                if not isinstance(data, dict) or not isinstance(data.get("articles"), list):
-                    raise ValueError("Expected JSON object containing articles array")
+                if not isinstance(data, dict) or not isinstance(data.get(array_key), list):
+                    raise ValueError(f"Expected JSON object containing {array_key} array")
                 return data
             except (json.JSONDecodeError, ValueError) as error:
                 print("Invalid model JSON; retry", json_attempt + 1,
@@ -478,13 +480,32 @@ def generate(items):
         candidates = [item for item in numbered if item["category"] == category][:32]
         if len(candidates) < STORIES_PER_CATEGORY:
             raise ValueError("Insufficient fresh stories for " + category)
+        ranked, excluded = review_candidates(ask, category, candidates, [a["title"] for a in output])
+        if len(ranked) < STORIES_PER_CATEGORY:
+            raise ValueError(f"Selection review found only {len(ranked)} qualified events for {category}")
+        rank_by_url = {
+            lookup[sid]["url"]: rank
+            for rank, group in enumerate(ranked)
+            for sid in group["source_ids"]
+        }
+        selection = {
+            "category": category,
+            "candidates": [{field: item[field] for field in ("source_id", "title", "publisher", "url")}
+                           for item in candidates],
+            "ranked": ranked, "excluded": excluded,
+        }
+        selection_log.append(selection)
+        candidates = sorted((item for item in candidates if item["url"] in rank_by_url),
+                            key=lambda item: rank_by_url[item["url"]])
         category_output = []
+        accepted_ranks = set()
         direct = [item for item in candidates if item.get("source_role") not in (None, "交叉核实")]
         use_diverse_desks = category == "国内新闻" and len(direct) >= 8 and len({item["publisher"] for item in direct}) >= 2
         rejected = set()
         for attempt in range(7):
             used = {src["url"] for article in category_output for src in article["sources"]} | rejected
-            remaining = [item for item in candidates if item["url"] not in used]
+            remaining = [item for item in candidates
+                         if item["url"] not in used and rank_by_url[item["url"]] not in accepted_ranks]
             remaining_chinanews = 2 - sum(old["publisher"].startswith("中国新闻网") for old in category_output)
             if use_diverse_desks and remaining_chinanews <= 0:
                 remaining = [item for item in remaining if not item["publisher"].startswith("中国新闻网")]
@@ -495,7 +516,8 @@ def generate(items):
                 break
             prompt = (
                 "栏目：" + category + "。请选出最重要的" + str(needed) +
-                "个不同事件，按重要性排序；同一事件多来源合并。"
+                "个不同事件，优先依复核排序选择；同一事件多来源合并，不能把不同复核组的来源混合。"
+                "已通过复核的事件组（按优先顺序）：" + json.dumps(ranked, ensure_ascii=False) + "\n" +
                 "已入选标题（不能重复同一事件）：" +
                 json.dumps([a["title"] for a in output + category_output], ensure_ascii=False) +
                 "\n可选素材：" + json.dumps(remaining, ensure_ascii=False)
@@ -508,6 +530,10 @@ def generate(items):
                         {"role": "user", "content": prompt}])
             new = [article for article in validate(data.get("articles", []))
                    if article["category"] == category and not any(src["url"] in used for src in article["sources"])]
+            new = [article for article in new
+                   if len({rank_by_url.get(src["url"]) for src in article["sources"]}) == 1
+                   and all(src["url"] in rank_by_url for src in article["sources"])]
+            new.sort(key=lambda article: rank_by_url[article["source_url"]])
             with ThreadPoolExecutor(max_workers=5) as pool:
                 reviewed = list(pool.map(review_candidate, new))
             for original, result in zip(new, reviewed):
@@ -525,13 +551,22 @@ def generate(items):
                 if (use_diverse_desks and article["publisher"].startswith("中国新闻网") and
                         sum(old["publisher"].startswith("中国新闻网") for old in category_output) >= 2):
                     continue
+                rank = rank_by_url[article["source_url"]]
+                if rank in accepted_ranks:
+                    continue
                 category_output.append(article)
+                accepted_ranks.add(rank)
                 used_ids.update(src["url"] for src in article["sources"])
                 if len(category_output) == STORIES_PER_CATEGORY:
                     break
             print("Category", category, "attempt", attempt + 1, "valid", len(category_output))
         if len(category_output) != STORIES_PER_CATEGORY:
             raise ValueError("Cannot publish " + category + ": only " + str(len(category_output)) + " verified events")
+        category_output.sort(key=lambda article: rank_by_url[article["source_url"]])
+        selection["selected"] = [
+            {"title": article["title"], "rank": rank_by_url[article["source_url"]] + 1,
+             "sources": article["sources"]} for article in category_output
+        ]
         output.extend(category_output)
     return output
 
@@ -857,7 +892,7 @@ podcastAudio.addEventListener('ended',()=>{podcastStatus.textContent='播放完�
   const response=await fetch('./podcast/latest.json',{cache:'no-store'});
   if(!response.ok)throw Error('节目资料暂不可用');
   const data=await response.json();
-  if(data.status!=='audio_ready'||!/^podcast\/[a-f0-9]{16}\.mp3$/.test(data.audio_url||''))throw Error('完整节目尚未生成');
+  if(data.date!==document.querySelector('.masthead-date').textContent.trim().replaceAll('.','-')||data.status!=='audio_ready'||!/^podcast\/[a-f0-9]{16}\.mp3$/.test(data.audio_url||''))throw Error('完整节目尚未生成');
   podcastData=data;
   podcastToggle.textContent='▶ 播放全部';
   podcastStatus.textContent=data.date+' · 全部新闻可收听';
@@ -874,7 +909,7 @@ podcastAudio.addEventListener('ended',()=>{podcastStatus.textContent='播放完�
 })();"""
     page = ('<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<meta name="theme-color" content="#f5f7fb"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="DAILY NOISE"><link rel="icon" type="image/svg+xml" href="icon.svg?v=dn2"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=dn2"><title>THE DAILY NOISE — ' + date + '</title>'
-            '<link rel="alternate" type="application/rss+xml" href="feed.xml"><style>' + style + '</style></head>'
+            '<link rel="alternate" type="application/rss+xml" href="feed.xml"><style>' + style + '</style><link rel="stylesheet" href="editions.css?v=1"><script defer src="editions.js?v=1"></script></head>'
             '<body><main class="paper">'
             '<header class="masthead"><div class="masthead-brand"><h1 class="masthead-name"><span class="masthead-daily">THE DAILY</span> <span class="masthead-noise">NOISE<span class="masthead-dot">.</span></span></h1><div class="masthead-meta"><span class="masthead-date">' + date + '</span><span class="masthead-description">独立中文新闻简报</span></div></div><div class="header-actions"><button class="audio-entry" id="podcast-toggle" type="button" aria-expanded="false" aria-controls="home-podcast">▶ 播放全部</button><button type="button" class="toc-open" aria-haspopup="dialog" aria-controls="toc-dialog">文章目录</button><button class="theme-toggle" type="button" aria-label="切换到午夜模式" title="切换到午夜模式"><span class="theme-label">午夜</span></button></div></header>'
             '<section id="home-podcast" class="home-podcast" hidden><div class="home-podcast-heading"><strong>THE DAILY NOISE / PODCAST</strong><span id="home-podcast-status">正在检查今日节目…</span></div><audio id="home-podcast-audio" controls preload="metadata" playsinline style="width:100%" aria-label="每日新闻播客"></audio></section>'
@@ -899,8 +934,10 @@ podcastAudio.addEventListener('ended',()=>{podcastStatus.textContent='播放完�
             node.text = value
             if tag == "guid": node.set("isPermaLink", "false")
     DOCS.mkdir(exist_ok=True)
+    archive_previous(DOCS, now.date().isoformat())
     (DOCS / "index.html").write_text(page, encoding="utf-8")
     ET.ElementTree(rss).write(DOCS / "feed.xml", encoding="utf-8", xml_declaration=True)
+    return now.date().isoformat()
 
 def next_version():
     """Advance the patch version from the last published HTML edition."""
@@ -916,7 +953,8 @@ def main():
     items = collect()
     print("Recent sourced items:", len(items))
     items = enrich(items)
-    articles = generate(items)
+    selection_log = []
+    articles = generate(items, selection_log)
     for article in articles:
         invalid_fields = non_chinese_fields(article)
         if invalid_fields:
@@ -933,7 +971,11 @@ def main():
             except ValueError as error:
                 print("Approved image could not be prepared:", str(error), flush=True)
     version = next_version()
-    render(articles, version)
+    date = render(articles, version)
+    (DOCS / f"editorial-{date}.json").write_text(
+        json.dumps({"date": date, "sections": selection_log}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
     print("Published articles:", len(articles), "version:", version)
 
 if __name__ == "__main__":

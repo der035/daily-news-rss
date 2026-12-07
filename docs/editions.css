@@ -1,0 +1,25 @@
+.edition-entry, .edition-dialog button {
+  font: inherit;
+  border: 1px solid var(--line, #c6d2e2);
+  border-radius: 999px;
+  background: var(--paper, #fff);
+  color: var(--ink, #202735);
+  cursor: pointer;
+  padding: 3px 10px;
+}
+.edition-entry { font-size: 12px; min-height: 28px; }
+.edition-dialog {
+  width: min(400px, calc(100% - 32px));
+  padding: 20px;
+  border: 1px solid var(--line, #c6d2e2);
+  border-radius: 20px;
+  background: var(--paper, #fff);
+  color: var(--ink, #202735);
+}
+.edition-dialog::backdrop { background: #0c142080; }
+.edition-dialog h2 { margin: 0; font-size: 20px; }
+.edition-dialog [role="status"] { font-size: 14px; margin-block: 12px; }
+.edition-dialog label { display: flex; gap: 10px; align-items: center; margin-block: 16px; }
+.edition-dialog input { font: inherit; max-width: 100%; }
+.edition-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.edition-links { flex-wrap: wrap; }

@@ -179,6 +179,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/index.html docs/feed.xml docs/podcast/latest.json docs/podcast/latest.txt
           git add -A docs/podcast/
+          git add docs/editions.json docs/edition-*.html docs/editorial-*.json
           if [ -d docs/news-images ]; then
             git add -A docs/news-images/
           fi
