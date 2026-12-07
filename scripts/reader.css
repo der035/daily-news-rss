@@ -194,8 +194,8 @@ a { color: var(--accent); }
 
 .category-nav button:hover { color: var(--accent); }
 .category-nav button[aria-selected="true"] {
-  background: var(--accent-soft);
-  color: var(--accent);
+  background: var(--action);
+  color: #fff;
   font-weight: 750;
 }
 

@@ -118,15 +118,13 @@
     }
     if (photoHeight) {
       y += 12;
-      const scale = Math.min(usable / photo.naturalWidth, photoHeight / photo.naturalHeight);
-      const width = photo.naturalWidth * scale;
+      const cropHeight = Math.min(photo.naturalHeight, photoHeight * photo.naturalWidth / usable);
+      const cropTop = (photo.naturalHeight - cropHeight) / 2;
       ctx.save();
       ctx.beginPath();
       ctx.roundRect(left, y, usable, photoHeight, 13);
       ctx.clip();
-      ctx.fillStyle = '#f1f4f9';
-      ctx.fillRect(left, y, usable, photoHeight);
-      ctx.drawImage(photo, left + (usable - width) / 2, y, width, photo.naturalHeight * scale);
+      ctx.drawImage(photo, 0, cropTop, photo.naturalWidth, cropHeight, left, y, usable, photoHeight);
       ctx.restore();
       y += photoHeight + 9;
       if (data.credit) {
