@@ -137,7 +137,16 @@ a { color: var(--accent); }
 
 .masthead-daily, .masthead-noise { display: block; width: max-content; }
 .masthead-daily { font-size: .86em; }
-.masthead-dot { color: var(--accent); }
+.masthead-dot {
+  display: inline-block;
+  width: .28em;
+  height: .28em;
+  margin-left: .09em;
+  border-radius: 50%;
+  background: var(--accent);
+  color: transparent;
+  overflow: hidden;
+}
 .masthead-date {
   display: inline-block;
   margin-top: 12px;
