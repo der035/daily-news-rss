@@ -1,213 +1,213 @@
 {
-  "date": "2026-12-07",
-  "edition_id": "01f45db31fcf5e04",
+  "date": "2026-12-08",
+  "edition_id": "1483fa1c339f6cdc",
   "status": "audio_ready",
   "narration_style": "podcast",
-  "title": "THE DAILY NOISE · 2026-12-07",
+  "title": "THE DAILY NOISE · 2026-12-08",
   "segments": [
     {
       "type": "opening",
-      "text": "欢迎收听每日噪音。现在是12月7日的新闻时间。接下来，聊聊今天值得关注的几件事。"
+      "text": "欢迎收听每日噪音。现在是12月8日的新闻时间。接下来，聊聊今天值得关注的几件事。"
     },
     {
       "type": "story",
       "article_index": 0,
       "category": "国内新闻",
-      "title": "沈海高速福鼎段隧道火灾致26死 国务院安委会挂牌督办",
-      "source_url": "https://finance.caixin.com/2026-12-07/102512381.html",
-      "text": "12月5日凌晨，沈海高速福建福鼎段的吉坑隧道里，一辆广东牌照的重型半挂车轮胎起火。司机把车头和挂车分开后撤离，但起火的挂车留在了隧道内。浓烟导致58辆车被困，其中一辆大巴车上26人死亡、10人受伤。目前5名相关人员已被警方控制，国务院安委会挂牌督办事故查处。隧道火灾为什么容易造成重大伤亡？因为隧道空间封闭，浓烟和高温会迅速蔓延，人员疏散困难。这次事故就暴露出隧道内车辆应急处置和浓烟疏散的薄弱环节。国务院安委会挂牌督办，意味着事故调查提级，查处结果将影响后续高速公路隧道安全治理和运输车辆管理。"
+      "title": "绍伊古访华 中俄举行战略安全磋商",
+      "source_url": "https://www.zaobao.com.sg/news/china/story20261208-10120308",
+      "text": "俄罗斯联邦安全会议秘书绍伊古12月7日晚到了北京。他这次来，要和王毅举行中俄第二十一轮战略安全磋商，还要和陈文清谈执法安全合作。另外，王毅还会同绍伊古和蒙古国家安全委员会秘书宾巴扎尔格勒举行中俄蒙三国安全事务高级代表会晤。简单说，战略安全磋商就是双方就重大安全议题定期交换意见的机制。俄方代表团这次来的人不少，包括内务部、国民近卫军、司法部、联邦金融监测局、联邦军事技术合作局和总检察院的代表。俄安全会议说，俄中保持着高水平的外交政策协调，并且定期磋商。这种会晤的影响在于，它既是中俄之间安全沟通的固定渠道，也把蒙古拉进来，形成三方安全对话。对普通听众来说，这意味着在当前的国际环境下，中俄在安全领域的协调仍在按机制推进，而且涉及执法、金融监测、军事技术合作等多个具体领域。"
     },
     {
       "type": "story",
       "article_index": 1,
       "category": "国内新闻",
-      "title": "湖南省委原书记沈晓明落马 公安部原副部长孟庆丰被查",
-      "source_url": "https://china.caixin.com/2026-12-07/102512383.html",
-      "text": "上周，也就是11月30日到12月6日，湖南省委原书记沈晓明、公安部原副部长孟庆丰落马。同时，四川原副省长、公安厅原厅长叶寒冰，内蒙古自治区政府原主席王莉霞一审分别因受贿2.43亿元、1.44亿元领刑。江苏省委常委、组织部长刘建洋被罢免省人大代表职务。湖南省委常委会等分别召开会议，通报并拥护对沈晓明进行纪律审查和监察调查的决定，会议强调深化权力集中、资金密集、资源富集领域腐败问题整治。财新披露，中共十八大至今官方公布的落马中管干部中，敛财过亿元者已至少有130人。这些案件显示反腐持续深入，重点领域整治力度加大。"
+      "title": "3.8万余份孕妇血样走私出境案移送审查起诉",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
+      "text": "央视新闻披露了一起特大走私人类遗传资源材料案，查证走私出境的孕妇血样有3.8万余份，另外还有2000余管血样在境内被截下。案件已经移送检察机关审查起诉。孕妇血样同时承载母体和胎儿的遗传信息，属于国家人类遗传资源。国家安全部提示，大量样本汇聚在一起，可能呈现出特定人群的遗传特征，危害国家生物安全；非法采血还可能造成血源性疾病交叉感染。这里说的人类遗传资源，就是指人体基因组、基因等遗传材料及相关信息。我国生物安全法和人类遗传资源管理条例对这类资源的采集、使用和出境都有规定，刑法修正案十一也把非法运送、邮寄、携带人类遗传资源材料出境且情节严重的行为入了刑。群众如果发现相关线索，可以通过12339等渠道举报。"
     },
     {
       "type": "story",
       "article_index": 2,
       "category": "国内新闻",
-      "title": "十余省份上调最低工资标准 第一档全部突破2000元",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-07/10743969.shtml",
-      "text": "从12月1日起，安徽、黑龙江、重庆、四川、西藏、内蒙古等多省份开始执行调整后的最低工资标准。今年以来，全国已有十余省份完成上调，各省份第一档月最低工资全部突破2000元，涨幅多在100元到200元之间。具体来看，重庆、四川第一档月最低工资均为2500元，安徽分4档、第一档2450元，黑龙江分3档、第一档2350元。中国政法大学教授娄宇表示，本轮上调直接受益群体主要集中在住宿餐饮、居民服务、批发零售、家政等第三产业部分岗位职工。最低工资还与试用期工资、病假工资、加班费基数、失业保险金等挂钩，所以上调会带动一系列待遇提高。"
+      "title": "AI仿冒名人带货形成批量定制产业链",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-08/10744606.shtml",
+      "text": "钟南山、演员吴越等公众人物，被AI伪造形象和声音用于带货。网信部门11月通报，针对AI假冒仿冒知名人物虚假带货等问题，累计清理违法违规信息4.7万余条，处置账号3961个。记者调查发现，部分网店私下承接AI换脸带货视频制作，报价每分钟100元到400元。杭州互联网法院已经就一起擅自使用博主肖像制作带货视频案判赔。这里说的AI换脸，就是用人工智能把一个人的脸替换到另一个视频里。部分开源大模型允许本地运行，可以绕开在线平台的内容审核，这就让批量定制有了空间。杭州中院还通报过一起利用AI换脸制作虚假活体认证视频、非法登录他人账号的案件，法院指出技术工具属性不改变行为违法本质。这意味着，AI仿冒名人带货已经形成从制作到发布的产业链，而司法和监管正在跟进。"
     },
     {
       "type": "story",
       "article_index": 3,
       "category": "国内新闻",
-      "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/12-06/10743930.shtml",
-      "text": "12月6日，国家航天局发布了首批商业航天公共试验与中试验证平台目录。首批平台聚焦两个方面：商业液体运载火箭动力系统及发动机试验，以及商业运载火箭和卫星综合环境试验，共涵盖七个公共试验与中试验证平台。国家航天局称，此举是为了统筹解决商业航天企业试验验证难、创新成本高，以及试验验证平台建设散、危险源头多等矛盾，避免低水平重复建设。各平台将建立开放共享机制，面向商业航天企事业单位提供公共试验服务。简单说，就是让企业不用自己建昂贵的试验设施，也能共享公共平台，降低创新成本。"
+      "title": "美民调：仅11%选民支持派兵介入台海",
+      "source_url": "https://international.caixin.com/2026-12-08/102512989.html",
+      "text": "美国非营利组织ReThink Media和民调机构YouGov在12月7日发布了一份民调，显示只有11%的美国选民支持美国派兵介入台海。另外，45%的受访者认为美国应与中国合作以增进共同利益、管控分歧；35%认为应增强美国经济和军事实力以保持领先，但不谋求削弱中国。这份民调由美国机构发布，反映的是美国公众对华政策态度，和华盛顿政坛的对抗性叙事存在差异。报道还提到，美国公民普遍高估了美国公众整体对华政策态度的对抗性。换句话说，这份民调提供了一个观察窗口：在美国国内，支持直接军事介入台海的比例很低，更多人倾向于合作或者增强自身实力但不寻求削弱中国。当然，民调只是抽样调查，反映的是一时的公众态度，不等于政策走向。"
     },
     {
       "type": "story",
       "article_index": 4,
       "category": "国内新闻",
-      "title": "中国海警驱离进入钓鱼岛领海的日本渔船",
-      "source_url": "https://www.zaobao.com.sg/news/china/story20261207-10114872",
-      "text": "中国海警局新闻发言人姜略表示，12月5日至6日，日本“鹤丸”号渔船非法进入中国钓鱼岛领海，中国海警舰艇对其采取必要管控措施并警告驱离。联合早报称，此事发生在中日关系紧张之际。据共同社报道，日本第11管区海上保安总部（那霸）称，进入尖阁诸岛周边日本领海的两艘中国海警局船只已驶出领海，进入外侧毗连区。双方对海域归属和事件表述存在分歧。钓鱼岛及其附属岛屿是中国固有领土，中国海警依法在领海内开展巡航执法。这类事件可能影响中日关系氛围，但双方说法不同，需要关注后续发展。"
+      "title": "陈茂波预计香港全年GDP增长4.8%",
+      "source_url": "https://www.zaobao.com.sg/news/china/story20261207-10119429",
+      "text": "香港财政司司长陈茂波12月7日在立法会财经事务委员会会议上表示，预计今年香港本地生产总值增长4.8%，明年经济前景正面。第三季整体经济同比增速加快到5.2%，首三季合计增长5.1%，是五年来同期最快增速。陈茂波说，今年下半年香港经济增长动力广泛，出口、投资、消费同向发力；第三季私人消费开支同比增长2.9%，连续第六个季度扩张。不过他也指出，明年货物出口未必维持强劲增速，中东局势、主要央行货币政策及贸易保护措施仍是变数。有议员反映基层市民仍有就业压力，小店受港人北上消费影响。本地生产总值就是衡量一个地区经济总量的指标。简单说，香港今年经济增长比预期好，但明年出口能不能稳住，还要看外部环境。"
     },
     {
       "type": "story",
       "article_index": 5,
       "category": "国际政治",
-      "title": "真主党支持者连续第六天封锁贝鲁特机场道路",
-      "source_url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
-      "text": "黎巴嫩真主党的支持者已经连续第六天封锁通往贝鲁特国际机场的主干道。这可不是小打小闹，他们用卡车、瓦砾和燃烧的轮胎把路堵死，冲突中已经有八十多名军警受伤。总统奥恩公开呼吁示威者保持和平，但真主党议员明确表示不会撤出。事情的起因是黎巴嫩政府把十三名涉嫌为真主党走私爆炸物的人员，移交给了专门处理国家安全案件的司法委员会。这十三人的案子要追溯到十月，当时一辆载着弹药的卡车从黎巴嫩东部开往贝鲁特，途中被查获，检方随后起诉了这十三人。真主党方面认为，当局是在美国和以色列的压力下才这么做的。而更大的背景是，黎巴嫩政府已经批准了解除真主党武装的计划，双方矛盾本来就深。真主党领导人卡西姆已经放话，抗议将无限期持续下去。对普通黎巴嫩人来说，最直接的影响就是机场这条路走不通了，出行受阻，而军警受伤的数字还在增加，局势短期内看不到缓和的迹象。"
+      "title": "特朗普以预算争端威胁削减对乌援助与海外驻军",
+      "source_url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+      "text": "特朗普又拿预算当筹码了。他威胁说，如果民主党议员阻止新的联邦预算通过，美国将大幅削减对外援助和海外军事部署，包括对乌克兰的援助，并撤出驻亚洲、欧洲和非洲的美军。国会必须在周五前通过联邦拨款，否则政府就要停摆。这件事的背景是，参议院两党正在讨论一项修正案，打算切断对伊朗军事行动的拨款。民主党参议员达克沃斯说，现在取决于共和党多数是否推动这个修正案。特朗普自2025年第二任期以来已经经历多次政府停摆，包括去年10月开始、持续43天的美国史上最长全面停摆。这里需要解释一下，美国宪法规定联邦支出必须由国会批准，所以特朗普能不能未经国会批准就撤回对乌援助，目前还不明确。对普通听众来说，这意味着如果预算僵局持续，美国对乌克兰的军事支持可能中断，海外驻军也可能调整，影响面很大。"
     },
     {
       "type": "story",
       "article_index": 6,
       "category": "国际政治",
-      "title": "美军称F-16在霍尔木兹海峡附近遭友军误击",
-      "source_url": "https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf",
-      "text": "美军一架F-16战斗机在霍尔木兹海峡附近坠毁，飞行员弹射后状况良好。美国中央司令部初步评估说，这架飞机是被另一架美军飞机错误瞄准后坠毁的，全面调查正在进行。五角大楼同时宣布，不再使用友军误伤这个说法，改称错误瞄准。这件事发生在伊朗伊斯兰革命卫队向霍尔木兹海峡及周边商船和美军发射无人机与导弹的背景下。不过关于到底是谁打下来的，说法并不统一。伊朗武装部队称，这架F-16是被另一架美军战机发射的导弹误击的；但伊朗半官方的梅赫尔通讯社说，是伊朗的十五霍尔达德防空系统击落的。美方没有公开确认这架飞机是否被导弹击中。美国总统特朗普的说法也很含糊，他说飞机可能被击中，也可能是飞机本身出了问题。美国和伊朗的战争从二月二十八日开始，美军在冲突中已经损失了多架飞机。目前能确定的是飞行员安全，但坠机原因还需要等调查结果。"
+      "title": "泽连斯基称俄军在战场上处于数年来最弱 英国承诺提供远程导弹",
+      "source_url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
+      "text": "泽连斯基在伦敦说，俄罗斯目前在战场上处于数年来最弱的状态。他敦促美国向莫斯科施压，以结束战争。同一天，英国首相伯纳姆宣布，将从明年1月起向乌克兰交付新一批英制“风暴阴影”远程导弹。这里解释一下，“风暴阴影”是一种远程巡航导弹，可以从飞机上发射，打击远处目标。泽连斯基的表态正值俄乌冲突持续、西方对乌军援走向受到关注之际。英国的新一批导弹交付将从明年1月开始，这可能会增强乌克兰的远程打击能力。对听众来说，这意味着西方对乌克兰的军事支持仍在继续，但交付时间在明年，短期内战场局势可能不会立即改变。"
     },
     {
       "type": "story",
       "article_index": 7,
       "category": "国际政治",
-      "title": "卡塔尔首相称中东安全须由地区国家自主构建",
-      "source_url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-      "text": "卡塔尔首相兼外交大臣穆罕默德在多哈论坛上把话说得很直白：地区安全只能由地区国家自己来建立。他说卡塔尔和美国的合作应该仅限于防御性质，不应该让卡塔尔成为攻击目标。这番话的背景是，卡塔尔近六个月一直在努力恢复美国和伊朗之间的协议，但双方至今没有达成。穆罕默德还谈到巴勒斯坦问题，强调恢复巴勒斯坦人的权利是地区稳定以及与以色列关系正常化的关键。他表示支持全面落实特朗普提出的加沙二十点和平计划，但指出以色列还没有履行部分承诺，并且认为应该由巴勒斯坦人自己决定他们的领导人。论坛期间，穆罕默德还会见了伊朗、沙特、土耳其和巴基斯坦的官员，讨论如何缓和地区紧张局势。对普通听众来说，这意味着海湾国家在安全上越来越想自己说了算，而不是完全依赖外部大国，这种姿态可能会影响未来中东的外交格局。"
+      "title": "133国在约旦会议承诺遵守战争规则 缅甸以色列未签署",
+      "source_url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+      "text": "133个国家在约旦死海地区举行的高级别会议上，通过了一份《维护战争中的仁爱宣言》。他们承诺，人道保护必须无例外地覆盖所有受武装冲突和占领影响的人。缅甸和以色列没有签署这份宣言。这个倡议是由约旦、中国、法国、巴西、哈萨克斯坦、南非六国与红十字国际委员会在2024年9月发起的，目的是回应国际人道法日益受到漠视的状况。宣言签署国承诺，会根据交战方遵守战争规则的情况来审视对其支持，并加大打击有罪不罚的力度。联合国秘书长古特雷斯警告说，世界正面临对国际人道法的“全面攻击”。对普通听众来说，这意味着国际社会在努力推动战争规则得到遵守，但缅甸和以色列的缺席也显示出落实的难度。"
     },
     {
       "type": "story",
       "article_index": 8,
       "category": "国际政治",
-      "title": "墨西哥城等地数千人游行 抗议选举规则偏向执政党",
-      "source_url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
-      "text": "墨西哥城和哈利斯科、克雷塔罗、尤卡坦等数十座城市，十二月六日有数千人上街游行，要求任命独立的选举机构，为二零二七年六月的立法选举做准备。抗议者穿着绿色墨西哥国家队球衣，挥舞写有我们的民主不容触碰的粉色旗帜。争议的导火索是国家选举协会批准了二百个众议院比例代表席位的分配标准。这个规则在二零二四年大选中，让莫雷纳党及其盟友以大约百分之五十四的得票率拿到了百分之七十三的席位。前选举机构负责人塔德伊十月因腐败指控辞职。总统辛鲍姆否认选举机构偏袒执政党，说规则是依据现行法律制定的，往届选举也用过。但抗议者认为国家选举协会已经被莫雷纳党完全主导，连最高法院等机构也充斥着执政党支持者。反对派议员此前还占据了国家选举协会的主要会议厅。这场争端在二零二七年立法选举前进一步升级，选举机构能不能保持独立，成了墨西哥民主争论的焦点。"
+      "title": "黎巴嫩军队在烈士广场向真主党支持者发射催泪瓦斯",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+      "text": "黎巴嫩真主党的支持者在贝鲁特烈士广场封锁了道路，随后黎巴嫩军队向抗议者发射了催泪瓦斯。根据半岛电视台的报道，真主党支持者封锁道路后，军队发射催泪瓦斯驱散人群。这件事的背景是，黎巴嫩真主党是一个政治和军事组织，在黎巴嫩国内有较大影响力。目前还不清楚抗议的具体原因和后续发展。对听众来说，这意味着黎巴嫩国内局势可能出现紧张，军队与真主党支持者之间的对峙值得关注。"
     },
     {
       "type": "story",
       "article_index": 9,
       "category": "国际政治",
-      "title": "伊朗首次允许女性申领摩托车驾照 须遵守头巾规定",
-      "source_url": "https://www.dw.com/en/iran-allows-women-to-get-motorcycle-licenses-with-hijab-mandatory/a-80153641?maca=en-rss-en-all-1573-rdf",
-      "text": "伊朗女性从十二月六日起可以申请摩托车驾照了，驾照预计十二月二十二日开始发放。这结束了多年来法律上的不确定状态。不过申请人必须遵守强制头巾规定和安全规则，还要受发动机排量限制，多数申请人只能使用七十毫升的摩托车。伊朗警察总长拉丹说，摩托车占伊朗每年约两万道路死亡人数的近百分之四十八，他认为向女性发照有助于改善交通法规遵守情况、减少事故。背景是这样的：伊朗女性以前并没有被明确禁止骑摩托车，但当局只给男性发照，女性骑行者一直处在法律灰色地带，一旦发生事故，保险理赔和法律责任都可能遇到麻烦。佩泽希齐扬政府今年早些时候已经批准向女性发照，但议会强硬派质疑这是否符合伊斯兰国家规范。二零二二年阿米尼在羁押期间死亡引发大规模抗议后，许多女性在公共场合不戴头巾，但法律仍然要求女性遮盖头发和颈部。"
+      "title": "以色列极正统派兵役豁免争议牵动艾森科特组阁前景",
+      "source_url": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
+      "text": "以色列极正统派犹太群体要求保留兵役豁免，这个争议长期困扰内塔尼亚胡政府，现在也让试图取代内塔尼亚胡的甘迪·艾森科特陷入两难。艾森科特周日说，他已经获得足够支持，可以组成少数派政府取代内塔尼亚胡，但他仍在争取更广泛的联盟，可能通过与极正统派政党合作来实现。这里解释一下，以色列议会共有120个议席，极正统派的联合妥拉犹太教党拥有7席。艾森科特正试图拉拢这个政党，以增强组阁的政治可行性。查塔姆研究所专家梅克尔伯格说，极正统派阵营将迫使艾森科特作出“最痛苦的让步”。对听众来说，这意味着以色列政局可能发生变化，但兵役豁免争议将成为组阁的关键障碍。"
     },
     {
       "type": "story",
       "article_index": 10,
       "category": "娱乐文化",
-      "title": "《I See Buildings Fall Like Lightning》领跑英国独立电影奖",
-      "source_url": "https://deadline.com/2026/12/bifas-2026-winners-1237242104/",
-      "text": "英国独立电影奖刚刚在伦敦揭晓，最大赢家是一部你可能还没看过的片子，《I See Buildings Fall Like Lightning》。它拿下了最佳英国独立电影和最佳导演两项大奖，加上之前公布的工艺类奖项，一共五项，领跑全场。导演是Clio Barnard，片子讲的是一群工人阶级出身的好朋友，在成年路上面对幻灭和不平等的故事，之前在戛纳首映就收获了不少好评，主演包括Anthony Boyle、Joe Cole这些人。颁奖礼上最大的意外来自新人Jonathan Jules，他凭《Florid》拿下最佳主角表演，击败了安德鲁·斯科特和朱丽叶·比诺什这样的名字。而提名多达12项、一路领跑的《Elsinore》最后颗粒无收。当晚Bill Nighy获颁理查德·哈里斯杰出贡献奖。"
+      "title": "《黑白大厨》第三季改团队赛制 定档明年1月5日",
+      "source_url": "https://variety.com/2026/tv/news/culinary-class-wars-season-3-team-based-january-premiere-1236967509/",
+      "text": "Netflix的韩国综艺《黑白大厨》要出第三季了，定在2027年1月5日上线。这次最大的变化是，节目第一次取消个人厨师对决，改成餐厅团队赛。每队由四名在同一家厨房共事过的厨师组成，比赛结果直接和餐厅品牌的声誉挂钩。 前两季的模式是“黑勺”无名厨师对阵“白勺”名厨，靠盲品评审来决定胜负，在全世界带起了一波韩国美食综艺的热潮。前两季都登上了Netflix全球非英语剧集榜的首位，2024年的第一季还成了第一部连续三周登顶的韩国无脚本节目。 第三季还是由Studio Slam原班创作团队回归，金恩智和金学敏担任制作人，牟恩雪做编剧。改成团队赛之后，节目看点会从厨师个人的手艺比拼，转向整个餐厅团队的配合和品牌荣誉，对观众来说，追的就不只是菜做得好不好，还有团队之间的默契和压力。"
     },
     {
       "type": "story",
       "article_index": 11,
       "category": "娱乐文化",
-      "title": "10cc创始鼓手Kevin Godley去世 享年81岁",
-      "source_url": "https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247/",
-      "text": "英国流行乐队10cc的创始鼓手Kevin Godley去世了，享年81岁。死因没有公布，消息由他的妻子Sue和公关人Lynne Franks对外确认。Godley在1972年和Graham Gouldman、Eric Stewart、Lol Creme一起组建了10cc，参与创作并演唱了《I'm Not In Love》《The Things We Do For Love》这些热门单曲。1976年他和Creme离队，组成二人组Godley & Creme，1985年的单曲《Cry》拿到三项MTV奖提名。后来两人成了很有名的音乐录影带导演，给U2、Sting、Paul McCartney都拍过作品。他们在《Cry》里用的变脸手法，被认为启发了迈克尔·杰克逊《Black or White》结尾那段经典画面。"
+      "title": "《魔兽世界：Forever》上线首月角色超1500万",
+      "source_url": "https://variety.com/2026/gaming/news/world-of-warcraft-forever-updates-future-holly-longdale-1236967159/",
+      "text": "暴雪宣布，《魔兽世界：Forever》上线一个月，玩家创建的角色已经超过1500万个，完成任务超过14亿个，组队次数超过7100万次。这个版本还原的是2006年原版的设定和剧情，更新方式叫“时间气泡”，意思是内容按社区需求来推进，而不是按固定时间线往前滚。 《Forever》是2026年9月BlizzCon公布的，11月4日正式上线，承诺保留等级上限这些核心设定，新增内容要看社区反馈。系列负责人霍莉·朗代尔说，回归的玩家之外，还有大量从来没玩过《魔兽世界》的新玩家，出现了跨代同玩的现象。 暴雪同时宣布，2027年停办BlizzCon，2028年11月再回归。对玩家来说，这意味着未来一年没有线下大会，但《Forever》的更新节奏会更多由社区声音来决定。"
     },
     {
       "type": "story",
       "article_index": 12,
       "category": "娱乐文化",
-      "title": "《Chicago Med》演员Marlyne Barrett去世 享年48岁",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-dead-chicago-med-cast-tributes-1236770310/",
-      "text": "在NBC医疗剧《Chicago Med》里演了十季护士长Maggie Lockwood的演员Marlyne Barrett去世了，享年48岁。她的发言人说，她是在短暂患病后离世的。同剧演员Colin Donnell、Sophia Ali、Steven Weber和Holly Robinson Peete都发文悼念，NBC、环球电视和Wolf Entertainment也联合致哀。Barrett从2015年演到2025年，是“One Chicago”系列剧集的重要成员，这个系列把《Chicago Med》《Chicago Fire》《Chicago P.D.》等剧串在同一个世界观里。Wolf Entertainment首席运营官Peter Jankowski说，她的乐观精神会始终留在剧集里。"
+      "title": "IMAX中国CEO丹尼尔·曼瓦林升任亚太区董事总经理",
+      "source_url": "https://variety.com/2026/film/news/imax-china-ceo-daniel-manwaring-asia-pacific-md-1236967733/",
+      "text": "IMAX宣布，把中国CEO丹尼尔·曼瓦林升任为亚太区董事总经理。他继续负责中国业务，同时新增负责东南亚、韩国、澳大利亚和新西兰市场，主要任务是加强与电影人、制片厂和院线的合作，拓展本地语言影片。 曼瓦林2023年1月出任IMAX中国CEO，期间与横店影视、如意影视签署了大规模协议，推动《哪吒2》2025年在IMAX全球票房达到1.667亿美元，成为IMAX全球票房最高的发行影片。在中国区，他还拓展了演唱会、直播体育和电竞等非电影内容，2024年首次直播体育和电竞，包括在香港和台湾放映NBA总决赛、在中国大陆放映《英雄联盟》全球总决赛。 在汇报关系上，曼瓦林在中国事务上仍向IMAX CEO Rich Gelfond汇报，亚太区职务向首席运营官Giovanni Dolci汇报。这次调整说明IMAX正在加大亚太市场的布局，把中国市场的经验往周边地区延伸。"
     },
     {
       "type": "story",
       "article_index": 13,
       "category": "娱乐文化",
-      "title": "《Possible Love》获洛杉矶影评人协会年度最佳影片",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/2026-la-film-critics-association-awards-winners-1236769190/",
-      "text": "洛杉矶影评人协会12月6日投票选出了年度最佳影片，结果是《Possible Love》。这部片子拿下最佳影片，李沧东和吴正美凭它获最佳剧本，全度妍获最佳主角表演。最佳影片亚军是《You Can See Everything》，它同时拿到最佳纪录片或非虚构奖。滨口龙介凭《All of a Sudden》获最佳导演，该片的冈本多绪获最佳配角表演。洛杉矶影评人协会奖是北美影评季的重要风向标，它的最佳影片选择多数年份能拿到奥斯卡最佳影片提名，去年这个协会的最佳影片得主最终就拿下了奥斯卡。另外，这个协会已经连续第五年采用性别中性的表演奖项设置，也就是不按男女分设主角和配角奖。对普通观众来说，这份名单可以当作接下来颁奖季的观影指南。"
+      "title": "《蜘蛛侠：Brand New Day》剧组谈格拉斯哥拍摄",
+      "source_url": "https://variety.com/2026/artisans/global/tom-holland-the-spider-man-brand-new-day-glasgow-1236968134/",
+      "text": "《蜘蛛侠：Brand New Day》的外景制片经理卡米拉·斯蒂芬森在伦敦Focus活动上介绍，剧组2025年8月在苏格兰格拉斯哥进行了为期两周的外景拍摄，用格拉斯哥来替代曼哈顿。 这次拍摄的一个特别之处是，剧组决定不驱赶围观者，而是主动接纳影迷和狗仔。汤姆·赫兰德在开拍首日身穿全新蜘蛛侠战衣亮相，让公众拍照。斯蒂芬森说，当时苏格兰正值暑假，中午到下午有数千人到场围观，剧组为此制定了安全方案。 整部电影在格拉斯哥跨越约三英里市区取景，拍摄内容包括蜘蛛侠在街道上实拍荡索、爆炸和车辆急转等场面。斯蒂芬森表示，这次外景拍摄在经济上可行，也带来了规模感，还能和片场内的拍摄结合。对当地来说，这是一次大规模的电影制作活动，对影迷来说，则是一次近距离看到蜘蛛侠的机会。"
     },
     {
       "type": "story",
       "article_index": 14,
       "category": "娱乐文化",
-      "title": "《沙丘3》世界首映因洛杉矶暴风雨推迟 柏林庆祝活动主创亮相",
-      "source_url": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
-      "text": "《沙丘3》的世界首映因为洛杉矶暴风雨推迟了，原定12月1日在好莱坞TCL中国剧院举行，后来改到12月2日。12月5日，片子又在柏林动物园宫办了一场庆祝活动，赞达亚、提莫西·查拉梅、安雅·泰勒-乔伊和弗洛伦斯·皮尤等主创都出席了。赞达亚当晚换了两套Jean Paul Gaultier定制造型，还说第二套“更舒服一些”。这部片子由华纳兄弟影业发行，丹尼斯·维伦纽瓦继续执导。对期待这部续集的观众来说，首映推迟只是小插曲，主创在柏林集体亮相说明宣传节奏已经恢复。接下来大家关心的，就是这部片什么时候正式和观众见面，以及它能不能延续前两部的口碑。"
+      "title": "蒂莫西·巴斯菲尔德在性侵案撤诉后首次公开回应",
+      "source_url": "https://www.hollywoodreporter.com/news/general-news/timothy-busfield-feels-great-child-sex-abuse-case-dismissal-1236771273/",
+      "text": "演员兼导演蒂莫西·巴斯菲尔德在性侵儿童指控被撤销后首次公开回应，称自己感觉“很好”。新墨西哥州法官于10月16日以检方“未能公平公正行事”为由撤销起诉书，但这一裁定属于程序性，检方仍可能重新提出指控。 巴斯菲尔德今年2月被大陪审团以四项对未成年人实施性接触罪名起诉，指控源于他执导《清洁女工》期间。他始终否认指控，其律师称指控毫无根据。撤诉后，新墨西哥州检方尚未表示是否重新起诉。 需要说明的是，撤诉不等于无罪认定，只是检方在程序上被认定没有公平行事。对巴斯菲尔德来说，这是他几个月来第一次公开表态，但案件是否彻底结束，还要看检方下一步的决定。"
     },
     {
       "type": "story",
       "article_index": 15,
       "category": "消费科技",
-      "title": "古尔曼：苹果内部讨论为AI助手建应用商店",
-      "source_url": "https://www.ithome.com/1/037/793.htm",
-      "text": "苹果可能要给AI助手单独开一个应用商店了。彭博社记者马克·古尔曼在《Power On》栏目里说，苹果内部正在讨论这件事。其中一种设想挺有意思：你下载某个iPhone应用的时候，相关的智能助手会自动装到设备上，有点像现在iMessage的扩展功能。 古尔曼的判断是，苹果其实缺乏为AI新时代重设iOS的动力，过去几年更多是在现有系统上叠加AI和Siri。这背后有很现实的财务考量。App Store每年带来超过200亿美元的业务收入，苹果和谷歌还有一份约200亿美元的搜索协议。如果为了支持AI代理去颠覆现有应用生态，这些钱都可能受影响。 所以这条消息的关键不在于苹果马上要做什么，而是它正在权衡：AI助手要不要有自己的分发入口，以及这个入口会不会动到现有生意的根基。目前还只是内部讨论，没有落地时间表。"
+      "title": "英国法院驳回Powermat对苹果7亿美元预付款请求",
+      "source_url": "https://www.ithome.com/1/038/322.htm",
+      "text": "英国法院最近驳回了Powermat公司要求苹果预先支付大约7亿美元无线充电专利许可费的请求。这意味着苹果不用马上掏这笔钱，但纠纷还没完。法院确定苹果需要先支付1亿美元的可退还款项，另外还有一笔不可退还的费用待核算，最终应付总额会在后续庭审中敲定。 这起纠纷围绕Qi无线充电技术。Powermat称使用Qi标准必须获得它的许可，苹果愿意支付合理费用，但双方价格谈不拢。苹果对判决表示认可，并指出Powermat重新加入Qi标准组织无线充电联盟时曾承诺公平合理许可条款，却转而通过诉讼索要高额费用。苹果参考Qi专利池收费标准，估算合理许可费约360万美元，并提议先付约2200万美元可退还保证金。但法官认为Powermat仍可在正式庭审中证明更高收费合理，所以将保证金定为1亿美元。法官同时裁定，不可退还的款项需计入利息，计费范围从2018年的产品销售额开始算起。"
     },
     {
       "type": "story",
       "article_index": 16,
       "category": "消费科技",
-      "title": "Verizon拟60亿美元收购光纤运营商Fidium",
-      "source_url": "https://www.ithome.com/1/037/796.htm",
-      "text": "Verizon又要买光纤宽带公司了。据PhoneArena报道，这家美国运营商正洽谈以约60亿美元收购Fidium。Fidium在美国21个州提供光纤宽带，覆盖约150万户家庭，还计划在2027年底前扩展到200万个地点。 值得留意的是，这距离Verizon斥资200亿美元收购Frontier Communications没过多久。连续大手笔收购，会进一步加重它的债务负担。数据也能说明压力：Verizon第三季度营收比分析师预期低了5.4亿美元，同比只增长1.5%；过去大约十年，净债务从近1000亿美元涨到了1662亿美元。 外媒的质疑点在于，Verizon一边举债扩张传统宽带，一边还要面对SpaceX这类新兴对手的竞争，这笔买卖未必划算。目前收购还在洽谈阶段，能不能达成、最终什么价格，都还没有确定。"
+      "title": "加州拟立法向OpenAI等AI公司派驻第三方安全审计员",
+      "source_url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+      "text": "加州正在审议一项叫《Assure Act》的法案，打算向OpenAI、Anthropic等主要AI公司派驻第三方审计员，审查先进AI模型开发的安全实践，并授权加州政府暂停相关模型的开发或使用。法案还将扩大加州现有AI监管范围，覆盖更小的公司和模型。加州总检察长邦塔与多家AI安全非营利组织共同支持该法案。 法案作者、州众议院隐私与消费者保护委员会主席鲍尔-卡汉称，模型能力越来越强，对社区造成伤害的风险也在上升，州政府应设置护栏。加州参议院还将审议另一项《Keeping Human Control of AI Act》，拟授权州长紧急服务办公室干预前沿模型开发，包括限制算力资源、推迟内部部署，并要求企业将最低比例算力用于风险缓解。"
     },
     {
       "type": "story",
       "article_index": 17,
       "category": "消费科技",
-      "title": "纳斯达克与NYSE Arca启动23小时交易模式",
-      "source_url": "https://www.ithome.com/1/037/790.htm",
-      "text": "美股的交易时间正在被拉长。据CNBC报道，纳斯达克和NYSE Arca正式转向每周5天、每天23小时的交易模式。新增的是美东时间晚上9点到次日凌晨4点的隔夜时段，每晚8点到9点暂停一小时做系统维护。 过去美股常规交易时间是美东时间上午9点半到下午4点，另外有时间有限的盘前盘后交易。分析人士认为，这次延长反映的是24小时运转的加密货币市场带来的压力，也让全球投资者能更及时地应对突发新闻和财报。 但普通投资者要知道，交易时间长不等于随时都好买卖。隔夜时段流动性可能偏低，买卖价差会扩大，价格波动风险也跟着上升。简单说，能交易的时间多了，但深夜下单的成本和不确定性可能更高。"
+      "title": "微软承认自家AI模型有意落后前沿两三个月",
+      "source_url": "https://www.ithome.com/1/038/321.htm",
+      "text": "微软AI部门CEO苏莱曼在《财富》Brainstorm AI大会上表示，微软刻意让自家AI模型比OpenAI和Anthropic的顶尖模型落后大约两到三个月，理由是达到绝对前沿水平成本非常高。他透露微软将训练计算规模达现有模型1000倍的AI模型，并预计到2027年AI可能在多数数字化知识工作任务上超越人类。 微软去年11月在重新谈判与OpenAI的协议后，成立由苏莱曼领导的新研究团队。苏莱曼认为，客户通过微软的Azure和Foundry即可获得最前沿模型，微软无需执着追赶绝对前沿。最新代码模型就体现了这一路线：能力略逊但成本更低。微软同时是OpenAI和Anthropic的投资方与合作伙伴。"
     },
     {
       "type": "story",
       "article_index": 18,
       "category": "消费科技",
-      "title": "美司法部长称无证据显示英伟达违法",
-      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "text": "美国司法部长托德·布兰奇公开表示，司法部没有证据表明英伟达违反刑事法律，还称视其为良好的企业公民。这番话是在英伟达CEO黄仁勋本周出席国会参众两院听证会之后说的。 国会那边有不同声音。有众议院委员会主席批评黄仁勋对国家安全角色故意视而不见，参议员伊丽莎白·沃伦则称其向国会撒谎、应被追责。布兰奇说，根据他观看听证会的印象，他不认为英伟达或黄仁勋违法。他还提到，司法部正展开多项调查，要查明这些公司如何把服务器弄到中国，并认为为此他们必须对英伟达撒谎。 也就是说，司法部调查的落点在于服务器流向中国的渠道，而不是直接指向英伟达本身。行政部门的表态和部分国会议员的追责主张，目前形成了明显对照。"
+      "title": "DoorDash数据泄露据报影响超2.73亿人",
+      "source_url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+      "text": "据TechCrunch和泄露通知服务Have I Been Pwned，DoorDash上周披露的数据泄露事件影响超过2.73亿客户，远超公司约5600万常规用户规模。泄露数据包括客户姓名、电子邮箱、电话号码和送餐地址，后者可能指向家庭和工作地点。DoorDash称黑客使用AI工具利用未指明漏洞，已关闭未授权访问并修补系统，信用卡信息未被窃取。 这是DoorDash第二次重大数据泄露，2019年曾有近500万客户、员工和合作商户记录被窃，公司数月后才披露。此次攻击规模巨大，安全研究者建议即使只用过一次平台的用户也应检查并更换密码。公司未提供黑客身份或动机信息。"
     },
     {
       "type": "story",
       "article_index": 19,
       "category": "消费科技",
-      "title": "中国选手张云翼夺微软Excel世界锦标赛冠军",
-      "source_url": "https://www.ithome.com/1/037/787.htm",
-      "text": "微软Excel世界锦标赛的冠军，是一位中国选手。当地时间12月2日，2026年决赛在美国拉斯维加斯举行，张云翼击败澳大利亚选手Andrew Ngai夺冠，拿到2万美元奖金和冠军腰带。 比赛规则值得说一下。决赛共12名选手晋级，考题叫顽固蜗牛，时长40分钟，每隔5分钟淘汰积分末位的人。张云翼在结束前不到一分钟，以840分反超此前领先的Ngai。卫冕冠军Diarmuid Early则在第二轮淘汰赛就出局了。 张云翼的背景也挺特别。他毕业于清华大学土木工程系，博士阶段做土木与计算机交叉方向，博士后从事施工管理软件研发，2024年才开始参加Excel电竞赛事。所以这不只是打字快慢，而是把表格工具用到极致的竞技。"
+      "title": "加州命令无线运营商公布精确信号强度地图",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+      "text": "加州公共事业委员会以5比0通过新规，要求无线运营商在官网发布详细信号强度地图，准确显示客户在室内、车内和室外能否获得可靠通话服务。地图须按信号强度阈值用颜色区分，并支持按街道地址、城市或邮编查询。新规定于2028年1月生效，运营商须每年1月31日前更新地图并提交制图数据。 AT&T、Verizon、T-Mobile及行业游说团体CTIA均反对该计划，可能提起诉讼，特朗普政府也可能介入阻止加州执行。加州公共倡导办公室指出，运营商现有覆盖图主要用于广告宣传，而运营商已具备制作高精度地图的建模能力，英国和法国的运营商也向监管机构提供同类地图。"
     },
     {
       "type": "story",
       "article_index": 20,
       "category": "Apple",
-      "title": "苹果研发菌丝体皮革替代材料 拟用于iPhone保护壳",
-      "source_url": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/",
-      "text": "苹果又在琢磨给iPhone保护壳换材料了。这次盯上的是菌丝体，也就是蘑菇这类真菌的根状纤维，能自然降解。彭博社记者古尔曼说，苹果正把它当作TechWoven的替代方案，手感更接近真皮，目前还在早期阶段，目标是iPhone保护壳，也可能用到其他配件上，但离量产还远。这事得从苹果的皮革配件说起。2023年苹果停售皮革配件，推出FineWoven，结果因为容易刮花、容易染色挨了不少批评。2025年换成更耐用的TechWoven，还是被说缺乏皮革质感。菌丝体材料正好契合苹果的环保目标，古尔曼说它更耐用、不容易老化。不过项目能不能推进下去，现在还不确定。"
+      "title": "新罕布什尔州审查Apple Watch常听AI功能",
+      "source_url": "https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/",
+      "text": "新罕布什尔州正在查一件事：Apple Watch上新加的常听AI功能，会不会违反当地的录音同意法规。州司法部数据隐私部门已经就这个问题联系了苹果。涉及的功能有两个，一个叫Live Rewind，一个叫Siri Recap，都需要用户自己主动开启，目前以测试版形式提供给Apple Watch Series 12和Ultra 4的用户。这里说的录音同意法规，简单讲就是录别人的对话前通常要先征得同意。苹果在说明里刻意避开了录音这个词，说音频只是流进芯片内部的受保护缓冲区，不会创建也不会存储录音。新罕布什尔州司法部表示审查还在进行，不愿多说。伊利诺伊州总检察长办公室则鼓励可能受影响的消费者提交投诉。对普通用户来说，现在还没有结论，功能也还是测试版，但如果你在意隐私，可以留意后续进展，也可以先看看自己有没有开这两个功能。"
     },
     {
       "type": "story",
       "article_index": 21,
       "category": "Apple",
-      "title": "美光确认退出手机NAND存储业务 专注数据中心",
-      "source_url": "https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore?utm_source=rss",
-      "text": "美光确认，以后不再给手机生产NAND闪存了。CEO梅赫罗特拉在UBS全球科技与AI大会上说了这件事，公司会转而专注数据中心供应。美光一直是苹果长期的存储供应商，给iPhone、iPad这些产品供闪存。这个调整据报费用了一年时间完成，偏偏赶上全球内存供应紧张的时候。对普通用户来说，这意味着苹果移动设备的存储采购要更依赖其他供应商，供应链压力可能跟着上升，全球存储供应紧张的局面也可能被进一步加剧。美光退出移动NAND之后，苹果得重新安排这块的采购。"
+      "title": "苹果据报调查触屏MacBook Pro用户眼部不适投诉",
+      "source_url": "https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/",
+      "text": "一些买了新款触屏MacBook Pro的用户反映，用着用着会眼疲劳、头痛、头晕。苹果据报已经联系了部分用户了解情况。这批机器配的是PROLED XDR显示屏。此前MacRumors报道过这款机型的屏幕存在闪烁问题，有用户把闪烁和眼部不适联系了起来。Notebookcheck的测试显示，新款14英寸触屏MacBook Pro在99%及以下亮度时，闪烁频率是240Hz，而采用mini-LED的14英寸M4 Pro MacBook Pro是14,880Hz，差距很大。一种可能的解释是屏幕用了PWM调光，也就是靠快速交替高低亮度来调节屏幕明暗。苹果曾在iPhone 17系列里加过针对这个问题的辅助功能设置，但macOS目前没有对应选项。苹果似乎还在收集反馈，会不会做软件或硬件调整，现在还不好说。"
     },
     {
       "type": "story",
       "article_index": 22,
       "category": "Apple",
-      "title": "康涅狄格州目标2027年8月支持Apple Wallet数字驾照",
-      "source_url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/",
-      "text": "康涅狄格州的数字驾照，终于有了个时间表。州长办公室在2026年5月的新闻稿里说，目标是在2027年8月前支持Apple Wallet、Google Wallet和Samsung Wallet的数字驾照和州身份证。不过能用它的地方还是有限，主要是部分机场TSA检查点、部分商户和部分iPhone应用。这事拖得有点久。苹果2021年9月就宣布康涅狄格州已经签约支持Apple Wallet数字驾照，五年多过去还没落地。目前美国有16个州加波多黎各支持Apple Wallet ID，苹果也在准备北卡罗来纳和犹他州上线。数字ID靠NFC读取，要Face ID或Touch ID授权后才放出信息。执法场景一般不吃这套，交通拦检还是得带实体证件。"
+      "title": "TeamViewer高危零点击漏洞波及Mac与iPhone",
+      "source_url": "https://appleinsider.com/articles/26/12/07/update-teamviewer-right-now-or-risk-a-zero-click-attack?utm_source=rss",
+      "text": "TeamViewer在12月7日发布了安全更新，覆盖macOS、Windows、Linux、iOS和Android等平台，修的是一个严重漏洞，编号CVE-2026-125690。这个漏洞危险在哪？攻击者不需要密码，也不需要你点任何东西，就能远程入侵设备，属于零点击漏洞。报道特别提醒，就算你几个月没打开过TeamViewer，也最好检查一下设备，因为软件如果还在后台运行，遗留的程序仍可能构成安全风险。对普通用户来说，最直接的做法就是确认自己的TeamViewer已经更新到修复后的版本，尤其是那些装了但平时不怎么用的设备，别让它一直挂在后台。"
     },
     {
       "type": "story",
       "article_index": 23,
       "category": "Apple",
-      "title": "苹果发布五款(PRODUCT)RED新品 覆盖多产品线",
-      "source_url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
-      "text": "苹果本周上了五款(PRODUCT)RED产品，已经在美国等几十个国家和地区开卖。名单包括AirPods Max 2、HomePod mini 2、Apple Watch Series 12钛金属版、带腕带的AirPods Pro 3和AirTag 2。要注意的是，这些红色配件不单卖，得跟对应设备一起买。这是苹果年末最后一波硬件动作，做法是给现有产品线加公益联名配色，不是开新品类。对消费者来说选择多了，价格跟常规版差不多。对苹果来说，这是延续它和(RED)合作抗击艾滋病的长期项目。想凑齐一套红色装备的人，得先想好买哪台主机。"
+      "title": "iPadOS 27.3为Apple Pencil双击加入视觉智能",
+      "source_url": "https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence/",
+      "text": "iPadOS 27.3候选版本里，设置中的Apple Pencil双击选项多了一个视觉智能开关，默认是开启的。开启后，双击Apple Pencil就能高亮屏幕上的内容，用来搜索、问Siri或者执行操作，不用拍照也不用截图。这个功能是跨系统生效的，第三方应用里也能用，但如果双击在某个场景里另有用途，比如绘画应用里用来切换工具，那就不适用。使用条件有两个：一是要支持Apple Intelligence的iPad，二是要Apple Pencil Pro或第二代Apple Pencil。候选版如果没有发现新缺陷，就会成为最终版本，预计下周公开发布。对符合条件的用户来说，更新后可以留意这个开关，不想用也可以关掉。"
     },
     {
       "type": "story",
       "article_index": 24,
       "category": "Apple",
-      "title": "9to5Mac梳理苹果2027年初新品计划：多款产品将更新",
-      "source_url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
-      "text": "9to5Mac梳理了一份苹果2027年初的新品计划，更新挺密集。MacBook Neo 2预计2到3月发布，芯片从A18 Pro升到A19 Pro，统一内存从8GB加到12GB。第二代iPhone Air预计4到5月推出，新增超广角相机、均热板，电池约3500mAh，搭载A20 Pro芯片。入门iPad升级到A19芯片和8GB内存，为的是支持Siri AI。iPhone 18和iPhone 18e春季发布，18e改用灵动岛，iPhone 18内存升到9GB，还首次用上苹果自研的C2调制解调器。iPad Air两个尺寸都升OLED，iPad Pro芯片从M5升到M6或M7并加入均热板，MacBook Air从M5升到M6。报道说这些多是芯片和配置层面的迭代，不是全新设计。"
+      "title": "Meta的Muse AI助手登陆CarPlay",
+      "source_url": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/",
+      "text": "Meta的Muse AI助手在欧盟上线当天，同步支持了苹果CarPlay，用户可以在车载屏幕上用Muse Voice语音对话。CarPlay版应用界面很简洁，只有两个入口，一个是Call Muse，一个是New Chat。苹果从iOS 26.4起向语音对话类应用开放CarPlay，此前已经有Gemini、Claude和Microsoft Copilot加入。Muse今年9月在iPhone上线，随后推出Mac应用，是Meta用来代用户处理任务的个人AI助手。另外，iOS 27.3候选版的代码显示，对话类应用类别将向HomeView开放，Muse这类AI应用预计会随更新登陆苹果的智能显示屏。对开车的人来说，这意味着车载语音助手的选择又多了一个。"
     },
     {
       "type": "closing",
@@ -216,158 +216,158 @@
   ],
   "sources": [
     {
-      "title": "沈海高速福鼎段隧道火灾致26死 国务院安委会挂牌督办",
-      "url": "https://finance.caixin.com/2026-12-07/102512381.html",
+      "title": "绍伊古访华 中俄举行战略安全磋商",
+      "url": "https://www.zaobao.com.sg/news/china/story20261208-10120308",
       "category": "国内新闻"
     },
     {
-      "title": "湖南省委原书记沈晓明落马 公安部原副部长孟庆丰被查",
-      "url": "https://china.caixin.com/2026-12-07/102512383.html",
+      "title": "3.8万余份孕妇血样走私出境案移送审查起诉",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "十余省份上调最低工资标准 第一档全部突破2000元",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743969.shtml",
+      "title": "AI仿冒名人带货形成批量定制产业链",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744606.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743930.shtml",
+      "title": "美民调：仅11%选民支持派兵介入台海",
+      "url": "https://international.caixin.com/2026-12-08/102512989.html",
       "category": "国内新闻"
     },
     {
-      "title": "中国海警驱离进入钓鱼岛领海的日本渔船",
-      "url": "https://www.zaobao.com.sg/news/china/story20261207-10114872",
+      "title": "陈茂波预计香港全年GDP增长4.8%",
+      "url": "https://www.zaobao.com.sg/news/china/story20261207-10119429",
       "category": "国内新闻"
     },
     {
-      "title": "真主党支持者连续第六天封锁贝鲁特机场道路",
-      "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
+      "title": "特朗普以预算争端威胁削减对乌援助与海外驻军",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "美军称F-16在霍尔木兹海峡附近遭友军误击",
-      "url": "https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf",
+      "title": "泽连斯基称俄军在战场上处于数年来最弱 英国承诺提供远程导弹",
+      "url": "https://www.france24.com/en/zelensky-russia-now-at-its-weakest-on-the-battlefield-in-years-as-uk-pledges-long-range-missiles",
       "category": "国际政治"
     },
     {
-      "title": "卡塔尔首相称中东安全须由地区国家自主构建",
-      "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+      "title": "133国在约旦会议承诺遵守战争规则 缅甸以色列未签署",
+      "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "墨西哥城等地数千人游行 抗议选举规则偏向执政党",
-      "url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+      "title": "黎巴嫩军队在烈士广场向真主党支持者发射催泪瓦斯",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "伊朗首次允许女性申领摩托车驾照 须遵守头巾规定",
-      "url": "https://www.dw.com/en/iran-allows-women-to-get-motorcycle-licenses-with-hijab-mandatory/a-80153641?maca=en-rss-en-all-1573-rdf",
+      "title": "以色列极正统派兵役豁免争议牵动艾森科特组阁前景",
+      "url": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
       "category": "国际政治"
     },
     {
-      "title": "《I See Buildings Fall Like Lightning》领跑英国独立电影奖",
-      "url": "https://deadline.com/2026/12/bifas-2026-winners-1237242104/",
+      "title": "《黑白大厨》第三季改团队赛制 定档明年1月5日",
+      "url": "https://variety.com/2026/tv/news/culinary-class-wars-season-3-team-based-january-premiere-1236967509/",
       "category": "娱乐文化"
     },
     {
-      "title": "10cc创始鼓手Kevin Godley去世 享年81岁",
-      "url": "https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247/",
+      "title": "《魔兽世界：Forever》上线首月角色超1500万",
+      "url": "https://variety.com/2026/gaming/news/world-of-warcraft-forever-updates-future-holly-longdale-1236967159/",
       "category": "娱乐文化"
     },
     {
-      "title": "《Chicago Med》演员Marlyne Barrett去世 享年48岁",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-dead-chicago-med-cast-tributes-1236770310/",
+      "title": "IMAX中国CEO丹尼尔·曼瓦林升任亚太区董事总经理",
+      "url": "https://variety.com/2026/film/news/imax-china-ceo-daniel-manwaring-asia-pacific-md-1236967733/",
       "category": "娱乐文化"
     },
     {
-      "title": "《Possible Love》获洛杉矶影评人协会年度最佳影片",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-la-film-critics-association-awards-winners-1236769190/",
+      "title": "《蜘蛛侠：Brand New Day》剧组谈格拉斯哥拍摄",
+      "url": "https://variety.com/2026/artisans/global/tom-holland-the-spider-man-brand-new-day-glasgow-1236968134/",
       "category": "娱乐文化"
     },
     {
-      "title": "《沙丘3》世界首映因洛杉矶暴风雨推迟 柏林庆祝活动主创亮相",
-      "url": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
+      "title": "蒂莫西·巴斯菲尔德在性侵案撤诉后首次公开回应",
+      "url": "https://www.hollywoodreporter.com/news/general-news/timothy-busfield-feels-great-child-sex-abuse-case-dismissal-1236771273/",
       "category": "娱乐文化"
     },
     {
-      "title": "古尔曼：苹果内部讨论为AI助手建应用商店",
-      "url": "https://www.ithome.com/1/037/793.htm",
+      "title": "英国法院驳回Powermat对苹果7亿美元预付款请求",
+      "url": "https://www.ithome.com/1/038/322.htm",
       "category": "消费科技"
     },
     {
-      "title": "Verizon拟60亿美元收购光纤运营商Fidium",
-      "url": "https://www.ithome.com/1/037/796.htm",
+      "title": "加州拟立法向OpenAI等AI公司派驻第三方安全审计员",
+      "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
       "category": "消费科技"
     },
     {
-      "title": "纳斯达克与NYSE Arca启动23小时交易模式",
-      "url": "https://www.ithome.com/1/037/790.htm",
+      "title": "微软承认自家AI模型有意落后前沿两三个月",
+      "url": "https://www.ithome.com/1/038/321.htm",
       "category": "消费科技"
     },
     {
-      "title": "美司法部长称无证据显示英伟达违法",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "title": "DoorDash数据泄露据报影响超2.73亿人",
+      "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
       "category": "消费科技"
     },
     {
-      "title": "中国选手张云翼夺微软Excel世界锦标赛冠军",
-      "url": "https://www.ithome.com/1/037/787.htm",
+      "title": "加州命令无线运营商公布精确信号强度地图",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
       "category": "消费科技"
     },
     {
-      "title": "苹果研发菌丝体皮革替代材料 拟用于iPhone保护壳",
-      "url": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/",
+      "title": "新罕布什尔州审查Apple Watch常听AI功能",
+      "url": "https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/",
       "category": "Apple"
     },
     {
-      "title": "美光确认退出手机NAND存储业务 专注数据中心",
-      "url": "https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore?utm_source=rss",
+      "title": "苹果据报调查触屏MacBook Pro用户眼部不适投诉",
+      "url": "https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/",
       "category": "Apple"
     },
     {
-      "title": "康涅狄格州目标2027年8月支持Apple Wallet数字驾照",
-      "url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/",
+      "title": "TeamViewer高危零点击漏洞波及Mac与iPhone",
+      "url": "https://appleinsider.com/articles/26/12/07/update-teamviewer-right-now-or-risk-a-zero-click-attack?utm_source=rss",
       "category": "Apple"
     },
     {
-      "title": "苹果发布五款(PRODUCT)RED新品 覆盖多产品线",
-      "url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
+      "title": "iPadOS 27.3为Apple Pencil双击加入视觉智能",
+      "url": "https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence/",
       "category": "Apple"
     },
     {
-      "title": "9to5Mac梳理苹果2027年初新品计划：多款产品将更新",
-      "url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
+      "title": "Meta的Muse AI助手登陆CarPlay",
+      "url": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/",
       "category": "Apple"
     }
   ],
-  "audio_url": "podcast/01f45db31fcf5e04.mp3",
+  "audio_url": "podcast/1483fa1c339f6cdc.mp3",
   "article_audio": {
-    "0": "podcast/01f45db31fcf5e04/article-01.mp3",
-    "1": "podcast/01f45db31fcf5e04/article-02.mp3",
-    "2": "podcast/01f45db31fcf5e04/article-03.mp3",
-    "3": "podcast/01f45db31fcf5e04/article-04.mp3",
-    "4": "podcast/01f45db31fcf5e04/article-05.mp3",
-    "5": "podcast/01f45db31fcf5e04/article-06.mp3",
-    "6": "podcast/01f45db31fcf5e04/article-07.mp3",
-    "7": "podcast/01f45db31fcf5e04/article-08.mp3",
-    "8": "podcast/01f45db31fcf5e04/article-09.mp3",
-    "9": "podcast/01f45db31fcf5e04/article-10.mp3",
-    "10": "podcast/01f45db31fcf5e04/article-11.mp3",
-    "11": "podcast/01f45db31fcf5e04/article-12.mp3",
-    "12": "podcast/01f45db31fcf5e04/article-13.mp3",
-    "13": "podcast/01f45db31fcf5e04/article-14.mp3",
-    "14": "podcast/01f45db31fcf5e04/article-15.mp3",
-    "15": "podcast/01f45db31fcf5e04/article-16.mp3",
-    "16": "podcast/01f45db31fcf5e04/article-17.mp3",
-    "17": "podcast/01f45db31fcf5e04/article-18.mp3",
-    "18": "podcast/01f45db31fcf5e04/article-19.mp3",
-    "19": "podcast/01f45db31fcf5e04/article-20.mp3",
-    "20": "podcast/01f45db31fcf5e04/article-21.mp3",
-    "21": "podcast/01f45db31fcf5e04/article-22.mp3",
-    "22": "podcast/01f45db31fcf5e04/article-23.mp3",
-    "23": "podcast/01f45db31fcf5e04/article-24.mp3",
-    "24": "podcast/01f45db31fcf5e04/article-25.mp3"
+    "0": "podcast/1483fa1c339f6cdc/article-01.mp3",
+    "1": "podcast/1483fa1c339f6cdc/article-02.mp3",
+    "2": "podcast/1483fa1c339f6cdc/article-03.mp3",
+    "3": "podcast/1483fa1c339f6cdc/article-04.mp3",
+    "4": "podcast/1483fa1c339f6cdc/article-05.mp3",
+    "5": "podcast/1483fa1c339f6cdc/article-06.mp3",
+    "6": "podcast/1483fa1c339f6cdc/article-07.mp3",
+    "7": "podcast/1483fa1c339f6cdc/article-08.mp3",
+    "8": "podcast/1483fa1c339f6cdc/article-09.mp3",
+    "9": "podcast/1483fa1c339f6cdc/article-10.mp3",
+    "10": "podcast/1483fa1c339f6cdc/article-11.mp3",
+    "11": "podcast/1483fa1c339f6cdc/article-12.mp3",
+    "12": "podcast/1483fa1c339f6cdc/article-13.mp3",
+    "13": "podcast/1483fa1c339f6cdc/article-14.mp3",
+    "14": "podcast/1483fa1c339f6cdc/article-15.mp3",
+    "15": "podcast/1483fa1c339f6cdc/article-16.mp3",
+    "16": "podcast/1483fa1c339f6cdc/article-17.mp3",
+    "17": "podcast/1483fa1c339f6cdc/article-18.mp3",
+    "18": "podcast/1483fa1c339f6cdc/article-19.mp3",
+    "19": "podcast/1483fa1c339f6cdc/article-20.mp3",
+    "20": "podcast/1483fa1c339f6cdc/article-21.mp3",
+    "21": "podcast/1483fa1c339f6cdc/article-22.mp3",
+    "22": "podcast/1483fa1c339f6cdc/article-23.mp3",
+    "23": "podcast/1483fa1c339f6cdc/article-24.mp3",
+    "24": "podcast/1483fa1c339f6cdc/article-25.mp3"
   },
   "tts_model": "qwen-audio-3.1-tts-flash",
   "tts_voice": "longshuo_v3.1",
