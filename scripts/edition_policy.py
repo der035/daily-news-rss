@@ -6,7 +6,7 @@ STORIES_PER_CATEGORY = 5
 
 
 def minimum_stories(category):
-    return 3 if category == "Apple" else STORIES_PER_CATEGORY
+    return STORIES_PER_CATEGORY if category == "国内新闻" else 3
 
 
 def validate_categories(categories):

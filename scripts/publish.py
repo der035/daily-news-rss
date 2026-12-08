@@ -514,22 +514,28 @@ def generate(items, selection_log):
             needed = STORIES_PER_CATEGORY - len(category_output)
             if needed <= 0:
                 break
-            if category == "Apple" and attempt >= 1:
+            if attempt >= 1:
                 # Present each replacement batch with new, separately reviewed events.
                 reserve_ranks = sorted({rank_by_url[item["url"]] for item in remaining})[:needed + 1]
                 remaining = [item for item in remaining if rank_by_url[item["url"]] in reserve_ranks]
             remaining_urls = {item["url"] for item in remaining}
+            remaining_ids = {item["source_id"] for item in remaining}
+            eligible_groups = [
+                {"source_ids": ids, "reason": group["reason"]}
+                for group in ranked
+                if (ids := [sid for sid in group["source_ids"] if sid in remaining_ids])
+            ]
             prompt = (
                 "栏目：" + category + "。请选出最重要的" + str(needed) +
                 "个不同事件，优先依复核排序选择；同一事件多来源合并，不能把不同复核组的来源混合。"
-                "已通过复核的事件组（按优先顺序）：" + json.dumps(ranked, ensure_ascii=False) + "\n" +
+                "已通过复核的事件组（按优先顺序）：" + json.dumps(eligible_groups, ensure_ascii=False) + "\n" +
                 "已入选标题（不能重复同一事件）：" +
                 json.dumps([a["title"] for a in output + category_output], ensure_ascii=False) +
                 "\n可选素材：" + json.dumps(remaining, ensure_ascii=False)
             )
             if category == "Apple":
                 prompt += "\n优先选最近26小时的报道。近期素材不足时，可选候选列表中较早但上期未采用的报道。每篇只用直接支持核心事实的来源，单一来源证据充分时不要附加来源。"
-            if category == "Apple" and attempt >= 1:
+            if attempt >= 1:
                 prompt += "\n替补稿件只陈述原始标题和摘录能直接支持的事实。若只有传闻，明确归因；不要把传闻改写成已发布事实，不添加型号、批次、配置、日期或市场影响。"
             if use_diverse_desks:
                 prompt += "\n有足够原站报道时，中国新闻网最多担任两篇主来源。本轮可再选用中国新闻网作主来源的篇数：" + str(max(0, remaining_chinanews)) + "。若本轮只需补足空缺，按剩余名额选择。优先选同事件有配图的优质原站报道。"
@@ -567,7 +573,7 @@ def generate(items, selection_log):
                 if len(category_output) == STORIES_PER_CATEGORY:
                     break
             print("Category", category, "attempt", attempt + 1, "valid", len(category_output))
-            if category == "Apple" and attempt >= 1:
+            if attempt >= 1:
                 # Advance past a replacement batch even if the drafting model returns no usable articles.
                 rejected.update(remaining_urls)
         if len(category_output) < minimum:
