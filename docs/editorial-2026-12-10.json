@@ -1,0 +1,1686 @@
+{
+  "date": "2026-12-10",
+  "sections": [
+    {
+      "category": "国内新闻",
+      "candidates": [
+        {
+          "source_id": "S1",
+          "title": "中华鲟首次天然水域自然繁殖试验成功",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745881.shtml"
+        },
+        {
+          "source_id": "S2",
+          "title": "缪宗翰：热搜之后，下一堂性教育课谁来教？",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261210-10128336"
+        },
+        {
+          "source_id": "S3",
+          "title": "工人日报刊文：求职者拒绝“单休”释放的信号",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34665078"
+        },
+        {
+          "source_id": "S4",
+          "title": "第三十四届台湾民情学术研讨会在西安举行",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745854.shtml"
+        },
+        {
+          "source_id": "S5",
+          "title": "亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745853.shtml"
+        },
+        {
+          "source_id": "S6",
+          "title": "[视频]中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/09/VIDERKI4YyznJ1NbUOnJ0ojk261209.shtml"
+        },
+        {
+          "source_id": "S7",
+          "title": "明知虚假保理仍放款1.36亿元 河南原城商行副行长获刑7年被列典型",
+          "publisher": "财新",
+          "url": "https://finance.caixin.com/2026-12-09/102513760.html"
+        },
+        {
+          "source_id": "S8",
+          "title": "人这一辈子，一定要去一趟池州：在千载诗人地，赴一场康养之约！",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745880.shtml"
+        },
+        {
+          "source_id": "S9",
+          "title": "欧盟新措施降低对华供应链依赖 学者：中欧发生全面关税战概率低",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261210-10130686"
+        },
+        {
+          "source_id": "S10",
+          "title": "工人日报：不能让拆封验货给以旧换新等政策和国补商品交易服务添堵",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34665080"
+        },
+        {
+          "source_id": "S11",
+          "title": "“世界绿色设计之都”揭牌仪式在广东顺德举行",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745838.shtml"
+        },
+        {
+          "source_id": "S12",
+          "title": "顺丰回应被曝明知骗局仍配合发货：涉事人员已停职配合调查 相关商家暂停发货",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745852.shtml"
+        },
+        {
+          "source_id": "S13",
+          "title": "[视频]习近平致电祝贺内韦斯当选连任佛得角总统",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/09/VIDEYnyBvwFpGLONbczmi2jg261209.shtml"
+        },
+        {
+          "source_id": "S14",
+          "title": "售电公司管理出台新规 电力零售市场监管趋严",
+          "publisher": "财新",
+          "url": "https://www.caixin.com/2026-12-09/102513750.html"
+        },
+        {
+          "source_id": "S15",
+          "title": "猫粮广告镜头对准女性裙底，品牌致歉称“AI自动生成”......AI不是躲避责任的“免死金牌”",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745863.shtml"
+        },
+        {
+          "source_id": "S16",
+          "title": "广东厨师纽约地铁遇袭身亡 中国官媒警示美国公共安全问题",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261209-10130021"
+        },
+        {
+          "source_id": "S17",
+          "title": "解放军报评论员：不断开创文艺事业繁荣发展新局面",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34665076"
+        },
+        {
+          "source_id": "S18",
+          "title": "黄百铁路那吉1号隧道安全贯通 广西段隧道贯通数量破七成",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745830.shtml"
+        },
+        {
+          "source_id": "S19",
+          "title": "中新网评：顺丰网点岂能沦为坑老骗局的便利通道",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745850.shtml"
+        },
+        {
+          "source_id": "S20",
+          "title": "[视频]【勇毅前行开新局——2026年中国经济回望】关山万重 一路向前",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/09/VIDEwX0yui12fesAg0tXXnLf261209.shtml"
+        },
+        {
+          "source_id": "S21",
+          "title": "恒大地产破产案完成初步核查 总负债超1万亿元货币资金不足4亿元",
+          "publisher": "财新",
+          "url": "https://www.caixin.com/2026-12-09/102513743.html"
+        },
+        {
+          "source_id": "S22",
+          "title": "黑河边境民警巡逻途中救助受伤赤狐",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745841.shtml"
+        },
+        {
+          "source_id": "S23",
+          "title": "中欧贸易紧张局势升温 欧盟领导人拟在G20晤习近平",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261209-10131101"
+        },
+        {
+          "source_id": "S24",
+          "title": "人民日报：财政政策，“有效”二字有深意",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34665032"
+        },
+        {
+          "source_id": "S25",
+          "title": "赵乐际在“中立之友小组”成员国议会领导人第三次会议上发表视频致辞",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745819.shtml"
+        },
+        {
+          "source_id": "S26",
+          "title": "《南亚营商环境报告2025/2026》在云南发布",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745849.shtml"
+        },
+        {
+          "source_id": "S27",
+          "title": "[视频]以奋进姿态和扎实工作不断开创文艺事业繁荣发展新局面——习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话引发热烈反响",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/09/VIDEuDF1nXPIiJT0tQhW71uK261209.shtml"
+        },
+        {
+          "source_id": "S28",
+          "title": "三星电子拟145亿美元收购美国数据中心冷却厂商 创其并购纪录",
+          "publisher": "财新",
+          "url": "https://www.caixin.com/2026-12-09/102513737.html"
+        },
+        {
+          "source_id": "S29",
+          "title": "旅客遗落近400克黄金饰品 宁夏铁路部门10分钟寻回",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745840.shtml"
+        },
+        {
+          "source_id": "S30",
+          "title": "欧盟推新贸易措施 拟从磁铁和逆变器入手降低对华依赖",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261209-10130991"
+        },
+        {
+          "source_id": "S31",
+          "title": "梁惠玲人民日报撰文：加强对权力运行的制约和监督",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34665033"
+        },
+        {
+          "source_id": "S32",
+          "title": "中国多用途民用直升机AC332完成取证所需全部适航试验试飞",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745804.shtml"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S6"
+          ],
+          "reason": "中央军委主席签署命令发布《军队战略规划工作条例》，属国防和军队现代化重大政策动向，权威官方信源，公共影响大。"
+        },
+        {
+          "source_ids": [
+            "S9",
+            "S30",
+            "S23"
+          ],
+          "reason": "欧盟推出“多元化欧盟”贸易防御措施，从永磁体、逆变器入手降低对华供应链依赖并寻求“断电开关”权力，直接涉及中欧经贸与外交，多源交叉印证且含后续会晤动向。"
+        },
+        {
+          "source_ids": [
+            "S21"
+          ],
+          "reason": "恒大地产破产清算初步核查总负债超万亿、货币资金不足4亿，属重大财经与企业债务风险事件，有债权人会议直接信息。"
+        },
+        {
+          "source_ids": [
+            "S14"
+          ],
+          "reason": "国家发改委等三部门联合印发修订版《售电公司管理办法》，是电力零售市场重要监管新规，政策新进展明确。"
+        },
+        {
+          "source_ids": [
+            "S12",
+            "S19"
+          ],
+          "reason": "顺丰网点被曝明知到付快递用于坑老骗局仍配合发货，企业回应涉事人员停职、商家暂停发货，涉及民生消费与物流合规，报道与评论共同支撑。"
+        },
+        {
+          "source_ids": [
+            "S7"
+          ],
+          "reason": "最高检发布金融领域职务犯罪典型案例，河南原城商行副行长明知虚假保理仍放款1.36亿元获刑，属金融反腐与司法裁判新进展。"
+        },
+        {
+          "source_ids": [
+            "S1"
+          ],
+          "reason": "中华鲟首次在天然水域自然繁殖并成功孵化仔鱼，是生态保护领域重要科研突破，农业农村部信源直接。"
+        },
+        {
+          "source_ids": [
+            "S16"
+          ],
+          "reason": "广东厨师在纽约地铁遇袭身亡，中国外交部交涉、官媒警示美国公共安全，涉及海外公民安全与外交交涉，有官方表态支撑。"
+        },
+        {
+          "source_ids": [
+            "S32"
+          ],
+          "reason": "国产多用途民用直升机AC332完成取证所需全部适航试验试飞，属高端装备制造与民航科技新进展。"
+        },
+        {
+          "source_ids": [
+            "S18"
+          ],
+          "reason": "西部陆海新通道标志性工程黄百铁路广西段隧道贯通数量破七成，属重大基础设施工程进展。"
+        },
+        {
+          "source_ids": [
+            "S3"
+          ],
+          "reason": "工人日报刊文关注求职者拒绝“单休”、休息休假权意识提升，反映劳动就业民生动向，有媒体调查支撑。"
+        },
+        {
+          "source_ids": [
+            "S10"
+          ],
+          "reason": "工人日报评论国补商品拆封验货与退换货矛盾，涉及以旧换新政策落地和消费者权益，属民生消费政策议题。"
+        },
+        {
+          "source_ids": [
+            "S15"
+          ],
+          "reason": "宠物食品品牌广告镜头对准女性裙底引发争议，品牌以“AI自动生成”致歉，涉及AIGC内容审核与企业责任，社会关注度高。"
+        },
+        {
+          "source_ids": [
+            "S4"
+          ],
+          "reason": "第三十四届台湾民情学术研讨会在西安举行，聚焦台湾民情与两岸认同，属对台工作动态，信源明确。"
+        },
+        {
+          "source_ids": [
+            "S13"
+          ],
+          "reason": "习近平致电祝贺内韦斯当选连任佛得角总统，属国家元首外交活动，官方信源直接。"
+        },
+        {
+          "source_ids": [
+            "S25"
+          ],
+          "reason": "赵乐际在“中立之友小组”议会领导人会议发表视频致辞，属全国人大外交与多边主义活动，官方信源。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S2",
+          "reason": "性教育短片讨论属评论性话题，事件性弱，且与国内新闻重大动向关联有限。"
+        },
+        {
+          "source_id": "S5",
+          "reason": "亚马逊高管谈中国卖家创新，属企业观点与行业观察，缺乏具体政策或事件新进展。"
+        },
+        {
+          "source_id": "S8",
+          "reason": "池州文旅推广软文，公共影响与新闻价值不足。"
+        },
+        {
+          "source_id": "S11",
+          "reason": "“世界绿色设计之都”揭牌属地方活动，影响范围有限。"
+        },
+        {
+          "source_id": "S17",
+          "reason": "文艺事业评论员文章，属学习贯彻讲话的评论，非独立新闻事件。"
+        },
+        {
+          "source_id": "S20",
+          "reason": "中国经济年度回望综述，属总结性报道，无具体新事件。"
+        },
+        {
+          "source_id": "S22",
+          "reason": "民警救助受伤赤狐，属暖心个案，公共影响有限。"
+        },
+        {
+          "source_id": "S24",
+          "reason": "财政政策评论文章，属政策解读评论，非事件性新闻。"
+        },
+        {
+          "source_id": "S26",
+          "reason": "南亚营商环境报告发布，属研究报告，国内新闻关联度有限。"
+        },
+        {
+          "source_id": "S27",
+          "reason": "文艺界反响报道，与S17同属讲话反响，非独立重大事件。"
+        },
+        {
+          "source_id": "S28",
+          "reason": "三星收购美国数据中心冷却厂商，主体为韩国企业，属国际财经，非国内新闻重点。"
+        },
+        {
+          "source_id": "S29",
+          "reason": "旅客遗落黄金饰品被寻回，属暖心个案，新闻价值有限。"
+        },
+        {
+          "source_id": "S31",
+          "reason": "全面从严治党理论文章，属评论阐释，非事件性新闻。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "中央军委发布《军队战略规划工作条例》",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://tv.cctv.com/2026/12/09/VIDERKI4YyznJ1NbUOnJ0ojk261209.shtml",
+              "publisher": "央视网·新闻联播"
+            }
+          ]
+        },
+        {
+          "title": "欧盟推新贸易防御措施 拟从磁铁和逆变器入手降低对华依赖",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://www.zaobao.com.sg/news/china/story20261209-10130991",
+              "publisher": "联合早报·中国"
+            },
+            {
+              "url": "https://www.zaobao.com.sg/news/china/story20261209-10131101",
+              "publisher": "联合早报·中国"
+            }
+          ]
+        },
+        {
+          "title": "恒大地产初步核查总负债超万亿元",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://www.caixin.com/2026-12-09/102513743.html",
+              "publisher": "财新"
+            }
+          ]
+        },
+        {
+          "title": "三部门印发修订版《售电公司管理办法》",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://www.caixin.com/2026-12-09/102513750.html",
+              "publisher": "财新"
+            }
+          ]
+        },
+        {
+          "title": "顺丰网点被曝配合坑老到付骗局",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745852.shtml",
+              "publisher": "中国新闻网·财经"
+            },
+            {
+              "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745850.shtml",
+              "publisher": "中国新闻网·财经"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "国际政治",
+      "candidates": [
+        {
+          "source_id": "S33",
+          "title": "Porto rally to stun Liverpool in 2-1 Champions League comeback win",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win?traffic_source=rss"
+        },
+        {
+          "source_id": "S34",
+          "title": "Colombia president says his helicopter targeted in drone attack",
+          "publisher": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+        },
+        {
+          "source_id": "S35",
+          "title": "One year on, has Australia’s social media ban for under-16s worked?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss"
+        },
+        {
+          "source_id": "S36",
+          "title": "One killed in drone attack that Colombian president says targeted him",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
+        },
+        {
+          "source_id": "S37",
+          "title": "France deports pro-Palestine Swedish academic",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss"
+        },
+        {
+          "source_id": "S38",
+          "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+          "publisher": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour"
+        },
+        {
+          "source_id": "S39",
+          "title": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss"
+        },
+        {
+          "source_id": "S40",
+          "title": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss"
+        },
+        {
+          "source_id": "S41",
+          "title": "Haiti gang violence drives families from their homes in Carrefour",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss"
+        },
+        {
+          "source_id": "S42",
+          "title": "AI tools driving explosive growth of child sexual abuse material online, NGO warns",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/tv-shows/a-propos/20261209-ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns"
+        },
+        {
+          "source_id": "S43",
+          "title": "AI tools driving explosive growth of child sexual abuse material online, NGO warns",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns"
+        },
+        {
+          "source_id": "S44",
+          "title": "France’s last two captive orcas are stuck at an abandoned marine park",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss"
+        },
+        {
+          "source_id": "S45",
+          "title": "Federal Reserve defies Trump with second rate hike",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike"
+        },
+        {
+          "source_id": "S46",
+          "title": "An African lens for Mario Van Peebles",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/an-african-lens-for-mario-van-peebles"
+        },
+        {
+          "source_id": "S47",
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S48",
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S49",
+          "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss"
+        },
+        {
+          "source_id": "S50",
+          "title": "Fed 'can act with a lot more freedom than before the midterm elections' amid ongoing Trump pressure",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/fed-can-act-with-a-lot-more-freedom-than-before-the-midterm-elections-amid-ongoing-trump-pressure"
+        },
+        {
+          "source_id": "S51",
+          "title": "What a US soldier’s Maduro betting trial could mean for prediction markets",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss"
+        },
+        {
+          "source_id": "S52",
+          "title": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral"
+        },
+        {
+          "source_id": "S53",
+          "title": "China 'serious concern' at report CIA sharing AI intel with US firms",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/china-serious-concern-at-report-cia-sharing-ai-intel-with-us-firms"
+        },
+        {
+          "source_id": "S54",
+          "title": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S55",
+          "title": "🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20250125-liberation-auschwitz-80-years-on-ginette-kolinka-humour-survive-horror"
+        },
+        {
+          "source_id": "S56",
+          "title": "Chatbots for children? Human interactions in the age of AI toys",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/tv-shows/the-debate/20261209-chatbots-for-children-human-interactions-in-the-age-of-ai-toys"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S34",
+            "S36"
+          ],
+          "reason": "哥伦比亚总统称其直升机遭无人机袭击并致一人死亡，属国际政治中重大地区安全事件，涉及国家元首安全与武装冲突升级，公共影响大且两家媒体独立报道。"
+        },
+        {
+          "source_ids": [
+            "S47",
+            "S54"
+          ],
+          "reason": "以色列反对派领导人艾森科特与极端正统派政党达成组阁协议，议会信任投票在即，可能改变以色列政府与内塔尼亚胡执政地位，属重大外交与选举动向。"
+        },
+        {
+          "source_ids": [
+            "S38",
+            "S41"
+          ],
+          "reason": "海地卡勒富尔地区帮派暴力升级致数百平民逃离，涉及安全部队与帮派交火及无人机袭击，属重大地区人道与安全事件，两家媒体独立佐证。"
+        },
+        {
+          "source_ids": [
+            "S53"
+          ],
+          "reason": "中国对美媒报道中情局与美AI企业共享涉华情报表示严重关切，涉及中美科技竞争与情报政策，属外交与科技交叉的重大动向。"
+        },
+        {
+          "source_ids": [
+            "S37"
+          ],
+          "reason": "法国驱逐亲巴勒斯坦瑞典学者，涉及言论自由、学术活动与外交政策，属国际政治中政府政策与公民权利事件。"
+        },
+        {
+          "source_ids": [
+            "S45",
+            "S48",
+            "S50"
+          ],
+          "reason": "美联储顶住特朗普压力再次加息并释放2027年继续加息信号，涉及央行独立性与美国货币政策，属重大财经政策动向，多源报道。"
+        },
+        {
+          "source_ids": [
+            "S49"
+          ],
+          "reason": "特朗普网络主管人选在宣布近70亿美元甲骨文交易前购入甲骨文股票，涉及政府官员利益冲突与采购透明度，属公共治理与财经监督事件。"
+        },
+        {
+          "source_ids": [
+            "S51"
+          ],
+          "reason": "美军士兵涉利用机密信息在预测市场下注马杜罗被绑架案开庭，为首例预测市场内幕交易刑事审判，涉及国家安全与金融监管新领域。"
+        },
+        {
+          "source_ids": [
+            "S52"
+          ],
+          "reason": "胡塞武装袭击沙特期间虚假视频在社交平台疯传并进入国际报道，涉及战时虚假信息与媒体核实，属国际冲突中的信息战动向。"
+        },
+        {
+          "source_ids": [
+            "S35"
+          ],
+          "reason": "澳大利亚实施全球首个16岁以下社交媒体禁令满一年，多国效仿，涉及青少年保护与科技监管政策，具国际政策示范影响。"
+        },
+        {
+          "source_ids": [
+            "S42",
+            "S43"
+          ],
+          "reason": "互联网观察基金会警告AI工具致儿童性虐待材料网络激增，2025年识别视频较上年暴增逾26000%，涉及AI滥用与儿童保护重大社会议题。"
+        },
+        {
+          "source_ids": [
+            "S55"
+          ],
+          "reason": "法国最后一批大屠杀幸存者之一吉内特·科林卡去世，马克龙宣布，涉及历史记忆与反仇恨教育，具重要文化与社会影响。"
+        },
+        {
+          "source_ids": [
+            "S39"
+          ],
+          "reason": "戴安娜王妃'复仇裙'以720万美元拍卖创世界纪录，涉及重要文化物品与拍卖市场，属娱乐文化中有明确行业影响的新闻。"
+        },
+        {
+          "source_ids": [
+            "S40"
+          ],
+          "reason": "姆巴佩打破梅西欧冠连续进球纪录，皇马4比2胜阿森纳晋级16强，属重要体育赛事与纪录新闻。"
+        },
+        {
+          "source_ids": [
+            "S33"
+          ],
+          "reason": "波尔图欧冠客场2比1逆转利物浦，属重要体育赛事结果，但公共影响与栏目关联相对有限。"
+        },
+        {
+          "source_ids": [
+            "S44"
+          ],
+          "reason": "法国最后两头圈养虎鲸滞留废弃海洋公园，涉及动物福利与公共政策，属社会民生类国际新闻。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S46",
+          "reason": "尼日利亚记者保释、欧盟与萨赫勒关系及电影节访谈混合节目，缺乏单一明确事件与直接证据，难以作为独立选题。"
+        },
+        {
+          "source_id": "S56",
+          "reason": "AI儿童玩具与聊天机器人属消费科技话题，非本栏目国际政治重点，且为节目讨论而非明确新闻事件。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "哥伦比亚总统称其直升机遭无人机袭击致一死",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+              "publisher": "The Guardian World"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "海地卡勒富尔帮派暴力升级 数百平民逃离",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+              "publisher": "The Guardian World"
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "中方对美媒报道中情局与美AI企业共享涉华情报表严重关切",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://www.france24.com/en/china-serious-concern-at-report-cia-sharing-ai-intel-with-us-firms",
+              "publisher": "France 24"
+            }
+          ]
+        },
+        {
+          "title": "特朗普网络主管人选被曝在宣布甲骨文交易前购入其股票",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "娱乐文化",
+      "candidates": [
+        {
+          "source_id": "S57",
+          "title": "Ahead of Congressional Hearing, Movie Theaters and Creators Push to Get a Piece of Federal Film Tax Credit",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/movie-theaters-creators-federal-film-tax-credit-1236773269/"
+        },
+        {
+          "source_id": "S58",
+          "title": "Kinepolis CEO Eddy Duquenne Set For CinemaCon Honor",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/kinepolis-ceo-eddy-duquenne-set-for-cinemacon-honor-1237245987/"
+        },
+        {
+          "source_id": "S59",
+          "title": "Jesse Eisenberg Jokes He’s Ready for Taylor Swift Showdown at Golden Globes: “I Think She’s Worried”",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/music/music-news/jesse-eisenberg-jokes-taylor-swift-worried-showdown-golden-globes-1236773259/"
+        },
+        {
+          "source_id": "S60",
+          "title": "Oscar Predictions: Best Original Song — Taylor Swift, Jesse Eisenberg and Guitarricadelafuente Lead an Open Music Field",
+          "publisher": "Variety",
+          "url": "https://variety.com/feature/2027-oscars-best-original-song-predictions-1236878522/"
+        },
+        {
+          "source_id": "S61",
+          "title": "James Cameron “Fired” ‘Avatar’ Stunt Coordinator Garrett Warren So He’d Start Directing. Now We Have ‘Painter’",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/james-cameron-garrett-warren-painter-1236773249/"
+        },
+        {
+          "source_id": "S62",
+          "title": "Florian Zeller on Finding a ‘Delicate, Almost Feminine’ Side of Javier Bardem for ‘Bunker’ and the Cat With Anthony Hopkins’ Eyes",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/awards/florian-zeller-bunker-javier-bardem-anthony-hopkins-cat-1236969349/"
+        },
+        {
+          "source_id": "S63",
+          "title": "‘Being Heumann’: Read The Screenplay About The Activists Who Changed The Course Of Disability Rights",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/being-heumann-script-sian-heder-rebekah-taussig-1237245282/"
+        },
+        {
+          "source_id": "S64",
+          "title": "TF1, M6 Begin Merger Talks to Create French Broadcast Giant",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/tf1-m6-merger-talks-create-french-tv-giant-1236773296/"
+        },
+        {
+          "source_id": "S65",
+          "title": "‘La Bola Negra’ Cinematographer Gris Jordana on Filming Penélope Cruz’s Cameo and Using Authentic Period Lighting Techniques",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/artisans/news/la-bola-negra-cinematography-penelope-cruz-cameo-1236970716/"
+        },
+        {
+          "source_id": "S66",
+          "title": "France’s TF1 Moves to Acquire M6 in $2.1 Billion Deal: ‘To Compete With Global Tech Platforms, We Also Need Scale’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/global/french-broadcasting-tf1-m6-revive-2-1-billion-merger-1236970825/"
+        },
+        {
+          "source_id": "S67",
+          "title": "Robert Pattinson On Landing James Bond Role: “It’s Beyond My Imagination”",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117/"
+        },
+        {
+          "source_id": "S68",
+          "title": "The LA Art Show Kicks Off 2027 with Powerful Cultural Narratives",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/news/general-news/la-art-show-2027-1236772967/"
+        },
+        {
+          "source_id": "S69",
+          "title": "BET to Premiere Micro-Budget Holiday Comedy ‘Naughty or Nice’ Starring 11-Year-Old King Moore",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/king-moore-naughty-nice-kayla-walker-justin-carmouche-bet-1236970566/"
+        },
+        {
+          "source_id": "S70",
+          "title": "Dominic Fike Signs With Warner Chappell; Primary Wave Launches Artist Advisory Board With Questlove and Pete Townshend",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/music/news/dominic-fike-signs-warner-chappell-1236970818/"
+        },
+        {
+          "source_id": "S71",
+          "title": "Randy Newman Premieres a New Song About Taylor Swift at His Secret L.A. Comeback Show — and She’s There to Hear It",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/music/news/randy-newman-taylor-swift-new-song-comeback-concert-largo-1236970641/"
+        },
+        {
+          "source_id": "S72",
+          "title": "Ellie Goulding Discontinues Lawsuit Against Former Managers",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/music/news/ellie-goulding-settles-lawsuit-former-managers-1236970676/"
+        },
+        {
+          "source_id": "S73",
+          "title": "John Leguizamo Slams Elon Musk as an ‘Unlearned Man’ for Attacking ‘The Odyssey’ Casting: That He ‘Comments on Art Is Pretty Crazy’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/john-leguizamo-elon-musk-the-odyssey-casting-attacks-1236970577/"
+        },
+        {
+          "source_id": "S74",
+          "title": "‘Dune: 3’ World Press Tour: All the Wild Looks From Zendaya, Anya Taylor-Joy, Timothée Chalamet and More (PHOTOS)",
+          "publisher": "Variety",
+          "url": "https://variety.com/gallery/dune-3-world-press-tour-looks-zendaya-photos/"
+        },
+        {
+          "source_id": "S75",
+          "title": "‘Dune: Part Three’ Review: A Spectacular Visual Feast And Strong Cast Makes Denis Villeneuve’s Dark Trilogy Finale Worth The Journey",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/"
+        },
+        {
+          "source_id": "S76",
+          "title": "Oscar-qualifying Short ‘Godpower’ Filmmaker Geoff Browne & Producer Diana C. Zollicoffer On Capturing The Waves Of Life Struggles And Togetherness",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/godpower-short-film-interview-geoff-browne-diana-zollicoffer-1237246090/"
+        },
+        {
+          "source_id": "S77",
+          "title": "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/"
+        },
+        {
+          "source_id": "S78",
+          "title": "For Better or for Worse, ‘All’s Fair’ Became a Parody of Itself in Season 2",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/alls-fair-season-2-parody-review-1236773242/"
+        },
+        {
+          "source_id": "S79",
+          "title": "‘Heated Rivalry’ Officially Wraps With Beachside Behind-The-Scenes Video: “That’s A Wrap!”",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/heated-rivalry-officially-wraps-beach-behind-scenes-video-1237246085/"
+        },
+        {
+          "source_id": "S80",
+          "title": "‘Wild Horse Nine’s Mariana Di Girolamo Talks Landing Her First English-Language Role Opposite John Malkovich: “Working With Him Was A Gift”",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/mariana-di-girolamo-john-malkovich-wild-horse-nine-1237234384/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S64",
+            "S66"
+          ],
+          "reason": "法国两大商业广播公司TF1与M6启动合并/收购谈判，交易估值约21亿美元，是欧洲电视行业整合的重要新进展，具明确行业影响。"
+        },
+        {
+          "source_ids": [
+            "S57"
+          ],
+          "reason": "美国国会就联邦影视税收抵免举行听证前，影院与数字创作者联合游说争取纳入，属政策层面的行业动向，有明确新进展。"
+        },
+        {
+          "source_ids": [
+            "S75",
+            "S77"
+          ],
+          "reason": "《沙丘3》作为维伦纽瓦三部曲终章获多家媒体评论，属重要作品动态，具行业与观众关注度。"
+        },
+        {
+          "source_ids": [
+            "S67"
+          ],
+          "reason": "罗伯特·帕丁森确认出演詹姆斯·邦德并公开回应，属重要IP选角新进展，具广泛娱乐关注度。"
+        },
+        {
+          "source_ids": [
+            "S71"
+          ],
+          "reason": "兰迪·纽曼时隔四年复出并首演关于泰勒·斯威夫特的新歌，本人到场，属重要音乐人复出与作品新进展。"
+        },
+        {
+          "source_ids": [
+            "S70"
+          ],
+          "reason": "多米尼克·菲克签约华纳查普尔、Primary Wave成立顾问委员会，属音乐产业签约与机构动向，有明确行业影响。"
+        },
+        {
+          "source_ids": [
+            "S72"
+          ],
+          "reason": "艾丽·古尔丁撤回对前经纪人的诉讼，属音乐行业合约纠纷新进展，具一定行业影响。"
+        },
+        {
+          "source_ids": [
+            "S63"
+          ],
+          "reason": "Apple Original Films《Being Heumann》剧本公开，属重要作品与颁奖季动态，但主体为苹果影视内容，归娱乐文化更贴切。"
+        },
+        {
+          "source_ids": [
+            "S59",
+            "S60"
+          ],
+          "reason": "金球奖/奥斯卡原创歌曲奖竞争格局，泰勒·斯威夫特与杰西·艾森伯格同场角逐，属奖项季重要动态。"
+        },
+        {
+          "source_ids": [
+            "S61"
+          ],
+          "reason": "詹姆斯·卡梅隆与特技协调员加勒特·沃伦合作新片《Painter》，属重要导演与作品新进展。"
+        },
+        {
+          "source_ids": [
+            "S62"
+          ],
+          "reason": "弗洛里安·泽勒谈《Bunker》与哈维尔·巴登表演，属重要导演作品与颁奖季动态。"
+        },
+        {
+          "source_ids": [
+            "S73"
+          ],
+          "reason": "约翰·雷吉扎莫公开批评马斯克干预《奥德赛》选角，涉及艺术与公共言论争议，具一定公共影响。"
+        },
+        {
+          "source_ids": [
+            "S69"
+          ],
+          "reason": "BET将首播微预算假日喜剧，属平台内容与独立电影新进展，影响范围有限。"
+        },
+        {
+          "source_ids": [
+            "S79"
+          ],
+          "reason": "《Heated Rivalry》第二、三季杀青，属剧集制作新进展，影响范围有限。"
+        },
+        {
+          "source_ids": [
+            "S68"
+          ],
+          "reason": "洛杉矶艺术展2027年启动并与GLAAD合作，属艺术展会动态，公共影响有限。"
+        },
+        {
+          "source_ids": [
+            "S80"
+          ],
+          "reason": "玛丽安娜·迪·吉罗拉莫谈首个英语角色，属演员职业动态，影响范围有限。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S58",
+          "reason": "Kinepolis CEO获CinemaCon荣誉，属行业人事表彰，公共影响与新进展不足。"
+        },
+        {
+          "source_id": "S65",
+          "reason": "摄影指导访谈聚焦技术细节，属外围话题，缺乏重大行业影响。"
+        },
+        {
+          "source_id": "S74",
+          "reason": "《沙丘3》巡演造型图集，属花絮性内容，与S75/S77同一事件且信息价值低。"
+        },
+        {
+          "source_id": "S76",
+          "reason": "奥斯卡资格短片幕后访谈，影响范围小，非重大行业事件。"
+        },
+        {
+          "source_id": "S78",
+          "reason": "《All's Fair》第二季剧评，属评论性内容，缺乏明确新进展与行业影响。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "《沙丘3》影评出炉：维伦纽瓦三部曲收官",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/",
+              "publisher": "The Hollywood Reporter"
+            }
+          ]
+        },
+        {
+          "title": "艾丽·古尔丁撤回对前经纪人诉讼",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://variety.com/2026/music/news/ellie-goulding-settles-lawsuit-former-managers-1236970676/",
+              "publisher": "Variety"
+            }
+          ]
+        },
+        {
+          "title": "《Heated Rivalry》第二、三季正式杀青",
+          "rank": 14,
+          "sources": [
+            {
+              "url": "https://deadline.com/2026/12/heated-rivalry-officially-wraps-beach-behind-scenes-video-1237246085/",
+              "publisher": "Deadline"
+            }
+          ]
+        },
+        {
+          "title": "洛杉矶艺术展2027年1月回归 与GLAAD合作",
+          "rank": 15,
+          "sources": [
+            {
+              "url": "https://www.hollywoodreporter.com/news/general-news/la-art-show-2027-1236772967/",
+              "publisher": "The Hollywood Reporter"
+            }
+          ]
+        },
+        {
+          "title": "玛丽安娜·迪·吉罗拉莫谈首个英语角色",
+          "rank": 16,
+          "sources": [
+            {
+              "url": "https://deadline.com/2026/12/mariana-di-girolamo-john-malkovich-wild-horse-nine-1237234384/",
+              "publisher": "Deadline"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "消费科技",
+      "candidates": [
+        {
+          "source_id": "S81",
+          "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/"
+        },
+        {
+          "source_id": "S82",
+          "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+        },
+        {
+          "source_id": "S83",
+          "title": "英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/039/578.htm"
+        },
+        {
+          "source_id": "S84",
+          "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+        },
+        {
+          "source_id": "S85",
+          "title": "Amazon trials step-climbing robot delivery dog in Texas",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas"
+        },
+        {
+          "source_id": "S86",
+          "title": "Apple takes its $2 billion EU fine to court",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/"
+        },
+        {
+          "source_id": "S87",
+          "title": "Former product chief at X launches trust infrastructure startup called Foil",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+        },
+        {
+          "source_id": "S88",
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+        },
+        {
+          "source_id": "S89",
+          "title": "Microsoft finally addresses years of complaints about Windows Search",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/"
+        },
+        {
+          "source_id": "S90",
+          "title": "‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/"
+        },
+        {
+          "source_id": "S91",
+          "title": "Howard Lutnick Is About to Sit in the Hot Seat",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/"
+        },
+        {
+          "source_id": "S92",
+          "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
+        },
+        {
+          "source_id": "S93",
+          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+        },
+        {
+          "source_id": "S94",
+          "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/"
+        },
+        {
+          "source_id": "S95",
+          "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/"
+        },
+        {
+          "source_id": "S96",
+          "title": "博通 2026 财年全年归母净利润 454.66 亿美元，同比增长 97%",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/039/576.htm"
+        },
+        {
+          "source_id": "S97",
+          "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time"
+        },
+        {
+          "source_id": "S98",
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+        },
+        {
+          "source_id": "S99",
+          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
+        },
+        {
+          "source_id": "S100",
+          "title": "Adobe 2026 财年全年归母净利润 72.93 亿美元，同比增长 2.29%",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/039/575.htm"
+        },
+        {
+          "source_id": "S101",
+          "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
+        },
+        {
+          "source_id": "S102",
+          "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/"
+        },
+        {
+          "source_id": "S103",
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+        },
+        {
+          "source_id": "S104",
+          "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S86"
+          ],
+          "reason": "苹果就欧盟约20亿欧元反垄断罚款正式出庭抗辩，属Apple主体且直接影响其服务业务规则，有明确司法新进展。"
+        },
+        {
+          "source_ids": [
+            "S83",
+            "S93"
+          ],
+          "reason": "英伟达将CEO黄仁勋年薪降至1美元并暂停奖金，属消费科技龙头公司治理重大变动，两份独立报道可互证。"
+        },
+        {
+          "source_ids": [
+            "S84",
+            "S99"
+          ],
+          "reason": "英伟达披露出口管制合规调查与潜在罚款，并有首宗芯片走私刑事指控，涉及AI芯片供应链与美中出口政策，影响范围大。"
+        },
+        {
+          "source_ids": [
+            "S81",
+            "S103"
+          ],
+          "reason": "美国共和党参议员提出AI数据中心建设一年暂停法案，属AI基础设施政策新动向，两份报道同事件可互证。"
+        },
+        {
+          "source_ids": [
+            "S101"
+          ],
+          "reason": "英国CMA就Meta阻止第三方AI代理接入WhatsApp展开反垄断调查，涉及平台竞争与消费者AI服务接入，有明确监管新进展。"
+        },
+        {
+          "source_ids": [
+            "S89"
+          ],
+          "reason": "微软重建Windows 11搜索功能，回应多年用户抱怨，属消费者直接使用的产品体验变化。"
+        },
+        {
+          "source_ids": [
+            "S85"
+          ],
+          "reason": "亚马逊在得州试点可爬楼梯的机器人配送狗，属消费科技配送服务新试验，有现场直接证据。"
+        },
+        {
+          "source_ids": [
+            "S94"
+          ],
+          "reason": "美国专利局在Oura与Ultrahuman智能戒指专利战中作出不利裁决，涉及可穿戴消费产品竞争与进口禁令。"
+        },
+        {
+          "source_ids": [
+            "S102"
+          ],
+          "reason": "OpenAI首次披露不同查询类型的水耗与能耗数据，涉及AI服务资源成本，属行业透明度新信息。"
+        },
+        {
+          "source_ids": [
+            "S97"
+          ],
+          "reason": "参议员沃伦提出对危害公众的AI高管追究刑责，属AI监管政策表态，有明确可归因新信息。"
+        },
+        {
+          "source_ids": [
+            "S88"
+          ],
+          "reason": "AI药物发现初创Valkai完成B轮融资估值15亿美元，属消费科技与AI交叉领域融资新进展。"
+        },
+        {
+          "source_ids": [
+            "S87"
+          ],
+          "reason": "X前产品负责人创办机器人信任基础设施初创Foil，属AI代理与平台治理领域新公司动向。"
+        },
+        {
+          "source_ids": [
+            "S98"
+          ],
+          "reason": "World Mechanics获3000万美元融资研究机器人AI可解释性，属机器人AI领域新进展。"
+        },
+        {
+          "source_ids": [
+            "S95"
+          ],
+          "reason": "《Spaceballs》续集预告发布并提及Apple TV《神经漫游者》新预告，属娱乐文化产品动态，与消费科技关联有限但可作替补。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S82",
+          "reason": "NASA火星探测器燃料耗尽属航天科技，非消费科技栏目重点。"
+        },
+        {
+          "source_id": "S90",
+          "reason": "《沙丘3》影评与已入选娱乐事件同片，且属影评非行业新进展。"
+        },
+        {
+          "source_id": "S91",
+          "reason": "卢特尼克听证属美国政治与英伟达事件衍生，非消费科技核心。"
+        },
+        {
+          "source_id": "S92",
+          "reason": "美国婴儿麻疹疫苗建议属公共卫生，非本栏目范围。"
+        },
+        {
+          "source_id": "S96",
+          "reason": "博通财报属一般财经业绩，非消费者直接使用产品或服务变化。"
+        },
+        {
+          "source_id": "S100",
+          "reason": "Adobe财报属一般财经业绩，缺乏消费科技产品层面新进展。"
+        },
+        {
+          "source_id": "S104",
+          "reason": "ChatGPT与枪击案相关法庭文件属AI安全与司法话题，但事件敏感且非产品服务发布，暂不入选。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "苹果就欧盟约20亿欧元反垄断罚款出庭抗辩",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
+              "publisher": "Engadget"
+            }
+          ]
+        },
+        {
+          "title": "美共和党参议员霍利提AI数据中心一年暂停法案",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+              "publisher": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "title": "英国CMA调查Meta阻止第三方AI代理接入WhatsApp",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+              "publisher": "Engadget"
+            }
+          ]
+        },
+        {
+          "title": "亚马逊在得州试点可爬楼梯的机器人配送狗",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+              "publisher": "The Guardian Technology"
+            }
+          ]
+        },
+        {
+          "title": "美国专利局驳回Oura智能戒指关键专利主张",
+          "rank": 8,
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+              "publisher": "TechCrunch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Apple",
+      "candidates": [
+        {
+          "source_id": "S105",
+          "title": "These are the best Apple deals you can get by Christmas",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/09/these-are-the-best-apple-deals-you-can-get-by-christmas?utm_source=rss"
+        },
+        {
+          "source_id": "S106",
+          "title": "Judge orders ex-Apple executive to revisit his handling of 600 files in OpenAI lawsuit",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/09/judge-orders-ex-apple-executive-to-revisit-his-handling-of-600-files-in-openai-lawsuit/"
+        },
+        {
+          "source_id": "S107",
+          "title": "Apple Maps Look Around expands to rest of UK",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/09/apple-maps-look-around-expands-to-rest-of-uk?utm_source=rss"
+        },
+        {
+          "source_id": "S108",
+          "title": "The best CarPlay tips and tricks",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/09/best-carplay-features-tips/"
+        },
+        {
+          "source_id": "S109",
+          "title": "Apple Maps Look Around Now Available Across the UK",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/09/apple-maps-look-around-uk/"
+        },
+        {
+          "source_id": "S110",
+          "title": "Kiwibit Bird Feeder 2 Pro Offers 4K Recording With Autofocus",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/review/kiwibit-bird-feeder-2-pro/"
+        },
+        {
+          "source_id": "S111",
+          "title": "Report: App Store could see nearly 3 million new apps in 2027",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/09/report-app-store-could-see-nearly-3-million-new-apps-in-2027/"
+        },
+        {
+          "source_id": "S112",
+          "title": "9to5Mac Daily: December 9, 2026 – Robot HomeView rumors, macOS 27.3",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/09/daily-december-9-2026/"
+        },
+        {
+          "source_id": "S113",
+          "title": "Apple showcases French R&D lab as Ternus meets astronaut who used iPhone aboard the ISS",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/09/apple-showcases-french-rd-lab-as-ternus-meets-astronaut-who-used-iphone-aboard-the-iss/"
+        },
+        {
+          "source_id": "S114",
+          "title": "Apple cautions Apple Card users to take these four steps to protect account",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/09/apple-cautions-apple-card-users-to-take-these-four-steps-to-protect-account/"
+        },
+        {
+          "source_id": "S115",
+          "title": "Flighty Passport recaps your year of travel and compares it with others",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/09/flighty-passport-recaps-your-year-of-travel-and-compares-it-with-others/"
+        },
+        {
+          "source_id": "S116",
+          "title": "Anthropic launches Explore for sharing Claude creations, claim your username",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
+        },
+        {
+          "source_id": "S117",
+          "title": "iOS 27’s Wallet app adds clever new feature I’ve needed many times before",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/09/ios-27s-wallet-app-adds-feature-that-will-make-you-want-to-use-apple-cash/"
+        },
+        {
+          "source_id": "S118",
+          "title": "The Most Downloaded iPhone Apps and Games of 2026",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/09/most-downloaded-iphone-apps-2026/"
+        },
+        {
+          "source_id": "S119",
+          "title": "A 'Darth Vader' Apple II Plus and vintage Apple sneakers share the auction block",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/09/a-darth-vader-apple-ii-plus-and-vintage-apple-sneakers-share-the-auction-block?utm_source=rss"
+        },
+        {
+          "source_id": "S120",
+          "title": "Apple releases beautiful new wallpaper for iPhone and Mac, download here",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/09/apple-releases-beautiful-new-wallpaper-for-iphone-and-mac-download-here/"
+        },
+        {
+          "source_id": "S121",
+          "title": "ChatGPT & Gemini beat social media in 2026's free iPhone app rankings",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/09/chatgpt-gemini-beat-social-media-in-2026s-free-iphone-app-rankings?utm_source=rss"
+        },
+        {
+          "source_id": "S122",
+          "title": "French Apple R&D facilities are at the heart of iPhone's optical magic",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/09/french-apple-rd-facilities-are-at-the-heart-of-iphones-optical-magic?utm_source=rss"
+        },
+        {
+          "source_id": "S123",
+          "title": "John Ternus meets the French astronaut who took an iPhone to space",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/09/john-ternus-meets-the-french-astronaut-who-took-an-iphone-to-space?utm_source=rss"
+        },
+        {
+          "source_id": "S124",
+          "title": "If you're hungry for a 'Neuromancer' tease, Apple TV has you covered",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/09/if-youre-hungry-for-a-neuromancer-tease-apple-tv-has-you-covered?utm_source=rss"
+        },
+        {
+          "source_id": "S125",
+          "title": "This Might Be Your Last Chance to Get the AirPods Pro 3 at $149 With Christmas Delivery",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/09/last-chance-airpods-pro-3/"
+        },
+        {
+          "source_id": "S126",
+          "title": "'The Wanted Man' trailer breaks out before Apple TV premiere",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/09/the-wanted-man-trailer-breaks-out-before-apple-tv-premiere?utm_source=rss"
+        },
+        {
+          "source_id": "S127",
+          "title": "AirPods Pro 3 are back at record-low $149, plus AirPods 5 for $89",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/09/airpods-pro-3-are-back-at-record-low-149-plus-airpods-5-for-89?utm_source=rss"
+        },
+        {
+          "source_id": "S128",
+          "title": "Apple Store in Hyderabad Opens Tomorrow, Download Special Wallpaper",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/09/apple-store-in-hyderabad-opens-tomorrow/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S106"
+          ],
+          "reason": "苹果前高管唐谭在OpenAI诉讼中被法官要求重新说明600份文件去向，属苹果商业秘密与人才流动的直接司法新进展，公共影响与证据均较强。"
+        },
+        {
+          "source_ids": [
+            "S118",
+            "S121"
+          ],
+          "reason": "苹果公布2026年美国App Store年度下载榜，ChatGPT与Gemini居前两位，反映AI应用消费趋势，属苹果平台生态的官方数据新进展。"
+        },
+        {
+          "source_ids": [
+            "S113",
+            "S122",
+            "S123"
+          ],
+          "reason": "苹果首次集中展示法国格勒诺布尔研发中心并披露iPhone光学技术角色，CEO特努斯访法会见宇航员，属苹果研发与高管动向的可归因新信息。"
+        },
+        {
+          "source_ids": [
+            "S128"
+          ],
+          "reason": "苹果在印度海得拉巴的首家零售店开业，为其印度第七店，属苹果新兴市场零售扩张的明确新进展。"
+        },
+        {
+          "source_ids": [
+            "S107",
+            "S109"
+          ],
+          "reason": "Apple Maps Look Around扩展至英国全境，属苹果地图服务的功能落地新进展，但影响范围有限。"
+        },
+        {
+          "source_ids": [
+            "S114"
+          ],
+          "reason": "苹果向Apple Card用户发邮件提示四步防诈措施，属苹果金融服务的消费者安全提醒，有直接信源但公共影响中等。"
+        },
+        {
+          "source_ids": [
+            "S111"
+          ],
+          "reason": "Sensor Tower预测2027年App Store新增应用近300万款，属第三方对苹果生态的预测性信息，非已发布事实，需谨慎处理。"
+        },
+        {
+          "source_ids": [
+            "S117"
+          ],
+          "reason": "iOS 27钱包应用新增分账功能，属苹果产品功能更新，但为评测类描述，证据强度一般。"
+        },
+        {
+          "source_ids": [
+            "S124",
+            "S126"
+          ],
+          "reason": "Apple TV发布《Neuromancer》与《The Wanted Man》预告，属苹果流媒体内容宣发，行业影响有限。"
+        },
+        {
+          "source_ids": [
+            "S119"
+          ],
+          "reason": "苹果初代Apple-1主板等复古硬件拍卖，属苹果历史藏品市场动态，公共影响较小。"
+        },
+        {
+          "source_ids": [
+            "S120"
+          ],
+          "reason": "苹果发布新iPhone与Mac壁纸，属低影响产品周边信息。"
+        },
+        {
+          "source_ids": [
+            "S105",
+            "S125",
+            "S127"
+          ],
+          "reason": "苹果产品节日促销与AirPods Pro 3降价，属电商导购类内容，非新闻事件。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S108",
+          "reason": "CarPlay使用技巧汇总，属教程类内容，无新闻事件。"
+        },
+        {
+          "source_id": "S110",
+          "reason": "Kiwibit智能喂鸟器评测，与苹果无直接关系，不属本栏目。"
+        },
+        {
+          "source_id": "S112",
+          "reason": "9to5Mac每日播客摘要，为聚合音频，非独立事件。"
+        },
+        {
+          "source_id": "S115",
+          "reason": "Flighty旅行应用年度回顾功能，属第三方应用介绍，与苹果关联弱。"
+        },
+        {
+          "source_id": "S116",
+          "reason": "Anthropic推出Claude Explore，与苹果无直接关系，不属Apple栏目。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "苹果公布2026年美国App Store下载榜 ChatGPT居首",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/09/most-downloaded-iphone-apps-2026/",
+              "publisher": "MacRumors"
+            },
+            {
+              "url": "https://appleinsider.com/articles/26/12/09/chatgpt-gemini-beat-social-media-in-2026s-free-iphone-app-rankings?utm_source=rss",
+              "publisher": "AppleInsider"
+            }
+          ]
+        },
+        {
+          "title": "苹果印度海得拉巴首店开业 为印度第七店",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/09/apple-store-in-hyderabad-opens-tomorrow/",
+              "publisher": "MacRumors"
+            }
+          ]
+        },
+        {
+          "title": "Apple Maps Look Around扩展至英国全境",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://appleinsider.com/articles/26/12/09/apple-maps-look-around-expands-to-rest-of-uk?utm_source=rss",
+              "publisher": "AppleInsider"
+            },
+            {
+              "url": "https://www.macrumors.com/2026/12/09/apple-maps-look-around-uk/",
+              "publisher": "MacRumors"
+            }
+          ]
+        },
+        {
+          "title": "苹果向Apple Card用户发邮件提示四步防诈",
+          "rank": 6,
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/09/apple-cautions-apple-card-users-to-take-these-four-steps-to-protect-account/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        },
+        {
+          "title": "iOS 27钱包应用新增账单分账功能",
+          "rank": 8,
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/09/ios-27s-wallet-app-adds-feature-that-will-make-you-want-to-use-apple-cash/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
