@@ -1,0 +1,1670 @@
+{
+  "date": "2026-12-11",
+  "sections": [
+    {
+      "category": "国内新闻",
+      "candidates": [
+        {
+          "source_id": "S1",
+          "title": "火车站内就能值机！还可享高铁票8折优惠！",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746624.shtml"
+        },
+        {
+          "source_id": "S2",
+          "title": "韩咏红：黄仁勋的麻烦越滚越大",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261211-10137224"
+        },
+        {
+          "source_id": "S3",
+          "title": "王毅同法国外长巴罗会谈",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746607.shtml"
+        },
+        {
+          "source_id": "S4",
+          "title": "学习快评丨良好开局增强信心催人奋进-新华网",
+          "publisher": "新华网",
+          "url": "https://www.news.cn/fortune/20261211/518d54fe33d24eca947824921b8624be/c.html"
+        },
+        {
+          "source_id": "S5",
+          "title": "中央部署2027年楼市：坚定不移控增量完善住房需求支持政策",
+          "publisher": "财新",
+          "url": "https://www.caixin.com/2026-12-11/102514168.html"
+        },
+        {
+          "source_id": "S6",
+          "title": "（经济观察）中央经济工作会议12字定调对外开放新格局",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746590.shtml"
+        },
+        {
+          "source_id": "S7",
+          "title": "新华时评：加入世贸组织25载，开放中国惠及世界",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34673135"
+        },
+        {
+          "source_id": "S8",
+          "title": "试飞前写下遗书、“升空不久意外就发生了”......空军试飞员亮相中国航展分享背后故事",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746617.shtml"
+        },
+        {
+          "source_id": "S9",
+          "title": "“习特四会”登场前 特朗普称美中将延长贸易休战",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261210-10137101"
+        },
+        {
+          "source_id": "S10",
+          "title": "王毅会见慕尼黑安全会议主席伊辛格",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746605.shtml"
+        },
+        {
+          "source_id": "S11",
+          "title": "从中央经济工作会议看2027年经济工作如何发力-新华网",
+          "publisher": "新华网",
+          "url": "https://www.news.cn/fortune/20261211/13457cfeb0c3483da82b961ba157f635/c.html"
+        },
+        {
+          "source_id": "S12",
+          "title": "医疗AI加速进医院：多省“十五五”规划力推",
+          "publisher": "财新",
+          "url": "https://www.caixin.com/2026-12-11/102514171.html"
+        },
+        {
+          "source_id": "S13",
+          "title": "欧盟发布“多元化欧盟”一揽子方案 中国商务部：密切关注、持续评估",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746587.shtml"
+        },
+        {
+          "source_id": "S14",
+          "title": "人民日报刊文：增强新时代廉洁文化建设针对性有效性",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34672987"
+        },
+        {
+          "source_id": "S15",
+          "title": "我国新增4个联合国旅游组织“最佳旅游乡村”",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746615.shtml"
+        },
+        {
+          "source_id": "S16",
+          "title": "G20前夕美众院通过法案拟禁中国汽车至2042年",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261210-10136154"
+        },
+        {
+          "source_id": "S17",
+          "title": "2026年全球市长论坛开幕 五个项目获“广州奖”",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746567.shtml"
+        },
+        {
+          "source_id": "S18",
+          "title": "坚定信心凝聚共识 推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神 -新华网",
+          "publisher": "新华网",
+          "url": "https://www.news.cn/fortune/20261211/4b076c872ec241a2be9d8df9ae9855a4/c.html"
+        },
+        {
+          "source_id": "S19",
+          "title": "租房上学的专硕生",
+          "publisher": "财新",
+          "url": "https://www.caixin.com/2026-12-11/102514172.html"
+        },
+        {
+          "source_id": "S20",
+          "title": "中国商务部：美法案泛化国家安全，滥施“长臂管辖”",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746586.shtml"
+        },
+        {
+          "source_id": "S21",
+          "title": "科技日报：34年前，钱学森写下新能源汽车“神预言”",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34673137"
+        },
+        {
+          "source_id": "S22",
+          "title": "西藏阿里地区改则县发生3.9级地震 震源深度10千米",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746612.shtml"
+        },
+        {
+          "source_id": "S23",
+          "title": "张忠谋不认同“矽盾”论 怀疑北京高层也不这么看",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261210-10136068"
+        },
+        {
+          "source_id": "S24",
+          "title": "专家谈中共推进全面从严治党：为全球政党治理提供有益借鉴",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746565.shtml"
+        },
+        {
+          "source_id": "S25",
+          "title": "中央经济工作会议：突出扩内需稳就业 实施积极有为的宏观政策",
+          "publisher": "财新",
+          "url": "https://economy.caixin.com/2026-12-10/102514159.html"
+        },
+        {
+          "source_id": "S26",
+          "title": "（投资中国）全球水产巨头美威在天津投产三文鱼深加工生产线",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746564.shtml"
+        },
+        {
+          "source_id": "S27",
+          "title": "经济日报金观平：“积极有为”底色不变，“效”字提上新高度",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34672988"
+        },
+        {
+          "source_id": "S28",
+          "title": "2026年长江流域防洪利用与生态调度取得成效",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746562.shtml"
+        },
+        {
+          "source_id": "S29",
+          "title": "中国“入世”25周年 商务部回应贸易顺差与补贴质疑",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261210-10135976"
+        },
+        {
+          "source_id": "S30",
+          "title": "黑龙江入境旅游推介会在哈举行 境外旅行商共拓冰雪海外市场",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746582.shtml"
+        },
+        {
+          "source_id": "S31",
+          "title": "汇丰控股遭黑客勒索 金融业网络安全风险加剧",
+          "publisher": "财新",
+          "url": "https://finance.caixin.com/2026-12-10/102514121.html"
+        },
+        {
+          "source_id": "S32",
+          "title": "11月中国电商物流指数稳中略升",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746563.shtml"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S5"
+          ],
+          "reason": "中央经济工作会议将房地产置于经济转型框架下，明确2027年控增量、完善住房需求支持政策，政策定位由防风险升至重点任务第二位，对楼市和民生影响直接。"
+        },
+        {
+          "source_ids": [
+            "S25"
+          ],
+          "reason": "中央经济工作会议部署2027年扩内需稳就业与积极有为宏观政策，是明年经济工作总纲，公共影响最大，属国内财经政策重大动向。"
+        },
+        {
+          "source_ids": [
+            "S9"
+          ],
+          "reason": "中美元首G20会晤前特朗普称将延长贸易休战，涉及关税与农产品采购，是外交经贸重大新进展，直接影响中美关系与外贸预期。"
+        },
+        {
+          "source_ids": [
+            "S16",
+            "S20"
+          ],
+          "reason": "美众院通过法案拟禁中国汽车至2042年，商务部同步回应美涉华法案滥用长臂管辖，反映对华经贸科技限制制度化，影响中国汽车与芯片产业。"
+        },
+        {
+          "source_ids": [
+            "S3"
+          ],
+          "reason": "王毅同法国外长会谈，涉及中法全面战略伙伴关系与中欧关系，属重要外交活动，有直接官方信源。"
+        },
+        {
+          "source_ids": [
+            "S13"
+          ],
+          "reason": "欧盟发布“多元化欧盟”一揽子方案，商务部表示密切关注评估，涉及中欧经贸规则与供应链，属政策新动向。"
+        },
+        {
+          "source_ids": [
+            "S12"
+          ],
+          "reason": "多省卫生健康“十五五”规划力推医疗AI应用并设量化指标，是科技与民生交叉的政策进展，影响医疗服务和产业方向。"
+        },
+        {
+          "source_ids": [
+            "S29"
+          ],
+          "reason": "中国入世25周年商务部回应贸易顺差与补贴质疑，是重要经贸节点上的官方表态，涉及外部摩擦与开放政策。"
+        },
+        {
+          "source_ids": [
+            "S19"
+          ],
+          "reason": "专硕不提供宿舍、学费学制上涨推高读研成本，涉及教育民生与家庭负担，有具体案例支撑，属民生重要动向。"
+        },
+        {
+          "source_ids": [
+            "S15"
+          ],
+          "reason": "我国新增4个联合国旅游组织“最佳旅游乡村”，总数达23个，属文旅领域可核实新进展，具正面公共影响。"
+        },
+        {
+          "source_ids": [
+            "S31"
+          ],
+          "reason": "汇丰控股遭黑客勒索，涉及约59万客户贷款数据，金融业网络安全风险加剧，对金融消费者有直接影响。"
+        },
+        {
+          "source_ids": [
+            "S32"
+          ],
+          "reason": "11月电商物流指数稳中略升，时效指数创2022年以来新高，是消费与物流运行的月度经济指标，具参考价值。"
+        },
+        {
+          "source_ids": [
+            "S28"
+          ],
+          "reason": "长江流域2026年防洪与生态调度成效披露，涉及水工程联合调度和防洪安全，属民生安全领域年度进展。"
+        },
+        {
+          "source_ids": [
+            "S26"
+          ],
+          "reason": "全球水产巨头美威在天津投产三文鱼深加工线，达产后京津冀当日送达，属外资投资与消费供给的具体新进展。"
+        },
+        {
+          "source_ids": [
+            "S1"
+          ],
+          "reason": "火车站内可值机并享高铁票8折优惠，属交通服务便民新举措，影响旅客出行体验，但信息量有限。"
+        },
+        {
+          "source_ids": [
+            "S22"
+          ],
+          "reason": "西藏阿里改则县3.9级地震，震源深度10千米，属可核实自然灾害信息，影响范围有限但具民生提示性。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S2",
+          "reason": "黄仁勋与英伟达芯片转运案属国际财经与出口管制话题，非国内新闻主体，且涉及传闻性元素。"
+        },
+        {
+          "source_id": "S4",
+          "reason": "中央经济工作会议评论文章，与S25同属会议解读，非独立事件，且为评论而非新事实。"
+        },
+        {
+          "source_id": "S6",
+          "reason": "中央经济工作会议对外开放解读，与S25同组会议内容，属分析评论，不单列。"
+        },
+        {
+          "source_id": "S7",
+          "reason": "入世25周年时评，与S29同属入世节点，属评论文章，不单列。"
+        },
+        {
+          "source_id": "S11",
+          "reason": "中央经济工作会议解读，与S25同组，属分析稿，不单列。"
+        },
+        {
+          "source_id": "S18",
+          "reason": "与会同志谈落实中央经济工作会议，属会议配套报道，与S25同组，不单列。"
+        },
+        {
+          "source_id": "S27",
+          "reason": "经济日报评论解读宏观政策表述，与S25同组，属评论，不单列。"
+        },
+        {
+          "source_id": "S10",
+          "reason": "王毅会见慕安会主席，属外交会见，重要性低于S3中法外长会谈，作替补落选。"
+        },
+        {
+          "source_id": "S17",
+          "reason": "全球市长论坛及广州奖，属城市交流活动，公共影响有限。"
+        },
+        {
+          "source_id": "S30",
+          "reason": "黑龙江入境旅游推介会，属地方文旅推广，影响范围有限。"
+        },
+        {
+          "source_id": "S8",
+          "reason": "空军试飞员航展分享，属人物故事与国防宣传，非重大政策或事件新进展。"
+        },
+        {
+          "source_id": "S21",
+          "reason": "钱学森新能源汽车预言回顾，属历史科技文化话题，非当前新进展。"
+        },
+        {
+          "source_id": "S14",
+          "reason": "廉洁文化建设理论文章，属党建宣传评论，非事件性新闻。"
+        },
+        {
+          "source_id": "S24",
+          "reason": "全面从严治党专家沙龙，属党建宣传配套活动，公共新闻价值有限。"
+        },
+        {
+          "source_id": "S23",
+          "reason": "张忠谋谈“矽盾”论，属台海与半导体话题评论，非国内新闻直接事件。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "中央经济工作会议：坚定不移控增量稳楼市",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.caixin.com/2026-12-11/102514168.html",
+              "publisher": "财新"
+            }
+          ]
+        },
+        {
+          "title": "中央经济工作会议部署2027年扩内需稳就业",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://economy.caixin.com/2026-12-10/102514159.html",
+              "publisher": "财新"
+            }
+          ]
+        },
+        {
+          "title": "G20会晤前特朗普称将延长中美贸易休战",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://www.zaobao.com.sg/news/china/story20261210-10137101",
+              "publisher": "联合早报·中国"
+            }
+          ]
+        },
+        {
+          "title": "商务部回应美涉华法案：泛化国家安全、滥施长臂管辖",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746586.shtml",
+              "publisher": "中国新闻网·财经"
+            }
+          ]
+        },
+        {
+          "title": "王毅同法国外长巴罗会谈 谈中法中欧关系",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746607.shtml",
+              "publisher": "中国新闻网·时政"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "国际政治",
+      "candidates": [
+        {
+          "source_id": "S33",
+          "title": "Trump awarded honorary FBI agent title despite felony convictions",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss"
+        },
+        {
+          "source_id": "S34",
+          "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S35",
+          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S36",
+          "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss"
+        },
+        {
+          "source_id": "S37",
+          "title": "Lisnard casts himself as ‘antidote to extremes’ in French presidential race",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261210-lisnard-casts-himself-as-antidote-to-extremes-in-french-presidential-race"
+        },
+        {
+          "source_id": "S38",
+          "title": "'A sense of pride in Blackness and a sense of common purpose among Black people on the rise'",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise"
+        },
+        {
+          "source_id": "S39",
+          "title": "Nvidia case a 'counterintelligence catastrophe': US lawmaker",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker"
+        },
+        {
+          "source_id": "S40",
+          "title": "Why is the UK blocking visitor visas for Eritreans?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
+        },
+        {
+          "source_id": "S41",
+          "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion"
+        },
+        {
+          "source_id": "S42",
+          "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion"
+        },
+        {
+          "source_id": "S43",
+          "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss"
+        },
+        {
+          "source_id": "S44",
+          "title": "Sudan RSF chief says three and a half year war isn't his fault",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault"
+        },
+        {
+          "source_id": "S45",
+          "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss"
+        },
+        {
+          "source_id": "S46",
+          "title": "Israel's economy poised for post-Netanyahu era",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
+        },
+        {
+          "source_id": "S47",
+          "title": "US Muslim group demands federal probe after emailed threats sent to mosques",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss"
+        },
+        {
+          "source_id": "S48",
+          "title": "'Putin under increasing fiscal, political, social, and economic pressure back home'",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/putin-is-under-increasing-fiscal-political-social-economic-pressure-back-home"
+        },
+        {
+          "source_id": "S49",
+          "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss"
+        },
+        {
+          "source_id": "S50",
+          "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss"
+        },
+        {
+          "source_id": "S51",
+          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S52",
+          "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S53",
+          "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu"
+        },
+        {
+          "source_id": "S54",
+          "title": "Benjamin Netanyahu, Israel's longest serving prime minister, ousted by newcomer Eisenkot",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer"
+        },
+        {
+          "source_id": "S55",
+          "title": "Sindarov beats Gukesh to become world chess champion",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss"
+        },
+        {
+          "source_id": "S56",
+          "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S34",
+            "S35",
+            "S45",
+            "S50",
+            "S53"
+          ],
+          "reason": "以色列议会投票通过甘迪·艾森科特出任总理，内塔尼亚胡下台，属重大地区政治变局，多源直接佐证。"
+        },
+        {
+          "source_ids": [
+            "S41",
+            "S42"
+          ],
+          "reason": "英伟达CEO在国会情报听证会上宣布AI芯片供应监管改革以防对华转运，涉及美中科技管制与出口政策，有直接表态。"
+        },
+        {
+          "source_ids": [
+            "S39"
+          ],
+          "reason": "美国众议院情报委员会民主党高层称英伟达高管涉华情报事件为“反情报灾难”，属国会层面的新进展，与出口管制议题相关。"
+        },
+        {
+          "source_ids": [
+            "S49"
+          ],
+          "reason": "美国国土安全部终止黎巴嫩公民临时保护身份，属移民政策重大调整，与中东局势直接相关。"
+        },
+        {
+          "source_ids": [
+            "S40"
+          ],
+          "reason": "英国首次对整国停发厄立特里亚访客签证，属移民与外交政策新动向，有内政大臣直接表态。"
+        },
+        {
+          "source_ids": [
+            "S36"
+          ],
+          "reason": "巴西首次在华发行熊猫债，属新兴经济体去美元化与对华金融合作的新进展。"
+        },
+        {
+          "source_ids": [
+            "S37"
+          ],
+          "reason": "法国总统候选人利纳尔公布经济与移民政策主张，属法国大选进程中的政策动向。"
+        },
+        {
+          "source_ids": [
+            "S43"
+          ],
+          "reason": "皮莱在诺贝尔和平奖颁奖礼上为联合国加沙种族灭绝报告辩护，涉及国际人权与中东议题的重要表态。"
+        },
+        {
+          "source_ids": [
+            "S47"
+          ],
+          "reason": "美国伊斯兰机构在至少14州收到同步威胁邮件，民权组织要求联邦调查，属国内安全与宗教群体议题。"
+        },
+        {
+          "source_ids": [
+            "S33"
+          ],
+          "reason": "特朗普在FBI毕业典礼上获授荣誉特工称号，属美国政治人物与执法机构关系的争议性动向。"
+        },
+        {
+          "source_ids": [
+            "S44"
+          ],
+          "reason": "苏丹快速支援部队领导人罕见受访否认对三年半战争负责，属苏丹冲突的重要表态。"
+        },
+        {
+          "source_ids": [
+            "S48"
+          ],
+          "reason": "前北约官员分析普京面临国内财政政治社会压力，属俄乌局势的专家评估，非直接事件。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S38",
+          "reason": "书籍访谈回顾加纳独立与泛非主义历史，非新闻事件。"
+        },
+        {
+          "source_id": "S46",
+          "reason": "以色列经济展望为分析性节目，核心事件已由艾森科特当选组覆盖。"
+        },
+        {
+          "source_id": "S51",
+          "reason": "戴安娜礼服买家揭晓属娱乐文化，不属国际政治。"
+        },
+        {
+          "source_id": "S52",
+          "reason": "艾森科特人物背景，与当选事件同组，不单独入选。"
+        },
+        {
+          "source_id": "S54",
+          "reason": "内塔尼亚胡下台人物回顾，与当选事件同组，不单独入选。"
+        },
+        {
+          "source_id": "S55",
+          "reason": "国际象棋世界冠军赛属体育，不属本栏目。"
+        },
+        {
+          "source_id": "S56",
+          "reason": "艾森科特人物介绍，与当选事件同组，不单独入选。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "英伟达宣布改革AI芯片供应 防止对华转运",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://www.france24.com/en/nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
+              "publisher": "France 24"
+            }
+          ]
+        },
+        {
+          "title": "美议员称英伟达涉华情报事件为“反情报灾难”",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker",
+              "publisher": "France 24"
+            }
+          ]
+        },
+        {
+          "title": "法国总统候选人利纳尔公布经济与移民政策主张",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://www.france24.com/en/europe/20261210-lisnard-casts-himself-as-antidote-to-extremes-in-french-presidential-race",
+              "publisher": "France 24"
+            }
+          ]
+        },
+        {
+          "title": "美国多州清真寺收到同步威胁邮件",
+          "rank": 9,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "苏丹快速支援部队领导人称战争非其过错",
+          "rank": 11,
+          "sources": [
+            {
+              "url": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault",
+              "publisher": "France 24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "娱乐文化",
+      "candidates": [
+        {
+          "source_id": "S57",
+          "title": "TelevisaUnivision Ups CFO Juan Pablo Newman To CEO, Replacing Daniel Alegre After Two-Year Run",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/televisaunivision-ceo-daniel-alegre-exit-1237245422/"
+        },
+        {
+          "source_id": "S58",
+          "title": "TelevisaUnivision Names Juan Pablo Newman CEO, Daniel Alegre Exits Spanish-Language Media Giant",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/televisaunivision-juan-pablo-newman-new-ceo-1236774452/"
+        },
+        {
+          "source_id": "S59",
+          "title": "TelevisaUnivision Names Juan Pablo Newman CEO, Replacing Daniel Alegre",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/televisaunivision-juan-pablo-newman-ceo-daniel-alegre-1236971952/"
+        },
+        {
+          "source_id": "S60",
+          "title": "‘The Murder of JonBenet Ramsey’ Cast Guide: Who’s Who in Netflix’s True Crime Series",
+          "publisher": "Variety",
+          "url": "https://variety.com/lists/murder-of-jonbenet-ramsey-cast-guide-netflix-true-crime/"
+        },
+        {
+          "source_id": "S61",
+          "title": "The Game Awards 2026: Full Winners List (Updating Live)",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
+        },
+        {
+          "source_id": "S62",
+          "title": "The Sisters Helping Guide Next Era of Hollywood’s Favored Luxury Fashion House Brunello Cucinelli",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/lifestyle/style/brunello-cucinelli-sisters-camilla-carolina-interview-1236773363/"
+        },
+        {
+          "source_id": "S63",
+          "title": "‘P-Valley’ Returns With Strong Showing For Starz",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/p-valley-season-3-ratings-starz-1237247367/"
+        },
+        {
+          "source_id": "S64",
+          "title": "Future ‘Avatar’ Films Not Impacted By James Cameron’s Skydance Move",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/avatar-future-james-cameron-skydance-1237246932/"
+        },
+        {
+          "source_id": "S65",
+          "title": "Streaming Ratings: ‘Hunting Wives’ Shoots Back Onto Charts With Season 2 Premiere",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-nov-23-29-2026-1236774375/"
+        },
+        {
+          "source_id": "S66",
+          "title": "Skydance, Media Shares Shrug Off Market Meltdown As AI & Interest Rates Tank Tech",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/skydance-media-stocks-avoid-market-ai-meltdown-1237247249/"
+        },
+        {
+          "source_id": "S67",
+          "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+          "publisher": "The Guardian Culture",
+          "url": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie"
+        },
+        {
+          "source_id": "S68",
+          "title": "Oscar Contender ‘Silver’ Goes Deep Into Bolivian Mine, Where Precious Minerals And Death Await",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/silver-documentary-director-natalia-koniarz-interview-1237247255/"
+        },
+        {
+          "source_id": "S69",
+          "title": "Oprah Winfrey, Jennifer Lopez and Noah Wyle Toast Brunello Cucinelli at Chateau Marmont Dinner",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/oprah-winfrey-jennifer-lopez-brunello-cucinelli-dinner-1236773690/"
+        },
+        {
+          "source_id": "S70",
+          "title": "Actor Kelsey Grammer Says Financially Struggling Americans Should “Move” or “Get a Second Job”",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/news/general-news/kelsey-grammer-move-second-job-struggling-americans-1236774326/"
+        },
+        {
+          "source_id": "S71",
+          "title": "Adam McKay Says Everyone Has “Passed” On His & Laura Dern’s Jeffrey Epstein Series: “There Is A Minefield Of Subjects In Hollywood”",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/adam-mckay-everyone-passed-laura-dern-jeffrey-epstein-series-1237247251/"
+        },
+        {
+          "source_id": "S72",
+          "title": "Sydney Sweeney, Belmont Cameli’s ‘Hollow’ Lands 2028 Release From Sony",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/hollow-sydney-sweeney-belmont-cameli-galitzine-release-sony-1236774329/"
+        },
+        {
+          "source_id": "S73",
+          "title": "Sydney Sweeney-Starring ‘Hollow’ From Lindsey Anderson Beer & Sony Sets 2028 Release Date",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/sydney-sweeney-hollow-release-date-1237247246/"
+        },
+        {
+          "source_id": "S74",
+          "title": "Skydance’s Warner Bros. TV Sets Org Chart, Combines Some Functions With CBS Studios",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/skydances-warner-bros-tv-studio-org-chart-1236774295/"
+        },
+        {
+          "source_id": "S75",
+          "title": "Warner Bros. TV Studios Sets Structure Under Channing Dungey & Matt Thunell With Executive Departures, Starts Integration With CBS Studios",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/warner-bros-tv-studios-structure-integration-cbs-studios-1237247222/"
+        },
+        {
+          "source_id": "S76",
+          "title": "Warner Bros. TV, CBS Studios Reveal New Organizational Structures and Shared Hubs in Several Departments",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/warner-bros-tv-cbs-studios-new-exec-structure-shared-hubs-1236971747/"
+        },
+        {
+          "source_id": "S77",
+          "title": "Don McLean Dies: “American Pie” Singer-Songwriter Was 81",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/don-mclean-dead-american-pie-1237247227/"
+        },
+        {
+          "source_id": "S78",
+          "title": "Hollywood Faces Skeptics in Congress on Federal Tax Credit: “Is This Actually the Most Moral Allocation?”",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/hollywood-federal-tax-credit-skeptics-1236773608/"
+        },
+        {
+          "source_id": "S79",
+          "title": "Daniel Radcliffe Told HBO’s ‘Harry Potter’ Actor Dominic McLaughlin to ‘Be Nice to the Crew’: ’They’re Very Important People’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/daniel-radcliffe-hbo-harry-potter-dominic-mclaughlin-letter-1236971773/"
+        },
+        {
+          "source_id": "S80",
+          "title": "‘Tenzing’ Writer Luke Davies On His Heartfelt History With Heath Ledger In ‘Candy’ And How Writing Saved His life — Deadline Disruptor Award",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/tenzing-writer-luke-davies-heath-ledger-disruptor-award-1237247177/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S57",
+            "S58",
+            "S59"
+          ],
+          "reason": "TelevisaUnivision首席财务官纽曼升任CEO、阿莱格雷任职两年后因家庭变故离任，是西语媒体巨头高层重大变动，且公司美国广告收入下滑，具行业影响。"
+        },
+        {
+          "source_ids": [
+            "S74",
+            "S75",
+            "S76"
+          ],
+          "reason": "Skydance合并后公布华纳兄弟电视与CBS Studios新组织架构并整合部门、多名高管离职，是派拉蒙-华纳合并后电视制作整合的实质新进展。"
+        },
+        {
+          "source_ids": [
+            "S67",
+            "S77"
+          ],
+          "reason": "《American Pie》演唱者唐·麦克莱恩去世，属重要音乐人讣闻，作品具跨代文化影响，多家媒体独立确认。"
+        },
+        {
+          "source_ids": [
+            "S61"
+          ],
+          "reason": "2026年游戏大奖揭晓，《GTA VI》以九项提名领跑并创下娱乐产品发行纪录，是游戏行业年度重要奖项与产业事件。"
+        },
+        {
+          "source_ids": [
+            "S71"
+          ],
+          "reason": "麦凯与劳拉·邓恩的爱泼斯坦题材剧集被所有平台拒绝，反映好莱坞题材禁区与行业决策动向，属可归因的新信息。"
+        },
+        {
+          "source_ids": [
+            "S78"
+          ],
+          "reason": "好莱坞就联邦影视税收抵免在国会面对质疑，涉及产业政策与立法进展，具行业公共影响。"
+        },
+        {
+          "source_ids": [
+            "S64"
+          ],
+          "reason": "卡梅隆与Lightstorm签约Skydance后，《阿凡达》后续影片不受影响，是重大交易后的直接产业跟进。"
+        },
+        {
+          "source_ids": [
+            "S63"
+          ],
+          "reason": "《P-Valley》时隔四年回归，首周末观看量同比增75%，是Starz剧集表现的可量化新数据。"
+        },
+        {
+          "source_ids": [
+            "S65"
+          ],
+          "reason": "《Hunting Wives》第二季首播重返流媒体榜并破十亿分钟，尼尔森数据提供流媒体竞争格局新证据。"
+        },
+        {
+          "source_ids": [
+            "S72",
+            "S73"
+          ],
+          "reason": "索尼定档悉尼·斯威尼主演的《Hollow》2028年上映，属具体发行档期新进展，两家媒体独立报道。"
+        },
+        {
+          "source_ids": [
+            "S70"
+          ],
+          "reason": "演员凯尔西·格拉默就经济困难者应搬家或兼职发表言论，引发公众人物社会议题争议，具传播影响。"
+        },
+        {
+          "source_ids": [
+            "S60"
+          ],
+          "reason": "Netflix琼贝妮特·拉姆齐真实犯罪剧集演员指南，属重要作品阵容信息，但影响限于剧集宣传。"
+        },
+        {
+          "source_ids": [
+            "S79"
+          ],
+          "reason": "丹尼尔·雷德克里夫给HBO新版哈利波特演员建议，属IP重启的轻量花絮，行业影响有限。"
+        },
+        {
+          "source_ids": [
+            "S62",
+            "S69"
+          ],
+          "reason": "Brunello Cucinelli家族下一代接班与好莱坞明星晚宴，属奢侈品牌与娱乐业交集，影响偏软性。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S66",
+          "reason": "媒体股在AI与利率冲击下逆势表现，偏一般财经与股市规则，非娱乐文化核心事件。"
+        },
+        {
+          "source_id": "S68",
+          "reason": "奥斯卡候选纪录片《Silver》探访玻利维亚矿场，属影片介绍，缺乏明确行业影响或奖项新进展。"
+        },
+        {
+          "source_id": "S80",
+          "reason": "Deadline Disruptor奖得主卢克·戴维斯的个人创作回顾，属人物特写，新闻性较弱。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "2026年游戏大奖揭晓 《GTA VI》九项提名领跑",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+              "publisher": "Variety"
+            }
+          ]
+        },
+        {
+          "title": "麦凯与劳拉·邓恩爱泼斯坦剧集遭所有平台拒绝",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://deadline.com/2026/12/adam-mckay-everyone-passed-laura-dern-jeffrey-epstein-series-1237247251/",
+              "publisher": "Deadline"
+            }
+          ]
+        },
+        {
+          "title": "卡梅隆签约Skydance 《阿凡达》后续不受影响",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://deadline.com/2026/12/avatar-future-james-cameron-skydance-1237246932/",
+              "publisher": "Deadline"
+            }
+          ]
+        },
+        {
+          "title": "Brunello Cucinelli下一代接班 好莱坞晚宴众星捧场",
+          "rank": 14,
+          "sources": [
+            {
+              "url": "https://www.hollywoodreporter.com/lifestyle/style/brunello-cucinelli-sisters-camilla-carolina-interview-1236773363/",
+              "publisher": "The Hollywood Reporter"
+            },
+            {
+              "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/oprah-winfrey-jennifer-lopez-brunello-cucinelli-dinner-1236773690/",
+              "publisher": "The Hollywood Reporter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "消费科技",
+      "candidates": [
+        {
+          "source_id": "S81",
+          "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+        },
+        {
+          "source_id": "S82",
+          "title": "It shouldn’t be this easy to launch an online smear campaign",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
+        },
+        {
+          "source_id": "S83",
+          "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/"
+        },
+        {
+          "source_id": "S84",
+          "title": "苹果打造冬季主题微缩村庄模型，汇集旗下 Apple TV 30 部影视经典场景",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/040/206.htm"
+        },
+        {
+          "source_id": "S85",
+          "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+        },
+        {
+          "source_id": "S86",
+          "title": "苹果 HomeView 智能家居显示屏获推 27.3 版本系统更新：新增 Soundscapes 环境音应用、第三方 AI 应用支持等功能",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/040/205.htm"
+        },
+        {
+          "source_id": "S87",
+          "title": "消息称苹果正开发两种版本 iPhone 20 Pro 机型：标准版沿用现有屏幕设计、高端版采用四曲面技术",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/040/204.htm"
+        },
+        {
+          "source_id": "S88",
+          "title": "网友为博流量编造“无人机打药坑害百姓”谣言，被公安机关依法行政处罚",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/040/202.htm"
+        },
+        {
+          "source_id": "S89",
+          "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/"
+        },
+        {
+          "source_id": "S90",
+          "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+        },
+        {
+          "source_id": "S91",
+          "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
+        },
+        {
+          "source_id": "S92",
+          "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+        },
+        {
+          "source_id": "S93",
+          "title": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/"
+        },
+        {
+          "source_id": "S94",
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        },
+        {
+          "source_id": "S95",
+          "title": "Google engineer resigns over ‘reckless pace of AI development’",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+        },
+        {
+          "source_id": "S96",
+          "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+        },
+        {
+          "source_id": "S97",
+          "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+        },
+        {
+          "source_id": "S98",
+          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+        },
+        {
+          "source_id": "S99",
+          "title": "Android's Quick Share can automatically back up photos to Windows PCs",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/"
+        },
+        {
+          "source_id": "S100",
+          "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+        },
+        {
+          "source_id": "S101",
+          "title": "Jensen Huang expresses regret in testimony before House intelligence committee",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+        },
+        {
+          "source_id": "S102",
+          "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/"
+        },
+        {
+          "source_id": "S103",
+          "title": "Is Nvidia Too Big to Fail?",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/"
+        },
+        {
+          "source_id": "S104",
+          "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S92",
+            "S94",
+            "S100",
+            "S101",
+            "S81"
+          ],
+          "reason": "英伟达CEO黄仁勋第三次赴国会闭门作证，首次确认曾持安全许可并表达悔意，同时宣布对区域云厂商保留AI系统所有权、实施端到端合规模式，是芯片转运丑闻后公司商业模式的实质新进展，直接牵动美国对华芯片管制与AI供应链，属消费科技栏目重大动向。"
+        },
+        {
+          "source_ids": [
+            "S98"
+          ],
+          "reason": "微软刚修补的关键Windows漏洞正遭数十个攻击团伙大规模利用，数千组织云基础设施被入侵、凭证被窃并植入挖矿程序，属影响面极广的消费与企业计算安全事件，有补丁与追踪编号等直接证据。"
+        },
+        {
+          "source_ids": [
+            "S97"
+          ],
+          "reason": "美国众议员指FBI九月网络攻击致至少10万人个人信息泄露，并指控局长掩盖今年第二起数据泄露，涉及政府机构问责与公众隐私，属有明确指控人的新进展。"
+        },
+        {
+          "source_ids": [
+            "S91"
+          ],
+          "reason": "Rocket Money与FTC及五州达成2750万美元和解，被指虚假宣传订阅节省且取消流程多达15屏，是消费者订阅陷阱监管的落地案例，对消费科技订阅商业模式有直接警示意义。"
+        },
+        {
+          "source_ids": [
+            "S102"
+          ],
+          "reason": "苹果推出Managed Financing，允许贷款方在用户逾期时把iPhone置入受限模式、限制应用访问，先在部分市场落地，直接涉及苹果产品与消费者权益，属苹果专属且具争议性的新功能。"
+        },
+        {
+          "source_ids": [
+            "S86"
+          ],
+          "reason": "苹果HomeView智能家居显示屏推送27.3系统更新，新增环境音应用、第三方AI应用支持并扩展Siri智能家居控制，是苹果消费产品线的具体功能进展，有官方更新说明支撑。"
+        },
+        {
+          "source_ids": [
+            "S84"
+          ],
+          "reason": "苹果委托制作汇集Apple TV 30部影视场景的冬季微缩村庄并在洛杉矶零售店展出，属苹果品牌与内容生态的线下营销活动，可作为消费科技轻量选题。"
+        },
+        {
+          "source_ids": [
+            "S85"
+          ],
+          "reason": "Meta称将在美国及多数国家禁止通用AI助手Instinct使用WhatsApp，创始人公开指控，涉及平台对第三方AI助手的准入限制，是消费科技平台竞争与开放性的新动向。"
+        },
+        {
+          "source_ids": [
+            "S95"
+          ],
+          "reason": "谷歌工程师Jeff Klingner公开辞职，指公司违背不为自主武器开发AI的承诺且开发节奏鲁莽，是AI安全与伦理争议中具名当事人的直接表态。"
+        },
+        {
+          "source_ids": [
+            "S104"
+          ],
+          "reason": "亚马逊设备负责人Panos Panay称2027年将推出移动AI设备并暗示智能眼镜等形态，是消费科技巨头产品路线图的可归因表态。"
+        },
+        {
+          "source_ids": [
+            "S99"
+          ],
+          "reason": "谷歌Quick Share新增将安卓照片自动备份至Windows PC的本地功能，但三星Galaxy手机可能被排除，属跨设备消费体验的具体更新。"
+        },
+        {
+          "source_ids": [
+            "S90"
+          ],
+          "reason": "企业AI代理安全初创Runlayer获9000万美元B轮、估值8.5亿美元，纳德拉与苏莱曼等参投，反映AI安全赛道资本热度，属行业融资动向。"
+        },
+        {
+          "source_ids": [
+            "S96"
+          ],
+          "reason": "AI金融分析工具Rogo八个月内再融4亿美元、估值37.5亿美元，是AI金融科技融资的显著案例，属行业资本动向。"
+        },
+        {
+          "source_ids": [
+            "S93"
+          ],
+          "reason": "开发者利用Playdate摇杆为Bluesky和Mastodon开发社交应用，属小众硬件与社交媒体的趣味消费科技应用。"
+        },
+        {
+          "source_ids": [
+            "S89"
+          ],
+          "reason": "NIH主任称“哈瓦那综合征”研究被情报界部分操纵且不道德，涉及政府科研诚信与情报争议，但更偏国际政治与科学政策，非本栏目核心。"
+        },
+        {
+          "source_ids": [
+            "S87"
+          ],
+          "reason": "韩媒援引供应链消息称苹果开发两种iPhone 20 Pro屏幕方案，属未获苹果确认的传闻，仅可作可归因的供应链新信息，证据强度有限。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S82",
+          "reason": "比特币与Cloudflare在X上的争执及加密恐慌，属行业口水与市场情绪，缺乏明确公共影响。"
+        },
+        {
+          "source_id": "S83",
+          "reason": "StrictlyVC在谷歌园区举办活动，属会议推广，非新闻事件。"
+        },
+        {
+          "source_id": "S88",
+          "reason": "网民编造无人机打药谣言被行政处罚，属国内社会辟谣个案，与消费科技栏目关联弱。"
+        },
+        {
+          "source_id": "S103",
+          "reason": "Wired播客讨论英伟达是否大到不能倒，属评论节目，与S92等同一事件重复且非独立佐证。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "微软刚修补的Windows高危漏洞遭大规模利用",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+              "publisher": "Ars Technica"
+            }
+          ]
+        },
+        {
+          "title": "美议员称FBI九月网络攻击致10万人信息泄露",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+              "publisher": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "title": "Rocket Money与FTC及五州达成2750万美元和解",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+              "publisher": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "title": "苹果Managed Financing允许贷款方逾期锁机",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
+              "publisher": "Engadget"
+            }
+          ]
+        },
+        {
+          "title": "谷歌Quick Share支持安卓照片自动备份至Windows电脑",
+          "rank": 11,
+          "sources": [
+            {
+              "url": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/",
+              "publisher": "Engadget"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Apple",
+      "candidates": [
+        {
+          "source_id": "S105",
+          "title": "Apple Releases Safari Technology Preview 258 With Bug Fixes and Performance Improvements",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/10/apple-releases-safari-technology-preview-258/"
+        },
+        {
+          "source_id": "S106",
+          "title": "New Apple TV holiday video is packed with Easter eggs from 30 shows and movies",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/new-apple-tv-holiday-video-is-packed-with-easter-eggs-from-30-shows-and-movies/"
+        },
+        {
+          "source_id": "S107",
+          "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
+          "publisher": "9to5Mac",
+          "url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/"
+        },
+        {
+          "source_id": "S108",
+          "title": "Apple should bring the actual iPhone Duo experience to iPhone Mirroring",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring/"
+        },
+        {
+          "source_id": "S109",
+          "title": "Apple Commissions Miniature Winter Village Inspired by Apple TV Shows",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/10/apple-miniature-winter-village/"
+        },
+        {
+          "source_id": "S110",
+          "title": "Check out this Apple TV inspired miniature winter village",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/10/check-out-this-apple-tv-inspired-miniature-winter-village?utm_source=rss"
+        },
+        {
+          "source_id": "S111",
+          "title": "Discord Rolling Out Rebuilt App With Faster Performance",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/10/discord-rebuilt-app/"
+        },
+        {
+          "source_id": "S112",
+          "title": "Bitrig gives you another reason to team up with a Mac mini",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/"
+        },
+        {
+          "source_id": "S113",
+          "title": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/happy-hour-620/"
+        },
+        {
+          "source_id": "S114",
+          "title": "iPhone Duo Hits 1 Million Folds and Still Works",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/10/iphone-duo-1-million-folds/"
+        },
+        {
+          "source_id": "S115",
+          "title": "Apple valuation drops below $5T as tech stocks shrink post Nvidia scandal",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/10/aapl-closes-below-5t-as-tech-stocks-shrink-post-nvidia-scandal?utm_source=rss"
+        },
+        {
+          "source_id": "S116",
+          "title": "Meta’s Muse is now the top free App Store app in all 27 EU countries",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries/"
+        },
+        {
+          "source_id": "S117",
+          "title": "Apple Watch keeps getting smarter as Grok Bot arrives",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/"
+        },
+        {
+          "source_id": "S118",
+          "title": "New ‘iPhone 20’ leak raises a very big question about Apple’s lineup",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/"
+        },
+        {
+          "source_id": "S119",
+          "title": "New Soundscapes app debuts in HomeView OS 27.3 update",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/10/new-soundscapes-app-debuts-in-homeview-os-273-update?utm_source=rss"
+        },
+        {
+          "source_id": "S120",
+          "title": "Google's smart glasses arrive for iPhone owners before Apple's own",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/10/googles-smart-glasses-arrive-for-iphone-owners-before-apples-own?utm_source=rss"
+        },
+        {
+          "source_id": "S121",
+          "title": "New Soundscapes app now available with HomeView 27.3",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3/"
+        },
+        {
+          "source_id": "S122",
+          "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+        },
+        {
+          "source_id": "S123",
+          "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/"
+        },
+        {
+          "source_id": "S124",
+          "title": "iPhone's New 'Restricted Mode' Can Block Apps If You Miss a Payment",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/"
+        },
+        {
+          "source_id": "S125",
+          "title": "Original iPhone Duo spot re-released as holiday ad",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/10/original-iphone-duo-spot-re-released-as-holiday-ad?utm_source=rss"
+        },
+        {
+          "source_id": "S126",
+          "title": "Apple Releases 27.3 HomeView Software Update",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/"
+        },
+        {
+          "source_id": "S127",
+          "title": "Google Adds Chat-Based Skill Building to Gemini in Chrome",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/10/chrome-gemini-improvements/"
+        },
+        {
+          "source_id": "S128",
+          "title": "New iPhone Duo Ad Arrives as Orders Ship Before Christmas",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/10/apple-iphone-duo-ad/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S124"
+          ],
+          "reason": "苹果推出Managed Financing，逾期还款可远程锁机，直接影响消费者使用与金融风控，属Apple栏目且为已发布政策细节。"
+        },
+        {
+          "source_ids": [
+            "S122",
+            "S123",
+            "S121"
+          ],
+          "reason": "HomeView 27.3正式推送，首次支持ChatGPT、Claude、Gemini等第三方AI应用并新增Soundscapes，是苹果智能家居生态的实质新进展。"
+        },
+        {
+          "source_ids": [
+            "S114"
+          ],
+          "reason": "CNET直播压力测试显示iPhone Duo折叠超百万次仍可运行，为苹果首款折叠屏提供独立耐久性证据，具消费者关注度。"
+        },
+        {
+          "source_ids": [
+            "S115"
+          ],
+          "reason": "苹果市值跌破5万亿美元，受英伟达丑闻引发的科技股抛售波及，属苹果主体财经动向，影响投资者预期。"
+        },
+        {
+          "source_ids": [
+            "S120"
+          ],
+          "reason": "谷歌Gemini智能眼镜开售并兼容iPhone核心功能，是苹果在可穿戴AI硬件领域面临竞争的直接行业变化。"
+        },
+        {
+          "source_ids": [
+            "S116"
+          ],
+          "reason": "Meta的Muse上线三天登顶全部27个欧盟国家App Store免费榜，反映iOS应用生态竞争格局变化。"
+        },
+        {
+          "source_ids": [
+            "S118"
+          ],
+          "reason": "报道称苹果为iPhone 20周年开发四款Pro机型，属可归因传闻，涉及产品线重大调整，需标注为未证实信息。"
+        },
+        {
+          "source_ids": [
+            "S128",
+            "S125"
+          ],
+          "reason": "苹果发布iPhone Duo新广告并赶在圣诞前发货，是首款折叠iPhone的营销与销售进展。"
+        },
+        {
+          "source_ids": [
+            "S119"
+          ],
+          "reason": "HomeView OS 27.3提前推送并新增Soundscapes，与S121-S123同属一次更新，此处仅作补充证据不重复计组。"
+        },
+        {
+          "source_ids": [
+            "S117"
+          ],
+          "reason": "Grok Bot登陆Apple Watch，扩展watchOS第三方AI应用生态，属消费科技与Apple交叉的轻度新进展。"
+        },
+        {
+          "source_ids": [
+            "S105"
+          ],
+          "reason": "Safari Technology Preview 258发布，属苹果浏览器常规迭代，影响开发者但公共影响有限。"
+        },
+        {
+          "source_ids": [
+            "S112"
+          ],
+          "reason": "Bitrig Remote登陆Mac，让Mac mini承担AI开发任务，属macOS生态工具类新功能。"
+        },
+        {
+          "source_ids": [
+            "S111"
+          ],
+          "reason": "Discord用Rust重写应用替代Mac端Electron与iPhone端React Native，提升性能，属消费科技行业变化。"
+        },
+        {
+          "source_ids": [
+            "S127"
+          ],
+          "reason": "谷歌在Chrome中为Gemini增加对话式技能构建，属消费科技AI功能更新，与苹果无直接关联。"
+        },
+        {
+          "source_ids": [
+            "S106",
+            "S109",
+            "S110"
+          ],
+          "reason": "Apple TV委托制作迷你冬季村庄宣传视频，属品牌营销内容，行业影响较弱。"
+        },
+        {
+          "source_ids": [
+            "S107"
+          ],
+          "reason": "YouTube向Premium订阅者推出可更换应用图标，属消费科技产品功能小更新。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S108",
+          "reason": "评论文章，呼吁苹果将iPhone Duo体验引入iPhone Mirroring，非新闻事件。"
+        },
+        {
+          "source_id": "S113",
+          "reason": "播客汇总，混合多个传闻与评论，缺乏单一可归因新事实。"
+        },
+        {
+          "source_id": "S126",
+          "reason": "HomeView 27.3发布简讯，已被S121-S123同事件覆盖，不重复入选。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "苹果Managed Financing逾期可远程锁机",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/",
+              "publisher": "MacRumors"
+            }
+          ]
+        },
+        {
+          "title": "苹果HomeView 27.3推送 首支持第三方AI应用",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
+              "publisher": "9to5Mac"
+            },
+            {
+              "url": "https://9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        },
+        {
+          "title": "CNET直播测试：iPhone Duo折叠超百万次仍可用",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/10/iphone-duo-1-million-folds/",
+              "publisher": "MacRumors"
+            }
+          ]
+        },
+        {
+          "title": "谷歌Gemini智能眼镜开售 兼容iPhone核心功能",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://appleinsider.com/articles/26/12/10/googles-smart-glasses-arrive-for-iphone-owners-before-apples-own?utm_source=rss",
+              "publisher": "AppleInsider"
+            }
+          ]
+        },
+        {
+          "title": "外媒传苹果为iPhone 20周年开发四款Pro机型",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
