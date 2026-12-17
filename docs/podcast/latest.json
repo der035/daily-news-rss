@@ -1,213 +1,205 @@
 {
-  "date": "2026-12-17",
-  "edition_id": "c57b5c583993790c",
+  "date": "2026-12-18",
+  "edition_id": "9705584fd5a8528c",
   "status": "audio_ready",
   "narration_style": "podcast",
-  "title": "THE DAILY NOISE · 2026-12-17",
+  "title": "THE DAILY NOISE · 2026-12-18",
   "segments": [
     {
       "type": "opening",
-      "text": "欢迎收听每日噪音。现在是12月17日的新闻时间。接下来，聊聊今天值得关注的几件事。"
+      "text": "欢迎收听每日噪音。现在是12月18日的新闻时间。接下来，聊聊今天值得关注的几件事。"
     },
     {
       "type": "story",
       "article_index": 0,
       "category": "国内新闻",
-      "title": "中美元首迈阿密会晤 美方称愿向中国出口更多芯片",
-      "source_url": "https://tv.cctv.com/2026/12/16/VIDE0GM6eRahSnK9qlCeFWsA261216.shtml",
-      "text": "中美两国元首在迈阿密又见了一面，这次美方放出一个信号：愿意向中国出口更多芯片。当地时间12月15日晚，习近平应邀出席特朗普举行的晚宴，双方就中美关系和共同关心的问题深入交换意见，并达成重要共识。按照中方发布的通稿，特朗普表示美方愿向中国出口更多芯片，双方同意在芯片领域开展合作，他还重申美方对台政策不变。这是两国元首年内第四次会晤。习近平指出，双方确立了基于尊重、公平、对等的建设性战略稳定关系新定位。有受访学者认为，芯片合作是这次会晤值得关注的成果，但具体怎么安排、贸易休战是否延期、人工智能治理怎么谈，通稿里都没有提到。合作能不能落地，还要看美方能否提供稳定、可预期的政策环境。"
+      "title": "中国11月青年失业率降至16.7% 连续三个月回落",
+      "source_url": "https://www.zaobao.com.sg/news/china/story20261218-10171968",
+      "text": "国家统计局12月17日公布，11月全国城镇不包含在校生的16岁至24岁劳动力失业率是16.7%。这个数字比上月降了0.5个百分点，比去年同期低0.2个百分点，已经连续三个月回落，也是今年7月以来的新低。先解释一下这个指标，它统计的是16到24岁、已经离开学校、正在找工作的年轻人，在校生不算在内。从走势看，青年失业率今年8月还在18.9%，到11月降到16.7%，确实在往下走。但报道也提醒，中国经济增速的动能有所减弱，加上明年高校毕业生规模预计再创新高，青年就业市场仍然有压力。所以这个回落是积极信号，但还不能说问题已经解决。对普通家庭来说，孩子毕业找工作这件事，短期内竞争可能依然激烈。"
     },
     {
       "type": "story",
       "article_index": 1,
       "category": "国内新闻",
-      "title": "习近平出席G20峰会 提出能源与创新合作主张",
-      "source_url": "https://tv.cctv.com/2026/12/16/VIDEFkfekbnfjprJ3OD066Z2261216.shtml",
-      "text": "二十国集团领导人第二十一次峰会在迈阿密举行，习近平继续出席，围绕能源富足和创新两个议题讲了话。他提出四点主张：提高能源可及性、维护能源安全、推进能源转型、开展矿产合作。同时宣布，中国牵头建立开放科学国际合作行动计划秘书处。王毅介绍此访情况时说，习近平主席出席了峰会三个阶段会议，提出一系列中国倡议。中国已经建成全球最大的可再生能源体系和最完整的清洁能源产业链，接下来还将启动新兴技术科创交流计划，未来三年向发展中国家提供100个科创人才交流项目。这些主张和举措，关系到能源转型怎么推进，也关系到发展中国家能不能在创新合作中分到更多机会。"
+      "title": "全年粮食产量14446.9亿斤再创历史新高",
+      "source_url": "https://tv.cctv.com/2026/12/17/VIDE4oA1WVncE2HhG8eqSUIA261217.shtml",
+      "text": "央视报道，我国全年粮食产量达到14446.9亿斤，再创历史新高。这个产量是在连阴雨、赤霉病、干热风、台风和局地强降雨等极端天气接连出现的情况下拿到的。报道说，政策、科技和服务多措并举，守住了粮食安全底线，同时推动农产品加工延链增值。为什么粮食产量这么受关注？因为14亿多人口的粮食和重要农产品稳定供给始终是头等大事，必须全方位夯实粮食安全根基。中央经济工作会议也进一步部署，持续筑牢农业农村发展基础。简单说，产量创新高意味着饭碗端得更稳，但极端天气频发也说明，粮食生产并不是轻松的事，背后靠的是政策支持、技术推广和农业服务一起发力。对普通人来说，这关系到米面粮油供应的稳定，也关系到农民种粮的收益。"
     },
     {
       "type": "story",
       "article_index": 2,
       "category": "国内新闻",
-      "title": "习近平对高校思想政治工作作出重要指示 部署立德树人工程",
-      "source_url": "https://tv.cctv.com/2026/12/16/VIDEX1KpwxMPsHJxA6oBNcrt261216.shtml",
-      "text": "习近平近日对高校思想政治工作作出重要指示，核心是实施新时代立德树人工程。他强调，要坚持不懈用党的创新理论铸魂育人，守正创新推动思政课建设内涵式发展，建强高校思想政治工作队伍。丁薛祥出席全国高校思想政治工作会议并讲话。他提出，要扎实推动新时代高校思政课课程方案落地见效，提升数智化条件下的思政育人能力，严格落实师德师风第一标准。各地各有关部门要把高校思想政治工作摆在重要位置，高校党委要扛起主体责任。简单说，就是高校的思政课和育人工作要真正落到实处，在数字化条件下也要跟上变化。"
+      "title": "快手未履行入网餐饮审查义务 被罚4.17亿元",
+      "source_url": "https://www.caixin.com/2026-12-17/102516618.html",
+      "text": "国家市场监管总局12月17日通报，快手平台对3740家入网餐饮店铺没有依法履行资质审查义务，平台法定代表人和食品安全总监也没有全面履行食品安全管理职责。市场监管总局责令快手暂停新增网络餐饮外卖店铺业务3个月，并处罚没款共计4.17亿元，对相关责任人罚款合计327.29万元。快手回应说，这次处罚反映出公司在入网食品经营者资质审查、平台备案管理上存在明显不足，涉及的网络餐饮店铺已经全部下架。这里说的资质审查，就是平台在让一家餐饮店上线卖餐之前，要核验它的食品经营许可证等手续。平台如果没把好这道关，消费者点到的外卖可能来自手续不全的商家。这次处罚金额很大，还暂停新增店铺业务，释放的信号是平台不能只收佣金、不担责任。对消费者来说，点外卖时平台上的商家资质是否可靠，直接关系到吃得安不安全。"
     },
     {
       "type": "story",
       "article_index": 3,
       "category": "国内新闻",
-      "title": "中央经济工作会议定调明年主线 首次部署应对AI就业影响",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-16/10750051.shtml",
-      "text": "中央经济工作会议12月9日至10日在北京举行，对2027年经济工作作出部署。会议在扩内需、促投资、稳外贸、推动绿色转型等方面明确了重点方向，并把民生保障放在突出位置，政策重点面向高校毕业生、灵活用工群体和养老保险待遇领取人员。会议提出，着力稳定高校毕业生、农民工等重点群体就业。值得注意的是，会议首次把人工智能对就业的影响纳入中央经济工作会议的政策部署，要求加强监测评估和有效应对。会议还提出，持续深化欠薪治理，强化外包领域规范治理，适当提高城乡居民基础养老金和退休人员基本养老金。对普通劳动者来说，这意味着明年稳就业和社保待遇都有更明确的政策安排。"
+      "title": "2025年罕见病用药医保支付117亿元 同比增约36%",
+      "source_url": "https://www.caixin.com/2026-12-18/102516639.html",
+      "text": "国家医保局披露，2025年医保基金为协议期内罕见病用药支付了117亿元，约占协议期药品总支付额的10%，比2024年增加31亿元，增幅约36%。罕见病是指患病率很低的疾病，患者人数少，但用药往往很贵。目前已公布的两批罕见病目录共纳入207个病种，基本医保目录内的罕见病用药有130多种，覆盖近60个病种。保障范围也在扩大，全国罕见病诊疗协作网从2019年组建时的324家医院增加到419家，覆盖31个省份。专家呼吁加强高风险人群的遗传咨询和孕前筛查，推动出生后早期干预，并完善罕见病患者的转诊、用药和长期照护服务。对患者家庭来说，医保支付增加意味着用药负担有所减轻，但罕见病种类多、诊疗资源分布不均，早发现、早干预和后续照护仍是需要补上的环节。"
     },
     {
       "type": "story",
       "article_index": 4,
       "category": "国内新闻",
-      "title": "哈尔滨濒死病猪宰销产业链曝光 官方成立调查组",
-      "source_url": "https://www.zaobao.com.sg/news/china/story20261216-10163683",
-      "text": "哈尔滨被曝出一条濒死病猪的宰销产业链。澎湃新闻12月11日报道说，当地猪贩低价收购濒死病猪，通过佩戴未经登记的假耳标等方式送进定点屠宰企业宰割，再和正常猪肉混合装箱，流入当地市场，还跨省销往吉林、山东等地。哈尔滨官方12日通报，已成立联合调查组，连夜调查取证，控制相关责任人并查封有关现场，案件还在深入调查。事件曝光后引发广泛关注，原报道和官媒评论本周相继被删，民众的担忧和不满进一步升级。江苏官媒新华日报15日刊文，对监管问题提出四问。律师林斐然向联合早报指出，这说明当地常态化风险监测和预警机制失效。舆情学者燕志华分析，删稿会带来次生灾害，引发民众另一种愤怒和更多不信任。"
+      "title": "职工医保个账支付白名单落地 22省份明确支付边界",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34727161",
+      "text": "国家医保局和财政部今年5月发布通知，推行定点零售药店职工医保个人账户支付白名单制度。记者从12月12日召开的全国医疗保障工作会议获悉，目前已有22个省份明确了个人账户在定点零售药店的支付边界。白名单由各省级医保部门结合当地实际制定并动态调整，主要涵盖药品、医疗器械和医用耗材。为什么要设这个名单？过去政策允许个人账户支付医疗器械费用，部分商家就钻空子，售卖持有医疗器械证的普通商品。白名单就是明确个人账户能买什么，为监管提供依据。原则上，化妆品、保健品等非医药类商品，牙刷、牙线、防晒用品这类虽标注械字号但医疗作用较低的所谓马甲产品，以及隐形眼镜、按摩设备等以生活功能为主的器械，都不得纳入。各地清单各有特点，比如福建把助行器、轮椅、脑机接口医疗器械等康复辅助器械列入正面清单，智能眼镜、智能手表等智能穿戴设备列入负面清单。"
     },
     {
       "type": "story",
       "article_index": 5,
       "category": "国际政治",
-      "title": "欧盟与印度签署历时二十年的贸易协定",
-      "source_url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
-      "text": "欧盟和印度刚刚签了一份贸易协定，谈判谈了整整二十年，双方都把它叫作“所有贸易协定之母”。为什么这么叫？因为这份协议被看作两国在贸易上分散风险的一步。美国和中国的因素在背后起了作用，欧盟和印度都想降低对美中的经济依赖。协议给电气设备、汽车、纺织品和农产品这些行业带来了新机会。简单说，贸易协定就是双方互相降低关税、放宽市场准入的安排，让企业更容易把货卖到对方那里。这次签下来，被视为一次重大的外交和经贸政策进展。对普通人来说，这意味着相关行业可能多出订单和就业机会，但具体怎么落地、哪些商品先受益，还要看后续执行。"
+      "title": "美国国会推翻特朗普否决 爱泼斯坦档案法案生效",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "text": "美国国会这次罕见地跨党派联手，推翻了特朗普总统的否决，让《爱泼斯坦档案透明法案II》正式生效。众议院投票是415票对5票，参议院是98票对1票，这是特朗普第二任期里第一次否决被国会推翻。特朗普之前说，这个法案会危及受害者隐私。司法部长布兰奇也表示，可能就部分条款诉诸法庭。那这个法案到底要干什么？它要求司法部公开更多和已故性犯罪者杰弗里·爱泼斯坦相关的文件，还允许受害者、国会议员和州政府，就他们认为被非法扣留或涂黑的文件起诉司法部。其实2025年通过的法律已经要求公布大量材料，但仍有部分被扣留。法案生效后，一名爱泼斯坦案受害者立即起诉了司法部长布兰奇和司法部，要求披露未公开文件。接下来，司法部会不会继续扣留文件，以及法庭怎么判，都会直接影响公众能看到多少真相。"
     },
     {
       "type": "story",
       "article_index": 6,
       "category": "国际政治",
-      "title": "美国宣布终止苏丹国民临时保护身份",
-      "source_url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
-      "text": "美国国土安全部宣布，终止苏丹国民的临时保护身份，也就是TPS。大约2018名已经获批的受益人，保护将在2027年2月16日到期。国土安全部长说，苏丹“不再符合法律要求”。TPS是一种人道性质的居留许可，让因战乱或灾害无法安全回国的人暂时留在美国。苏丹从1997年起就因为武装冲突获得这项保护，之后大约延期了16次。批评者担心，把人遣返回战乱地区会有风险。苏丹目前正面临严重人道危机，近1950万人处于急性粮食不安全状态。这也是特朗普政府削减TPS计划的最新一步。对这批受益人来说，保护到期后就得面对去留问题。"
+      "title": "美官员称古巴政府成员向华盛顿寻求安全离境协助",
+      "source_url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
+      "text": "一名美国官员向法新社透露，古巴政府成员已经接触华盛顿，寻求帮助获得安全离境通道。这个说法出现之前，已经有报道称特朗普政府正在加大施压，考虑迫使古巴领导层流亡，或者在年底前采取军事行动。古巴总统迪亚斯-卡内尔警告说，针对古巴的侵略威胁真实且不断增长。《纽约时报》上周报道，至少三名、最多六名哈瓦那官员被提供前往土耳其的流亡安排，其中包括迪亚斯-卡内尔和前总统劳尔·卡斯特罗。《大西洋月刊》援引六名知情人士称，一项旨在改变古巴高层领导的军事行动计划，正等待国务卿鲁比奥和特朗普批准。特朗普本人淡化了即将推翻古巴政府的报道，但说该国处境艰难。这些消息目前都来自匿名官员和媒体报道，还没有得到官方证实，但已经让外界关注古巴局势会不会进一步升级。"
     },
     {
       "type": "story",
       "article_index": 7,
       "category": "国际政治",
-      "title": "乌干达逮捕前陆军参谋长 控以颠覆罪",
-      "source_url": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
-      "text": "乌干达逮捕了一名反对派人物，此人曾是陆军参谋长，现在被控以颠覆罪。同一篇报道还提到，刚果（金）的武装组织FRN，也就是原来叫M23的那个，已经推进到乌维拉镇几公里范围内。报道没有披露被捕者的姓名，也没有说具体指控细节或庭审安排。颠覆罪通常指试图推翻政府的罪行，在不少国家属于重罪。FRN原称M23，它向乌维拉推进，是刚果（金）东部安全局势的最新动向。这两件事放在一起看，一边是乌干达国内对反对派的司法动作，一边是邻国东部武装冲突逼近城镇。对当地居民来说，安全形势和政局走向都值得继续关注。"
+      "title": "突尼斯民众纪念阿拉伯之春16周年 抗议经济恶化",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+      "text": "突尼斯民众在阿拉伯之春16周年之际走上街头，抗议总统赛义德治下生活条件恶化、自由受限。抗议发生在突尼斯市中心，民众同时表达了对经济停滞的不满。阿拉伯之春始于2010年底的突尼斯，当时民众抗议引发地区动荡，如今16年过去，周年示威反映出赛义德执政下的社会矛盾。对普通突尼斯人来说，经济停滞意味着就业和收入压力，自由受限则关系到表达和公共生活的空间。这次抗议把这两类不满放在一起，说明纪念活动已经不只是回顾历史，也是在表达当下的诉求。目前素材没有提供抗议规模或政府回应的更多细节，后续局势如何发展还需要观察。"
     },
     {
       "type": "story",
       "article_index": 8,
       "category": "国际政治",
-      "title": "真主党支持者封锁垃圾填埋场 贝鲁特垃圾堆积",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-      "text": "黎巴嫩首都贝鲁特的垃圾收集服务停了，垃圾在街头越堆越多。原因是真主党的支持者封锁了一处垃圾填埋场的通道，清运车辆进不去。垃圾填埋场就是集中堆放和处理生活垃圾的地方，通道一堵，整个清运链条就断了。这件事凸显的是黎巴嫩在政治僵局下的公共服务危机。政治僵局意味着各派别谈不拢，政府难以正常运转，连垃圾清运这种日常事务都会受影响。对贝鲁特居民来说，街头垃圾堆积不只是看着糟，还可能带来卫生和气味问题。目前报道没有说封锁会持续多久，也没有给出恢复清运的时间表。"
+      "title": "国际特赦组织报告称美军将人员藏匿于海湾酒店“很可能”违反战争法",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+      "text": "国际特赦组织发布报告称，美军在对伊朗作战初期，把人员从基地转移到海湾地区的酒店和出租公寓，并认为此举很可能违反国际人道法，也违反五角大楼自身的战争法标准。报告说，部分美国海军第五舰队人员被从巴林麦纳麦的营房转移到附近酒店等人口稠密区，而不是偏远军事地点。报告也指出，部分转移看似合法，比如科威特的美军人员被转移到沙漠地区。国际人道法要求冲突方采取可行的预防措施保护平民，包括在存在其他选择时，避免把军事人员置于人口稠密区。美国国防部一名官员表示，该部门拒绝就外部组织的报告置评。这份报告的影响在于，它把美军人员安置方式放到了战争法审查的聚光灯下，但报告使用的是很可能这样的判断，并不是最终法律结论。"
     },
     {
       "type": "story",
       "article_index": 9,
       "category": "国际政治",
-      "title": "教皇利奥与以色列总统通话 关切加沙与西岸局势",
-      "source_url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
-      "text": "教皇利奥十四世和以色列总统赫尔佐格通了电话，谈的是加沙地带的人道危机，以及约旦河西岸针对平民的暴力。梵蒂冈的声明说，教皇对加沙的人道紧急状况和西岸反复发生的针对平民的暴力行为表达了关切，并希望恢复外交对话，实现地区公正持久的和平。赫尔佐格则表示，他重申谴责近期圣地基督教场所遭到的暴力袭击，并强调以色列保障所有信仰群体的宗教自由。这次通话的背景是加沙人道局势持续紧张，西岸也多次发生针对平民的暴力事件。对当地民众来说，宗教领袖和政要的沟通能不能推动局势缓和，还要看后续有没有实际的外交动作。"
+      "title": "加拿大总理卡尼呼吁为AI网络攻击做好准备",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+      "text": "加拿大总理卡尼就政府发布的数字中断应对指南表示，AI等技术带来的网络威胁，可能导致城市中心等地区在一段时间内断电或网络中断，公众需要做好准备。他强调，这是为可能发生的情况做规划，不是必然会发生。加拿大政府建议民众储备应急现金，并打印必要的财务和医疗信息。卡尼说，这类指南已经存在十余年，并定期更新。背景是，加拿大政府11月30日宣布在其网络中发现未授权活动，并归因于恶意网络威胁行为者。加拿大全球事务部报告，多达12.5万份文件被泄露，4600人和实体受影响，部分政府网站因此暂时下线。对普通人来说，这份指南的实际影响是提醒大家，在手机支付和网络服务可能中断时，现金和纸质信息仍能派上用场。"
     },
     {
       "type": "story",
       "article_index": 10,
       "category": "娱乐文化",
-      "title": "HBO《哈利·波特》剧集伦敦全球首映 圣诞上线",
-      "source_url": "https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/",
-      "text": "HBO的《哈利·波特》剧集在伦敦莱斯特广场举行了全球首映，现场放映了前两集，新演员阵容也首次亮相。多米尼克·麦克劳克林饰演哈利，帕帕·埃西杜饰演斯内普。前两集会在圣诞节当天上线HBO和HBO Max。这是《哈利·波特》系列第一次被改编成电视剧，原电影制片人大卫·海曼也回归参与制作。首映现场有抗议者，就原作者J.K.罗琳在性别议题上的立场表达反对。剧集计划在全球110多个地区播出。对观众来说，这意味着除了电影版，接下来还能在流媒体上看到更长的剧集版本，但围绕原作者的争议也会继续伴随这部作品。"
+      "title": "《Digger》入围五项奥斯卡短名单 重回最佳影片讨论",
+      "source_url": "https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/",
+      "text": "第99届奥斯卡的短名单刚公布，伊纳里图执导、汤姆·克鲁斯主演的讽刺片《Digger》一口气进了五个类别，包括摄影、化妆与发型、原创配乐、音效和视觉效果。这部片子口碑并不好，全球票房大约5100万美元，制作成本却据报高达1.8亿美元，本来已经没什么声音，现在因为工艺类别的认可，又回到了最佳影片的讨论里。为什么几个技术奖能带出最佳影片？Variety给了一个参照：从2022年颁奖礼以来，同时进入化妆与发型、配乐、音效和视觉效果这四项短名单的八部影片里，有五部拿到了最佳影片提名，其中非续集影片五部全部入围，而《Digger》是原创作品。摄影短名单去年十部最佳影片提名影片里有九部在列。目前它在Variety的最佳影片预测里排第十，路径很窄，但并非不可能。"
     },
     {
       "type": "story",
       "article_index": 11,
       "category": "娱乐文化",
-      "title": "吉米·坎摩尔与迪士尼续约一年 伴随预算削减",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/jimmy-kimmel-live-extends-abc-deal-with-budget-cuts-1236778701/",
-      "text": "吉米·坎摩尔和迪士尼谈成了续约，他的《吉米·坎摩尔直播秀》会再延长一年，至少播到2028年5月。不过节目要削减预算：明年夏天不再播新集，改播重播，坎摩尔本人也会降薪。深夜脱口秀这几年经营压力不小，CBS此前就因为每年亏损4000万美元，取消了《斯蒂芬·科尔伯特深夜秀》。坎摩尔和特朗普长期对立，他的节目在2025年秋季还曾被迪士尼短暂停播过几晚。对观众来说，节目虽然保住了，但夏天会看到重播，制作规模也可能收紧。"
+      "title": "《镀金时代》第四季收视再创新高",
+      "source_url": "https://variety.com/2026/tv/news/gilded-age-viewership-high-season-4-episode-7-1236978487/",
+      "text": "HBO的《镀金时代》第四季第七集上线头三天，跨平台吸引了540万美国观众，刷新了这部剧的收视纪录，比两周前第六集创下的520万还高。HBO说，第四季目前平均每集跨平台观众达到770万。这部剧已经续订第五季，收视在播出后期还在往上走，第三季也曾连续五周刷新纪录。对一部已经进入第四季的剧来说，这种后程发力并不常见，说明观众不是开播时来一波就走，而是持续在追。对HBO来说，这既是续订第五季的底气，也意味着这部剧在流媒体竞争里仍然有稳定的号召力。"
     },
     {
       "type": "story",
       "article_index": 12,
       "category": "娱乐文化",
-      "title": "Dropout取消播出11季的《Um, Actually》",
-      "source_url": "https://variety.com/2026/digital/news/um-actually-canceled-dropout-1236977215/",
-      "text": "Dropout确认取消《Um, Actually》，这档节目已经播了11季。平台发言人说，节目多年来是支柱，但在11季和数千小时冷知识内容之后，他们想尝试不同方向，优先做新剧集。主持人Ify Nwadiwe也在社交媒体上表示，Dropout决定不再推进这档节目。《Um, Actually》2015年作为CollegeHumor YouTube频道的网络节目推出，2018年成为Dropout原创节目。它的形式是让嘉宾纠正关于电影、电视、电子游戏等流行文化的错误陈述。创作者Mike Trapp主持了前八季，2023年卸任，Ify Nwadiwe随后主持最后三季，Brian David Gilbert担任事实核查员。对老观众来说，这是一档陪伴多年的节目正式收尾。"
+      "title": "《幸存者》第51季决出首位“开放时代”冠军",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-winner-sharonda-interview-1236779476/",
+      "text": "《幸存者》第51季决出了冠军，Sharonda Cox以9比0的全票陪审团投票胜出，成为这个节目“开放时代”的第一位冠军。她在采访里说，自己是靠倾听和建立关系赢得信任的，全票的结果让她自己都感到意外。这里说的陪审团投票，是《幸存者》的决赛机制：被淘汰的选手组成陪审团，投票决定谁拿冠军，所以9比0意味着所有投票者都选了她。Cox在决赛中强调自己和选手建立了真实联系，还提到电影《隐藏人物》帮她讲清了自己的策略。作为美国长期播出的真人秀竞赛节目，《幸存者》这次的全票冠军，也让“开放时代”的第一季有了一个很明确的收尾。"
     },
     {
       "type": "story",
       "article_index": 13,
       "category": "娱乐文化",
-      "title": "Netflix绿灯改编Ana Huang小说《Twisted Love》",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-ana-huang-twisted-love-adaptation-1236778670/",
-      "text": "Netflix宣布批准把Ana Huang的畅销小说《Twisted Love》改编成七集剧集。Kelli Breslin将担任剧集主管、编剧和执行制片人。这部剧改编自Huang的“Twisted”系列首部作品，讲的是Ava和她哥哥的好友Alex Volkov之间的一段禁忌恋情。《Twisted Love》是BookTok上的热门作品，这次改编也是Netflix把热门言情小说转成剧集的最新动作。Netflix还在推进Carly Fortune的《This Summer Will Be Different》和Grace Hannah的《Icebreaker》等言情小说改编项目。Emily Levitan和Huang将担任执行制片人。对原著读者来说，这意味着书里的故事会以七集剧集的形式搬上屏幕。"
+      "title": "NBC开发半小时喜剧《Safety First》 丹尼斯·利瑞与杰克·利瑞监制",
+      "source_url": "https://deadline.com/2026/12/nbc-developing-series-safety-first-1237253669/",
+      "text": "NBC正在开发一部半小时喜剧，叫《Safety First》，由Chelsea Frei和Sierra Ornelas共同创作，Universal Television制作。Denis Leary和Jack Leary会通过Amoeba Pictures担任执行制片人，Frei和Ornelas也参与执行制片。剧情讲的是一名建筑工人和女儿通过组建乐队重新建立联系。对Frei来说，这是她第一次参与电视开发项目；Ornelas此前担任过Peacock剧集《Rutherford Falls》的剧集主管；Denis Leary则以《Rescue Me》等作品为人熟知。目前这只是开发阶段，离真正播出还有距离，但父女关系加乐队这个设定，加上利瑞父子的参与，已经让这部剧有了明确的看点。"
     },
     {
       "type": "story",
       "article_index": 14,
-      "category": "娱乐文化",
-      "title": "《Josephine》剧本披露：导演将童年创伤化为成长剧情片",
-      "source_url": "https://deadline.com/2026/12/josephine-script-read-the-screenplay-beth-de-araujo-1237252049/",
-      "text": "心理剧情片《Josephine》的剧本最近被Deadline的“读剧本”专题介绍。影片由编剧兼导演Beth de Araújo执导，新人Mason Reeves与Channing Tatum、Gemma Chan主演。故事以旧金山为背景，讲8岁女孩Josephine在晨跑时目睹一名女子遭性侵，纯真被击碎，并逐渐对暴力本质产生好奇。她后来成为即将开庭案件的关键证人，剧本把司法系统的复杂性和孩子对正义的理解放在一起。这是半自传作品，取材于de Araújo童年时与父亲在旧金山金门公园跑步时打断一起性侵的经历，历时11年完成。影片在2026年圣丹斯电影节美国剧情片竞赛单元全球首映，获得评审团大奖和观众奖，之后由Sumerian Pictures购得美国发行权，并于11月20日在院线上映。"
+      "category": "消费科技",
+      "title": "苹果与美光达成85亿美元美国产存储芯片协议",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "text": "苹果和美光宣布扩大合作，要把美国本土生产的LPDDR5X内存用在苹果自研的蜂窝调制解调器上，预计2028年开始生产。美光会向弗吉尼亚州马纳萨斯的现有工厂追加超过10亿美元投资，双方所说的“直接财务承诺”合计约85亿美元，和内存采购挂钩。LPDDR5X是一种低功耗内存，常用于手机等移动设备。这是美国第一次生产这种内存，会采用该厂已经用于DDR4的1α工艺，生产预计持续到2030年以后。这项协议属于苹果四年6000亿美元美国制造计划的一部分。苹果CEO John Ternus表示，消费产品的内存供应仍然紧张，这次合作是生产美国产内存的一步。"
     },
     {
       "type": "story",
       "article_index": 15,
       "category": "消费科技",
-      "title": "谷歌与FTC达成10亿美元和解 学校可关闭AI搜索",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "text": "谷歌同意支付10亿美元，了结美国联邦贸易委员会关于它向13岁以下用户推出Gemini并收集儿童数据的指控。这是FTC所说的违反《儿童在线隐私保护规则》的最高罚款。规则要求面向儿童的服务在收集个人信息前取得家长同意，谷歌被指没有做到。和解要求谷歌删除未经家长同意收集的儿童个人信息，并允许家长和学校使用不含AI模式的搜索。谷歌说，未来数月K-12学校管理员可以选择不含AI Overviews、AI Mode和Lens的搜索版本，家长也能通过Family Link为子女账户做同样设置，Gemini默认保持关闭。对普通家庭来说，这意味着孩子用的搜索可以更干净，学校也能主动关掉AI功能。不过，谷歌仍要支付这笔罚款，说明儿童数据合规的代价正在变高。"
+      "title": "iPhone 6s Plus与XS Max被苹果列入停产产品",
+      "source_url": "https://www.ithome.com/1/043/793.htm",
+      "text": "如果你手里还留着一台iPhone 6s Plus或者XS Max，现在得留意了。苹果更新了支持文档，把这两款机型正式列入了停产产品名单。所谓停产产品，就是苹果停止发售已经超过七年的设备。一旦进了这个名单，苹果就不再提供任何硬件服务，连服务商也订不到配件了。这两款手机的来路不太一样。iPhone 6s Plus是2015年和6s一起发布的，iPhone XS Max则是2018年9月推出的。有意思的是，尺寸更小的iPhone 6s和iPhone XS因为销售周期更长，目前还留在经典产品名单上，待遇比大屏版本好一些。对普通用户来说，这意味着如果你的6s Plus或XS Max出了硬件问题，官方渠道基本帮不上忙了，只能考虑第三方维修或者换新机。"
     },
     {
       "type": "story",
       "article_index": 16,
       "category": "消费科技",
-      "title": "Meta的AI代理Muse开始在美国智能眼镜上测试推出",
-      "source_url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-      "text": "Meta的AI代理Muse开始以测试版形式在美国的Meta智能眼镜上推出。用户可以在Meta Glasses、Ray-Ban Meta或Oakley Meta眼镜上选择用Muse替代默认的Meta AI助手。Muse能延续跨设备对话历史，也能连接第三方服务，但暂时不支持音乐、通话、实时AI、自动拍摄和导航等部分Meta AI功能。因为眼镜一次只能运行一个助手，用户需要在设置里手动切换。Muse的使用受每周免费额度限制，超出后要订阅Meta AI，也可以一次性购买额外的Muse token。Meta首席执行官扎克伯格称，Muse是公司从这款产品获利计划的核心。智能眼镜此前因容易被用于偷拍而受到批评，Meta已更新固件，如果用户试图遮挡录制指示灯，摄像头就会被禁用。对用户来说，这是多了一个AI助手选择，但也要接受额度和订阅的限制。"
+      "title": "iPad mini（A20 Pro）获iFixit 5分可维修性评分",
+      "source_url": "https://www.ithome.com/1/043/797.htm",
+      "text": "苹果的iPad mini（A20 Pro）最近被维修机构iFixit拆了个底朝天，结果拿到了5分，满分10分，评价是相当不错。整个拆解过程大概只花了5分钟，因为整机大量使用了标准的十字螺丝，这对想自己动手修东西的人来说是个好消息。不过iFixit也指出了问题：维修人员必须先拆掉屏幕才能碰到内部组件，这就有损坏屏幕的风险。而且就算打开了设备，也得先断开电池排线，再去动屏幕排线，顺序不能错。5分这个成绩说明苹果在可维修性上确实做了改进，但离满分还有距离。对普通用户来说，这意味着以后修这台平板的门槛可能比前几代低一些，但屏幕依然是维修时最脆弱的一环。"
     },
     {
       "type": "story",
       "article_index": 17,
       "category": "消费科技",
-      "title": "ChatGPT新界面Skydive可代操作电脑 安全隐私风险引关注",
-      "source_url": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
-      "text": "OpenAI为ChatGPT推出新界面Skydive，用户可以通过语音或文字指令，让ChatGPT操作整台电脑。OpenAI称它的响应速度比旧版电脑操作功能快17倍。但报道指出，让AI代理接入系统存在误删文件、误发信息和隐私泄露等风险。Skydive需要实时获取桌面画面和麦克风权限。OpenAI表示不保存视频或音频，也不用于训练，但可能保存使用记录的文本。OpenAI还说，在永久删除文件或发送消息前会暂停，供用户审核。不过演示视频把它宣传为可以在做其他事时使用电脑，这和需要密切监视存在矛盾。这项功能对行动不便的人有潜在价值，但普通用户也要想清楚，把电脑交给AI操作，意味着要给它很大的权限。"
+      "title": "纽约市通过《配送保护法》限制亚马逊对配送司机控制",
+      "source_url": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
+      "text": "纽约市议会通过了一部《配送保护法》，目标很明确，就是限制亚马逊对市内分包配送服务的控制。修订后的法案给了亚马逊几个选择：申请新营业执照时，可以直接雇佣司机，也可以用独立承包商，或者跟UPS这类成熟配送商合作，还可以继续用分包商，但必须给分包商完全自主权。亚马逊之前警告说，这部法会迫使他们每单加收最高5美元的费用，甚至可能迁出纽约市，还称会影响5000个岗位和40多家配送企业。市议员Tiffany Cabán则表示，最后一公里配送行业长期缺乏监管，这部法要求配送公司安全运营、尊重工人。芝加哥市议会也在考虑类似法案。对纽约的消费者来说，短期内可能要关注配送费用会不会上涨。"
     },
     {
       "type": "story",
       "article_index": 18,
       "category": "消费科技",
-      "title": "Spotify为Audiobooks+新增每月30小时听书套餐",
-      "source_url": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
-      "text": "Spotify宣布为Audiobooks+新增每月30小时听书套餐，是基础套餐时长的两倍。Premium订阅本身包含15小时，组合后可以达到45小时。平台同时推出包含超过1万本有声书的Unlimited Listening Catalog，收听这些书不计入订阅时长。据TechCrunch报道，新的30小时套餐月费20美元，15小时套餐仍为12美元。Spotify还推出了家庭和学生套餐，但暂时不在美国提供。对喜欢听书的人来说，这次变化主要是时长和书库的扩充，尤其是那个不计时长的目录，适合长时间连续收听。不过，套餐价格和地区限制也需要留意，不是所有用户都能马上用上全部选项。"
+      "title": "OpenAI据报推迟智能音箱发布并考虑商用",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "text": "据The Information援引匿名知情人士报道，OpenAI已经推迟了自家智能音箱的发布，最早可能要到3月或4月才能见到。报道说延期跟供应链复杂性有关，而且这款设备有一部分是面向企业用途打造的。报道还提到，OpenAI原本计划在2026年下半年展示一款新设备，但这个计划已经取消了。这款智能音箱据称会运行电池，支持更高级的模型进行交互，定价可能超过300美元。另外，报道还提到苹果正就硬件商业秘密起诉OpenAI，而OpenAI在11月的反诉中称，一家硬件供应商因为担心失去苹果业务而停止了与他们的合作。这些信息目前都来自匿名消息源，OpenAI官方还没有确认。"
     },
     {
       "type": "story",
       "article_index": 19,
-      "category": "消费科技",
-      "title": "特斯拉申请加州无人驾驶测试许可",
-      "source_url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-      "text": "特斯拉已向加州机动车辆管理局申请无人驾驶测试许可，该局确认正在审核。这是特斯拉在加州推出商业robotaxi服务的漫长监管流程中的第二步。获得许可后，特斯拉可以在测试中移除车内的人类安全员。目前特斯拉持有的是允许有人类驾驶员在车内测试自动驾驶技术的许可。要真正运营robotaxi业务，还需要取得部署许可，以及加州公共事业委员会的网约车许可。简单说，robotaxi就是没有司机、靠自动驾驶载客的网约车服务。对加州乘客来说，特斯拉离商业运营还有几步要走，但这次申请意味着它开始推进移除安全员的测试，这是从有人监督走向无人驾驶的关键一环。"
+      "category": "Apple",
+      "title": "AirPods Pro听力测试与助听功能登陆墨西哥",
+      "source_url": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/",
+      "text": "苹果把AirPods Pro 2和AirPods Pro 3的听力测试与助听功能带到了墨西哥。用户需要把耳机连接到运行iOS 26或更高版本的iPhone上，测试频率范围是250赫兹到8千赫兹。测试过程是通过不同频率和音量的提示音来评估双耳听力，你听到声音就点一下iPhone屏幕。如果结果显示轻度到中度听力损失，就可以在支持地区开启助听功能。这个功能会利用测试数据增强缺失的频率，帮你听清人声和其他声音。苹果还提供了一个Media Assist选项，可以针对音乐、视频和通话做调整。目前听力健康功能已经在超过160个国家提供，墨西哥是新增的一个。对当地用户来说，这意味着不用跑医院，在家就能做个初步的听力筛查。"
     },
     {
       "type": "story",
       "article_index": 20,
       "category": "Apple",
-      "title": "Vision Pro零售与线上库存骤减 苹果收缩硬件开发",
-      "source_url": "https://appleinsider.com/articles/26/12/16/apple-vision-pro-in-very-short-supply-at-retail-and-online?utm_source=rss",
-      "text": "苹果的Vision Pro，现在在美国只剩三家零售门店能到店取货，线上库存也卡得很紧。但这次缺货，恐怕不是新品要来的信号。彭博周三报道说，苹果已经大幅收缩Vision Pro的硬件开发，连这个设备的软件项目也取消了。过去大约两年，内存和闪存价格一路飙升，缺货已经不再意味着产品即将更新。换句话说，货架上没货，可能只是因为苹果不打算继续大投入了。Vision Pro是苹果的头显设备，主打空间计算，售价不低。现在硬件开发收缩、软件项目取消，对已经买了设备的人来说，后续功能更新和生态支持可能会变慢。对还在观望的消费者，这更像一个提醒：这条产品线的走向，已经不像刚发布时那么明确了。"
+      "title": "苹果与谷歌合作让Gemma模型用上Apple Neural Engine",
+      "source_url": "https://appleinsider.com/articles/26/12/17/faster-more-efficient-local-ai-models-for-mac-built-by-apple-google-collaboration?utm_source=rss",
+      "text": "苹果和谷歌这次合作，让谷歌的Gemma模型能用上苹果芯片里的神经网络引擎。简单说，就是Mac上跑本地AI会更快，也更省电。报道提到，Gemma模型现在可以调用Apple Neural Engine，也就是苹果芯片专门负责AI计算的硬件单元，长上下文摘要这类任务在Mac上处理起来效率更高。背景是，Siri AI和Apple Intelligence已经提供了不少AI功能，Mac用户本来就有更多本地AI选择。这次合作的意义在于，本地AI运行效率提升之后，用户处理长文档、做摘要时，不必完全依赖云端，速度和能耗表现都会更好。来源是AppleInsider。"
     },
     {
       "type": "story",
       "article_index": 21,
       "category": "Apple",
-      "title": "苹果扩大与美光合作 在美生产LPDDR5X内存",
-      "source_url": "https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us?utm_source=rss",
-      "text": "苹果和美光扩大了合作，未来几年总额大约85亿美元，用来在美国本土制造内存。新协议的重点，是给苹果的蜂窝基带开发内存方案，采用美光的1-alpha工艺。这也是美国第一次生产LPDDR5X内存。简单说，基带是手机里负责蜂窝通信的芯片，内存则是它运行时要用的存储。把这块制造放到美国，是苹果供应链本土化的一个重要动作。报道没有说明协议的具体时间表。对普通用户来说，短期内不一定能直接感受到变化，但长期看，关键零部件在美国生产，可能影响供应稳定性和成本结构。85亿美元不是小数目，也说明苹果正在把更多制造环节往美国挪。"
+      "title": "iOS 27.3为iCloud+订阅者新增两项AI权益",
+      "source_url": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/",
+      "text": "iOS 27.3给iCloud+订阅者加了两项AI权益。第一，多数套餐的AI功能每日使用上限提高了；第二，200GB及以上套餐还能在快捷指令里用Cloud Pro模型。这里说的每日上限，针对的是依赖服务器模型的AI功能，比如复杂的Siri AI请求、Image Playground和部分照片编辑工具。多数iCloud+套餐都能拿到更高额度，只有每月0.99美元那档除外。快捷指令里的“Use Model”操作现在可以选Cloud、Cloud Pro、On-Device和ChatGPT，其中Cloud Pro只对200GB及以上套餐开放，存储套餐越高，访问额度也越多。对普通用户来说，这意味着订阅iCloud+之后，每天能用更多云端AI功能，大容量套餐还能在自动化流程里调用更强的模型。来源是9to5Mac。"
     },
     {
       "type": "story",
       "article_index": 22,
       "category": "Apple",
-      "title": "巴西签署数字服务税法律 最高征5%",
-      "source_url": "https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue/",
-      "text": "巴西代理总统阿尔克明签署了一项新法律，对应用商店、数字广告等数字服务收入，最高征收5%的CIDE-Digital税，2027年4月1日生效。适用门槛是：全球年收入至少7.5亿欧元，并且上一自然年度在巴西相关数字服务总收入至少1亿雷亚尔。对苹果来说，税基是它在App Store交易中收取的佣金。这项法律由国会通过后签署，没有遭到否决，属于政府增加收入、削减公共支出的一揽子措施之一。法律还允许对在巴西大量正式雇佣员工的企业，最高减免75%的税率，具体标准要等后续法规确定。对开发者来说，这意味着平台在巴西的运营成本可能上升，最终会不会转嫁到应用价格上，还要看苹果怎么应对。"
+      "title": "苹果首款折叠机iPhone Duo获MKBHD年度手机奖",
+      "source_url": "https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/",
+      "text": "科技博主Marques Brownlee把苹果首款折叠机iPhone Duo评为了MKBHD年度手机。有意思的是，它没拿到最佳折叠手机奖，却拿了年度最高奖项。报道说，iPhone Duo的开合动画、可变重量铰链，还有减少折痕可见度的哑光内屏，让它在发布后一直主导智能手机讨论。Brownlee的评选更多是看这款手机对行业的整体影响，而不是跟竞品直接比参数。最佳折叠手机奖给了三星Galaxy Z Fold 8。对听众来说，这个结果说明，年度奖不一定是选配置最强的，而是选对市场影响最大的。苹果第一次做折叠机，就靠设计细节和话题度拿下了年度手机。来源是9to5Mac。"
     },
     {
       "type": "story",
       "article_index": 23,
       "category": "Apple",
-      "title": "Epic指控苹果隐瞒12.2万份App Store财务文件",
-      "source_url": "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint?utm_source=rss",
-      "text": "Epic Games和苹果的官司又有了新进展。法院命令苹果提交随机抽样的文件后，Epic称审查发现，苹果故意隐瞒了和App Store佣金相关的财务文件，包括App Store损益表、财务分析，还有佣金方案草稿。Epic说，它审查的3808份文件里，至少390份和诉讼相关，并请求法院命令苹果交出全部非特权文件。苹果要在12月22日前回应。争议的起点是，苹果提出对外部支付链接交易收取5%到15%的佣金，Epic认为苹果不当把超过12.2万份文件列为无关。法官希克森之前下令抽样审查，苹果则说抽样中相关文件比例低，不构成不当行为。这件事关系到App Store抽成到底怎么算，也关系到开发者能不能绕开苹果支付。"
-    },
-    {
-      "type": "story",
-      "article_index": 24,
-      "category": "Apple",
-      "title": "苹果关闭最后剩余的法语德语支持社区论坛",
-      "source_url": "https://www.macrumors.com/2026/12/16/final-apple-support-community-shutdowns/",
-      "text": "苹果宣布，法语和德语版的Support Community客户互助论坛将在12月18日移除，最后发帖日期是12月10日。上个月，苹果已经关闭了英语和其他语言版本，现在访问discussions.apple.com会被重定向到苹果支持主页。Support Community是苹果面向用户的技术支持讨论论坛，用户可以在里面互相解答问题。这次关闭，意味着苹果最后剩余的官方客户互助社区也下线了，客户支持体系进一步收缩。对习惯在论坛里找答案的用户来说，以后可能更多要依赖苹果官方支持页面，或者第三方社区。苹果没有说明关闭的原因，但连续关掉多个语言版本，方向已经很清楚了。"
+      "title": "Apple TV年度首播57部作品 获多项大奖",
+      "source_url": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/",
+      "text": "Apple TV在2026年首播了57部新电影、新剧集，以及回归剧集的新季，是2019年上线以来最繁忙的年份之一。苹果在原创内容上的投入也拿到了回报，包括奥斯卡、艾美奖、格莱美奖和托尼奖等奖项。Apple TV月费14.99美元，也可以通过Apple One订阅。平台上的内容涵盖《Ted Lasso》《Severance》《The Studio》《The Morning Show》《Shrinking》《Silo》等剧集。对观众来说，这意味着Apple TV的内容库在持续扩大，一年57部首播作品，加上奖项认可，说明它不只是靠几部爆款撑场面。如果你在考虑订阅，可以留意这些剧集和电影，再决定要不要通过Apple One打包购买。来源是9to5Mac。"
     },
     {
       "type": "closing",
@@ -216,158 +208,152 @@
   ],
   "sources": [
     {
-      "title": "中美元首迈阿密会晤 美方称愿向中国出口更多芯片",
-      "url": "https://tv.cctv.com/2026/12/16/VIDE0GM6eRahSnK9qlCeFWsA261216.shtml",
+      "title": "中国11月青年失业率降至16.7% 连续三个月回落",
+      "url": "https://www.zaobao.com.sg/news/china/story20261218-10171968",
       "category": "国内新闻"
     },
     {
-      "title": "习近平出席G20峰会 提出能源与创新合作主张",
-      "url": "https://tv.cctv.com/2026/12/16/VIDEFkfekbnfjprJ3OD066Z2261216.shtml",
+      "title": "全年粮食产量14446.9亿斤再创历史新高",
+      "url": "https://tv.cctv.com/2026/12/17/VIDE4oA1WVncE2HhG8eqSUIA261217.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "习近平对高校思想政治工作作出重要指示 部署立德树人工程",
-      "url": "https://tv.cctv.com/2026/12/16/VIDEX1KpwxMPsHJxA6oBNcrt261216.shtml",
+      "title": "快手未履行入网餐饮审查义务 被罚4.17亿元",
+      "url": "https://www.caixin.com/2026-12-17/102516618.html",
       "category": "国内新闻"
     },
     {
-      "title": "中央经济工作会议定调明年主线 首次部署应对AI就业影响",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750051.shtml",
+      "title": "2025年罕见病用药医保支付117亿元 同比增约36%",
+      "url": "https://www.caixin.com/2026-12-18/102516639.html",
       "category": "国内新闻"
     },
     {
-      "title": "哈尔滨濒死病猪宰销产业链曝光 官方成立调查组",
-      "url": "https://www.zaobao.com.sg/news/china/story20261216-10163683",
+      "title": "职工医保个账支付白名单落地 22省份明确支付边界",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34727161",
       "category": "国内新闻"
     },
     {
-      "title": "欧盟与印度签署历时二十年的贸易协定",
-      "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+      "title": "美国国会推翻特朗普否决 爱泼斯坦档案法案生效",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "category": "国际政治"
     },
     {
-      "title": "美国宣布终止苏丹国民临时保护身份",
-      "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+      "title": "美官员称古巴政府成员向华盛顿寻求安全离境协助",
+      "url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
       "category": "国际政治"
     },
     {
-      "title": "乌干达逮捕前陆军参谋长 控以颠覆罪",
-      "url": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
+      "title": "突尼斯民众纪念阿拉伯之春16周年 抗议经济恶化",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "真主党支持者封锁垃圾填埋场 贝鲁特垃圾堆积",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "title": "国际特赦组织报告称美军将人员藏匿于海湾酒店“很可能”违反战争法",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "教皇利奥与以色列总统通话 关切加沙与西岸局势",
-      "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+      "title": "加拿大总理卡尼呼吁为AI网络攻击做好准备",
+      "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "HBO《哈利·波特》剧集伦敦全球首映 圣诞上线",
-      "url": "https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/",
+      "title": "《Digger》入围五项奥斯卡短名单 重回最佳影片讨论",
+      "url": "https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/",
       "category": "娱乐文化"
     },
     {
-      "title": "吉米·坎摩尔与迪士尼续约一年 伴随预算削减",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/jimmy-kimmel-live-extends-abc-deal-with-budget-cuts-1236778701/",
+      "title": "《镀金时代》第四季收视再创新高",
+      "url": "https://variety.com/2026/tv/news/gilded-age-viewership-high-season-4-episode-7-1236978487/",
       "category": "娱乐文化"
     },
     {
-      "title": "Dropout取消播出11季的《Um, Actually》",
-      "url": "https://variety.com/2026/digital/news/um-actually-canceled-dropout-1236977215/",
+      "title": "《幸存者》第51季决出首位“开放时代”冠军",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-winner-sharonda-interview-1236779476/",
       "category": "娱乐文化"
     },
     {
-      "title": "Netflix绿灯改编Ana Huang小说《Twisted Love》",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-ana-huang-twisted-love-adaptation-1236778670/",
+      "title": "NBC开发半小时喜剧《Safety First》 丹尼斯·利瑞与杰克·利瑞监制",
+      "url": "https://deadline.com/2026/12/nbc-developing-series-safety-first-1237253669/",
       "category": "娱乐文化"
     },
     {
-      "title": "《Josephine》剧本披露：导演将童年创伤化为成长剧情片",
-      "url": "https://deadline.com/2026/12/josephine-script-read-the-screenplay-beth-de-araujo-1237252049/",
-      "category": "娱乐文化"
-    },
-    {
-      "title": "谷歌与FTC达成10亿美元和解 学校可关闭AI搜索",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "title": "苹果与美光达成85亿美元美国产存储芯片协议",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
       "category": "消费科技"
     },
     {
-      "title": "Meta的AI代理Muse开始在美国智能眼镜上测试推出",
-      "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+      "title": "iPhone 6s Plus与XS Max被苹果列入停产产品",
+      "url": "https://www.ithome.com/1/043/793.htm",
       "category": "消费科技"
     },
     {
-      "title": "ChatGPT新界面Skydive可代操作电脑 安全隐私风险引关注",
-      "url": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
+      "title": "iPad mini（A20 Pro）获iFixit 5分可维修性评分",
+      "url": "https://www.ithome.com/1/043/797.htm",
       "category": "消费科技"
     },
     {
-      "title": "Spotify为Audiobooks+新增每月30小时听书套餐",
-      "url": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
+      "title": "纽约市通过《配送保护法》限制亚马逊对配送司机控制",
+      "url": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
       "category": "消费科技"
     },
     {
-      "title": "特斯拉申请加州无人驾驶测试许可",
-      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "title": "OpenAI据报推迟智能音箱发布并考虑商用",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
       "category": "消费科技"
     },
     {
-      "title": "Vision Pro零售与线上库存骤减 苹果收缩硬件开发",
-      "url": "https://appleinsider.com/articles/26/12/16/apple-vision-pro-in-very-short-supply-at-retail-and-online?utm_source=rss",
+      "title": "AirPods Pro听力测试与助听功能登陆墨西哥",
+      "url": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/",
       "category": "Apple"
     },
     {
-      "title": "苹果扩大与美光合作 在美生产LPDDR5X内存",
-      "url": "https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us?utm_source=rss",
+      "title": "苹果与谷歌合作让Gemma模型用上Apple Neural Engine",
+      "url": "https://appleinsider.com/articles/26/12/17/faster-more-efficient-local-ai-models-for-mac-built-by-apple-google-collaboration?utm_source=rss",
       "category": "Apple"
     },
     {
-      "title": "巴西签署数字服务税法律 最高征5%",
-      "url": "https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue/",
+      "title": "iOS 27.3为iCloud+订阅者新增两项AI权益",
+      "url": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/",
       "category": "Apple"
     },
     {
-      "title": "Epic指控苹果隐瞒12.2万份App Store财务文件",
-      "url": "https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint?utm_source=rss",
+      "title": "苹果首款折叠机iPhone Duo获MKBHD年度手机奖",
+      "url": "https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/",
       "category": "Apple"
     },
     {
-      "title": "苹果关闭最后剩余的法语德语支持社区论坛",
-      "url": "https://www.macrumors.com/2026/12/16/final-apple-support-community-shutdowns/",
+      "title": "Apple TV年度首播57部作品 获多项大奖",
+      "url": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/",
       "category": "Apple"
     }
   ],
-  "audio_url": "podcast/c57b5c583993790c.mp3",
+  "audio_url": "podcast/9705584fd5a8528c.mp3",
   "article_audio": {
-    "0": "podcast/c57b5c583993790c/article-01.mp3",
-    "1": "podcast/c57b5c583993790c/article-02.mp3",
-    "2": "podcast/c57b5c583993790c/article-03.mp3",
-    "3": "podcast/c57b5c583993790c/article-04.mp3",
-    "4": "podcast/c57b5c583993790c/article-05.mp3",
-    "5": "podcast/c57b5c583993790c/article-06.mp3",
-    "6": "podcast/c57b5c583993790c/article-07.mp3",
-    "7": "podcast/c57b5c583993790c/article-08.mp3",
-    "8": "podcast/c57b5c583993790c/article-09.mp3",
-    "9": "podcast/c57b5c583993790c/article-10.mp3",
-    "10": "podcast/c57b5c583993790c/article-11.mp3",
-    "11": "podcast/c57b5c583993790c/article-12.mp3",
-    "12": "podcast/c57b5c583993790c/article-13.mp3",
-    "13": "podcast/c57b5c583993790c/article-14.mp3",
-    "14": "podcast/c57b5c583993790c/article-15.mp3",
-    "15": "podcast/c57b5c583993790c/article-16.mp3",
-    "16": "podcast/c57b5c583993790c/article-17.mp3",
-    "17": "podcast/c57b5c583993790c/article-18.mp3",
-    "18": "podcast/c57b5c583993790c/article-19.mp3",
-    "19": "podcast/c57b5c583993790c/article-20.mp3",
-    "20": "podcast/c57b5c583993790c/article-21.mp3",
-    "21": "podcast/c57b5c583993790c/article-22.mp3",
-    "22": "podcast/c57b5c583993790c/article-23.mp3",
-    "23": "podcast/c57b5c583993790c/article-24.mp3",
-    "24": "podcast/c57b5c583993790c/article-25.mp3"
+    "0": "podcast/9705584fd5a8528c/article-01.mp3",
+    "1": "podcast/9705584fd5a8528c/article-02.mp3",
+    "2": "podcast/9705584fd5a8528c/article-03.mp3",
+    "3": "podcast/9705584fd5a8528c/article-04.mp3",
+    "4": "podcast/9705584fd5a8528c/article-05.mp3",
+    "5": "podcast/9705584fd5a8528c/article-06.mp3",
+    "6": "podcast/9705584fd5a8528c/article-07.mp3",
+    "7": "podcast/9705584fd5a8528c/article-08.mp3",
+    "8": "podcast/9705584fd5a8528c/article-09.mp3",
+    "9": "podcast/9705584fd5a8528c/article-10.mp3",
+    "10": "podcast/9705584fd5a8528c/article-11.mp3",
+    "11": "podcast/9705584fd5a8528c/article-12.mp3",
+    "12": "podcast/9705584fd5a8528c/article-13.mp3",
+    "13": "podcast/9705584fd5a8528c/article-14.mp3",
+    "14": "podcast/9705584fd5a8528c/article-15.mp3",
+    "15": "podcast/9705584fd5a8528c/article-16.mp3",
+    "16": "podcast/9705584fd5a8528c/article-17.mp3",
+    "17": "podcast/9705584fd5a8528c/article-18.mp3",
+    "18": "podcast/9705584fd5a8528c/article-19.mp3",
+    "19": "podcast/9705584fd5a8528c/article-20.mp3",
+    "20": "podcast/9705584fd5a8528c/article-21.mp3",
+    "21": "podcast/9705584fd5a8528c/article-22.mp3",
+    "22": "podcast/9705584fd5a8528c/article-23.mp3",
+    "23": "podcast/9705584fd5a8528c/article-24.mp3"
   },
   "tts_model": "qwen-audio-3.1-tts-flash",
   "tts_voice": "longshuo_v3.1",
