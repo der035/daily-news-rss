@@ -36,6 +36,52 @@
   const archived = /^\/edition-/.test(location.pathname);
   const publishedDate = date.textContent.trim().replaceAll('.', '-');
 
+  // A Home Screen app can resume a live document without navigating again.
+  if (/^\/(?:index\.html)?$/.test(location.pathname)) {
+    const update = document.createElement('a');
+    update.className = 'edition-entry';
+    update.textContent = '有新版 · 查看最新一期';
+    update.hidden = true;
+    update.setAttribute('aria-label', '有新版，查看最新一期');
+    button.after(update);
+
+    let lastCheckAt = 0;
+    let checking = false;
+    const editionDate = value => {
+      const day = value?.trim().replaceAll('.', '-');
+      return /^\d{4}-\d{2}-\d{2}$/.test(day ?? '') ? day : '';
+    };
+    async function checkLatestEdition() {
+      if (document.visibilityState !== 'visible' || checking || Date.now() - lastCheckAt < 30000) return;
+      const current = editionDate(date.textContent);
+      if (!current) return;
+      checking = true;
+      lastCheckAt = Date.now();
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 8000);
+      try {
+        const response = await fetch('./', {
+          cache: 'no-store', signal: controller.signal, headers: {Accept: 'text/html'},
+        });
+        if (!response.ok) return;
+        const next = new DOMParser().parseFromString(await response.text(), 'text/html');
+        const latestDay = editionDate(next.querySelector('.masthead-date')?.textContent);
+        if (latestDay && latestDay > current) {
+          update.href = './' + tabQuery();
+          update.hidden = false;
+        }
+      } catch {
+        // Offline or timed out: keep the current edition and retry on a later return.
+      } finally {
+        clearTimeout(timeout);
+        checking = false;
+      }
+    }
+    update.addEventListener('click', () => { update.href = './' + tabQuery(); });
+    document.addEventListener('visibilitychange', checkLatestEdition);
+    window.addEventListener('pageshow', event => { if (event.persisted) checkLatestEdition(); });
+  }
+
   function yesterday() {
     const parts = new Intl.DateTimeFormat('en', {
       timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
