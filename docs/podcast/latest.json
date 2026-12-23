@@ -1,197 +1,181 @@
 {
-  "date": "2026-12-23",
-  "edition_id": "360997e53fe88d9b",
+  "date": "2026-12-24",
+  "edition_id": "e3a1611d575e9b0a",
   "status": "audio_ready",
   "narration_style": "podcast",
-  "title": "THE DAILY NOISE · 2026-12-23",
+  "title": "THE DAILY NOISE · 2026-12-24",
   "segments": [
     {
       "type": "opening",
-      "text": "欢迎收听每日噪音。现在是12月23日的新闻时间。接下来，聊聊今天值得关注的几件事。"
+      "text": "欢迎收听每日噪音。现在是12月24日的新闻时间。接下来，聊聊今天值得关注的几件事。"
     },
     {
       "type": "story",
       "article_index": 0,
       "category": "国内新闻",
-      "title": "中共中央政治局常委会部署甘肃会宁抗震救灾",
-      "source_url": "https://tv.cctv.com/2026/12/22/VIDECr4tL7gGgFSt5eO2cs0Y261222.shtml",
-      "text": "甘肃会宁发生5.8级地震，造成重大人员伤亡。中共中央政治局常务委员会12月22日召开会议，专门研究部署抗震救灾工作，习近平总书记主持会议并发表重要讲话。地震发生后，习近平总书记立即作出重要指示，刘国中率国务院工作组赶赴灾区指导。会议指出，这次地震发生在黄土高原丘陵沟壑区，地形复杂，救援难度不小。会议肯定了抗震救灾取得的阶段性成效，同时要求全力救治伤员，做好受灾群众安置和基本生活保障，抓紧完成灾情核查和损失评估，科学制定恢复重建方案。会议还特别强调，岁末年初要深入细致做好风险隐患排查整治。对灾区群众来说，眼下最要紧的是伤员救治和基本生活保障；对其他地方来说，这次地震也提醒大家，冬季灾害风险排查不能放松。"
+      "title": "李强将出席澜沧江—湄公河合作第五次领导人会议",
+      "source_url": "https://tv.cctv.com/2026/12/23/VIDEKesBufkPDLLVUqom5HEy261223.shtml",
+      "text": "澜沧江—湄公河合作第五次领导人会议，12月27日到29日要在广西桂林举行。国务院总理李强和泰国总理阿努廷共同主持，柬埔寨首相洪玛奈、老挝总理沙伦赛、缅甸总统敏昂莱、越南总理黎明兴都应邀与会。这个机制是中国和柬埔寨、老挝、缅甸、泰国、越南一起推进的次区域合作平台，简单说，就是六国坐下来商量怎么在流域和周边地区合作。这次会议放在桂林，由李强和泰方总理共同主持，六国领导人齐聚，是近期中国周边外交和区域合作里比较重要的一次安排。对普通听众来说，这类会议通常涉及水资源、经贸、互联互通等议题，具体成果还要看会后发布，但六国领导人同台本身，就说明各方愿意继续在这个框架里对话合作。"
     },
     {
       "type": "story",
       "article_index": 1,
       "category": "国内新闻",
-      "title": "美通过出口管制新法收紧对华芯片管制 商务部警告反制",
-      "source_url": "https://www.zaobao.com.sg/news/china/story20261222-10192178",
-      "text": "美国国会当地时间12月21日通过《2026年出口管制现代化法案》，进一步限制对中国销售先进AI芯片和半导体制造设备，法案将交由总统特朗普签署生效。中国商务部12月22日回应说，美方泛化国家安全，严重破坏国际经贸秩序，如果美方一意孤行，中方必将坚决采取措施予以反制。消息出来后，中国股市三大指数集体下挫，5G通信板块领跌，AI和半导体板块也明显下跌。报道还提到，国家发改委上周召集国内最大的存储芯片制造商，评估法案威胁并研究应对措施。出口管制简单说，就是政府限制某些技术和产品卖到特定国家。这次法案把限制范围进一步收紧到先进AI芯片和制造设备，直接关系到国内相关企业的采购和研发节奏，也解释了市场为什么反应这么大。"
+      "title": "王沪宁对柬埔寨进行正式友好访问",
+      "source_url": "https://tv.cctv.com/2026/12/23/VIDEvI0r0z9ncdhb2jKylzIY261223.shtml",
+      "text": "中共中央政治局常委、全国政协主席王沪宁，12月22日到23日率中共代表团对柬埔寨进行正式友好访问。这次是应柬埔寨人民党邀请，在金边，他分别会见了柬国王西哈莫尼、国会主席昆索达莉、首相洪玛奈，还同柬人民党主席、参议院主席洪森举行了会谈。访问期间，王沪宁宣介了中共二十届五中全会精神，表示中方愿同柬方深化治党治国经验交流互鉴。柬方则表示，愿意更多学习借鉴中国治党治国经验，加强经贸、人文、安全执法合作，并巩固打击电信诈骗等执法合作成果。对普通人来说，这次访问的重点不只是礼节性会见，而是把两国在治理经验、经贸往来和执法安全上的合作继续往前推，尤其是打击电信诈骗这类和跨境安全直接相关的事项。"
     },
     {
       "type": "story",
       "article_index": 2,
       "category": "国内新闻",
-      "title": "《电力法》实施30年来首次系统性大修",
-      "source_url": "https://www.caixin.com/2026-12-22/102517956.html",
-      "text": "国家能源局12月21日晚发布《中华人民共和国电力法（修订草案征求意见稿）》，向社会公开征求意见，截止时间是2027年1月20日。现行《电力法》从1996年开始施行，这次是实施30年来第一次系统性大修。修订草案共11章125条，比现行法律多了50条。这次修订以构建新型电力系统为导向，涉及电力规划建设、新型调度体系、以用户为中心的供用电形式，还有适应新型能源体系的市场和价格机制，以及新型监管体系。简单说，新型电力系统就是让风电、光伏这些新能源更多地接入电网，同时保证供电稳定。现行法律运行了30年，很多新情况已经覆盖不到，所以这次改动幅度很大。对普通用户来说，未来用电服务、电价机制和监管方式都可能随之调整，征求意见阶段也给了各方表达意见的机会。"
+      "title": "习近平对全国老干部工作作出重要指示",
+      "source_url": "https://tv.cctv.com/2026/12/23/VIDE1Mk8ITTUSDQyjqFJ8xPn261223.shtml",
+      "text": "全国老干部工作先进集体和先进个人表彰大会23日在北京召开。中共中央总书记、国家主席、中央军委主席习近平作出重要指示，向全国广大老干部和老干部工作者致以问候，强调要强化政治引领、管理监督和激励关怀，努力让广大老干部生活幸福、老有所为。蔡奇出席大会并讲话。习近平还强调，新征程上要进一步加强离退休干部党的建设工作，扎实做好服务保障，推动老干部工作创新发展。蔡奇指出，要全面贯彻习近平党建思想，深入学习贯彻党的二十届五中全会精神，认真落实党中央关于老干部工作的部署要求。老干部工作听起来离日常有点远，但它关系到退休干部的服务保障、党组织建设和作用发挥。这次表彰大会和重要指示，释放的信号是，老干部工作要继续在政治引领、服务保障和鼓励老有所为这几个方面下功夫。"
     },
     {
       "type": "story",
       "article_index": 3,
       "category": "国内新闻",
-      "title": "国家医保局印发CAR-T医疗服务价格和医保支付新规",
-      "source_url": "https://www.caixin.com/2026-12-23/102517987.html",
-      "text": "国家医保局12月22日印发通知，针对嵌合抗原受体T细胞治疗，也就是CAR-T，新设立四个医疗服务价格项目，要求各地在2027年1月15日前推进相关项目立项定价。CAR-T是一种细胞免疫治疗，简单说就是把患者的免疫细胞改造后再输回体内，用来对抗某些肿瘤。今年11月，药明巨诺的瑞基奥仑赛注射液有三类成人复发难治淋巴瘤适应证，以28.86万元的医保支付标准谈判成功，而此前公开挂网价是129万元，降幅超过77%。过去医疗服务立项定价普遍滞后于临床实践，患者想用新技术，价格和支付路径却不清楚，企业回报预期也不稳定。这次新设价格项目，就是要把治疗服务本身的定价补上，让患者使用和企业投入都有更明确的依据。"
+      "title": "原重庆市市长胡衡华被双开",
+      "source_url": "https://www.zaobao.com.sg/news/china/story20261223-10197800",
+      "text": "原中共重庆市委副书记、市长胡衡华被开除党籍和公职。官方通报指出，他私自阅看有严重政治问题的书籍，支持纵容亲属利用他的职务影响谋取私利，搞家族式腐败。通报还说，他构成严重职务违法，并涉嫌受贿、滥用职权犯罪，涉嫌犯罪问题已经移送检察机关依法审查起诉。通报指出，胡衡华严重违反党的政治纪律、组织纪律、廉洁纪律、工作纪律和生活纪律，而且在党的十八大后不收敛、不收手。依据有关规定，经中央纪委常委会会议研究并报中央政治局会议审议，决定给予他开除党籍处分，由国家监委给予开除公职处分，并终止其中共二十大代表资格。所谓双开，就是开除党籍和开除公职。接下来，涉嫌犯罪部分还要进入司法程序。"
     },
     {
       "type": "story",
       "article_index": 4,
       "category": "国内新闻",
-      "title": "王沪宁率中共代表团正式访问越南",
-      "source_url": "https://tv.cctv.com/2026/12/22/VIDEsonaY6lCAxx0FGvyQPof261222.shtml",
-      "text": "应越南共产党邀请，中共中央政治局常委、全国政协主席王沪宁12月20日至22日率中共代表团对越南进行正式友好访问。在河内，王沪宁分别会见了越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦绣，并同越南祖国阵线中央委员会主席裴氏明怀举行会谈。王沪宁会见黎明兴时表示，中方将越南视为周边外交的优先方向，愿同越方共同推动中越命运共同体建设取得更多务实成果。访问期间，王沪宁介绍了中共二十届五中全会情况，表示中越两党都高度重视坚持从严管党治党，中方愿同越方推进理论研讨、干部培训、对口交流，共同加强党的自身建设。越方祝贺中共二十届五中全会成功举行，表示高度重视中共从严治党理念经验，愿携手提高党的执政能力。这次访问延续了中越两党高层交往的节奏，重点落在党际交流和务实合作上。"
+      "title": "两家在华日企因违反出口管制法被罚超5亿元",
+      "source_url": "https://www.caixin.com/2026-12-24/102518407.html",
+      "text": "中国商务部新闻发言人12月23日宣布，两家在华日企因为规避中国出口管制措施被处罚。信越（长汀）科技有限公司和赣州三德稀土产业有限公司，未经许可擅自大量出口管制物项金属镓，分别被罚4.45亿元和7355.18万元。商务部决定责令两家企业停止违法行为，没收违法所得并处罚款。根据商务部2026年6月和7月的调查，这两家企业都存在未经许可擅自大量出口金属镓的问题。镓是一种稀有金属，也是关键矿产，广泛用于半导体和国防等先进技术领域。出口管制简单说，就是某些敏感物项出口前需要获得许可。这次处罚金额不小，释放的信号也很明确：在中国做相关贸易，出口管制规定必须遵守，不能绕开许可擅自出口。"
     },
     {
       "type": "story",
       "article_index": 5,
       "category": "国际政治",
-      "title": "埃塞俄比亚就尼罗河项目向埃及索赔225亿美元",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
-      "text": "埃塞俄比亚向埃及提出超过225亿美元的索赔，理由是开罗阻挠了埃塞俄比亚二十三个以上的水资源项目。这笔钱不是小数目，背后是两国围绕尼罗河水资源持续多年的争端。尼罗河是世界上最长的河流之一，流经多个东非国家，埃及长期依赖这条河的水源，而埃塞俄比亚认为上游国家也有权开发利用。这次索赔把矛盾摆上了台面，属于政府间的重大外交冲突。对普通听众来说，值得关注的是，尼罗河争端牵动东非地缘政治，一旦升级，可能影响地区稳定，也会让下游国家的用水安排变得更不确定。"
+      "title": "美联邦法官暂时阻止遣返4400余名索马里难民",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "text": "美国一位联邦法官刚刚下令，暂时不让特朗普政府把4400多名索马里难民列为遣返对象。这道命令来自波士顿联邦地区法院的法官Myong Joun，有效期到1月8日，目的是给维权团体提起的法律挑战留出审议时间。事情的起因是，国土安全部长Markwayne Mullin前一天宣布，给这些难民一个到2月15日的自愿离境期限，愿意走的可以拿到3000美元。再往前，国务卿鲁比奥上周说，索马里难民继续留在美国会带来严重的外交政策后果，并在周五认定，其中没有永久居留权的数千人可能构成国家安全威胁，可以被遣返。三个维权团体随后起诉，认为国务院的指令侵犯了索马里难民的正当程序和平等保护权利。这里说的正当程序，简单讲就是政府在剥夺一个人的权利之前，必须走完公平的法律程序。国土安全部的计划已经遭到移民维权团体和美国各地领导人的强烈批评。"
     },
     {
       "type": "story",
       "article_index": 6,
       "category": "国际政治",
-      "title": "墨西哥总统谴责又一名墨西哥人在美国移民拘留中死亡",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-      "text": "墨西哥总统克劳迪娅·辛鲍姆公开谴责又一名墨西哥人在美国移民拘留期间死亡，称这件事令人愤慨。死者名叫里卡多·罗哈斯-莫拉莱斯，是在美国移民与海关执法局的拘留中去世的。辛鲍姆用“令人愤慨”来形容，说明墨西哥政府对此事态度相当强硬。目前素材没有提供死亡的具体时间、地点，也没有美方的回应，所以很多细节还不清楚。对听众来说，这件事的意义在于，它再次把美国移民拘留中的死亡问题推到台前，也让美墨之间围绕移民执法的摩擦多了一个新的焦点。"
+      "title": "韩国数千学生抗议政府推动罢免最高法院首席大法官",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+      "text": "韩国数千名学生走上街头抗议，反对政府推动罢免最高法院首席大法官。这场抗议的核心，是政府要撤掉韩国司法系统最高职位上的那位法官。学生们的担心很直接：如果政府能推动罢免最高法院的首席大法官，那法院还能不能独立于政治压力，就成了一个现实问题。所谓司法独立，就是法院审理案件时不受政府或政党干预，只依据法律作出判断。这件事之所以敏感，是因为它不只是一个人的去留，而是牵涉到司法权和行政权之间的边界。目前公开的信息显示，抗议针对的就是政府罢免最高法院首席大法官的举动，背后涉及司法独立与政治对抗。对普通韩国民众来说，接下来要看的，是这场围绕法院最高职位的博弈会怎么收场，以及它会不会影响法院今后处理涉及政府的案件。"
     },
     {
       "type": "story",
       "article_index": 7,
       "category": "国际政治",
-      "title": "法国2025年可卡因查获量创纪录达84吨",
-      "source_url": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
-      "text": "法国禁毒机构公布，2025年法国当局查获了创纪录的84吨可卡因，比上一年的54吨明显增加。机构负责人说，这不是增长，而是危机。往前看，2023年的查获量是24吨，短短两年就翻了几倍，初步数据显示2026年还会维持在这个前所未有的水平。为什么这么猛？机构说，不到十个贩运网络控制着几乎全部进入法国的可卡因进口，这些网络多由与南美卡特尔有直接联系的法国人运营。批发价格下降又推动了消费，法国可卡因使用者从2017年的60万增加到2023年的110万。对普通人来说，这意味着毒品供应更充足、价格更低，公共健康压力也在上升。"
+      "title": "特朗普政府出售美国红十字会历史总部引质疑",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+      "text": "特朗普政府同意把美国红十字会的历史总部卖给一家私人基金会，交易金额是2500万美元。消息出来后，民主党人提出了质疑。争议的焦点在于，美国红十字会总部是一处有历史意义的公共资产，现在要转手给私人基金会，民主党方面批评这种做法。美国红十字会是一个全国性的人道救援组织，长期负责救灾、献血和紧急援助等工作，它的总部不只是一栋楼，也带有公共象征意义。所以这笔交易一公布，就引发了关于公共资产如何处置的讨论。目前公开的信息只提到交易金额和买方是一家私人基金会，以及民主党人的质疑。对公众来说，接下来关心的是，这处历史总部出售之后会怎么使用，以及这笔交易是否经过了充分的公开审查。"
     },
     {
       "type": "story",
       "article_index": 8,
       "category": "娱乐文化",
-      "title": "狮门影业用AI为《迈克尔》重新配音，此前第三幕因涉及性侵指控而重拍",
-      "source_url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
-      "text": "狮门影业的迈克尔·杰克逊传记片《迈克尔》出了新情况。据知情人士透露，狮门请AI公司Flawless为影片前两幕的二十多个镜头重新配音。此前，导演安东尼·福奎阿因为影片第三幕提到针对杰克逊的指控，重拍了这一部分。原因是原第三幕提及指控，违反了杰克逊遗产与指控者乔丹·钱德勒的和解协议，该协议禁止提及或描绘钱德勒。Flawless没有出现在影片制作名单里。这部片子4月24日上映，全球票房超过10亿美元，是狮门影业史上票房最高的电影。狮门发言人拒绝置评，福奎阿的代表也没有回应。对观众来说，这件事的看点是AI已经进入大片的后期制作，而法律协议也在直接改写影片内容。"
+      "title": "《复仇者联盟：末日》导演回应口碑争议",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-criticism-interview-downey-1236783376/",
+      "text": "《复仇者联盟：末日》一边刷新票房纪录，一边遭遇漫威系列最差的评价之一。导演乔·罗素回应说，人们有时忘了这些是儿童电影，还表示故事分两部展开，下一部会呈现回报。影片上映后，北美首周末票房达到3.65亿美元，六天全球票房突破10亿美元，但影评和观众评分都不理想。这部片的背景也有变化：前“康”扮演者乔纳森·梅杰斯被漫威解雇后，项目从“康之王朝”改成了“末日”，小罗伯特·唐尼回归饰演毁灭博士。梅杰斯本人表示，他仍然想观看并支持这部电影。导演还提到，《秘密战争》将于下月开拍，以赶上2027年12月17日的档期。对观众来说，这意味着现在看到的只是两部曲的上半部分，导演把口碑争议和故事没讲完联系在了一起。"
     },
     {
       "type": "story",
       "article_index": 9,
       "category": "娱乐文化",
-      "title": "纽约州长霍楚尔赦免说唱歌手50 Cent三十多年前毒品定罪",
-      "source_url": "https://www.hollywoodreporter.com/music/music-news/50-cent-pardoned-drug-convictions-1236782559/",
-      "text": "纽约州长凯西·霍楚尔赦免了说唱歌手50 Cent三十多年前的毒品定罪，同时赦免了另外14人。50 Cent本名柯蒂斯·杰克逊，19岁时因三级持有管制药物和三级企图贩卖管制药物被定罪。他说，这些非暴力定罪长期阻碍了他的国际旅行、商业和慈善活动。霍楚尔表示，赦免程序应该更公平、更透明。对听众来说，这件事不只是明星新闻，它说明一次旧案底可能多年影响一个人的出行和事业，而赦免制度正是用来纠正这类长期负担的。州长这次一并赦免15人，也释放出推动程序改革的信号。"
+      "title": "罗伯特·卡拉丁家属非正常死亡诉讼达成和解",
+      "source_url": "https://variety.com/2026/film/news/robert-carradine-family-settlement-wrongful-death-lawsuit-1236984068/",
+      "text": "演员罗伯特·卡拉丁的家属，已经和加州大学董事会就非正常死亡诉讼达成和解。据《人物》援引洛杉矶县高等法院文件，双方律师同意和解，和解附带条件，将在2027年3月由审批委员会审查，财务细节没有披露。卡拉丁今年2月去世，终年71岁，他的女儿曾向《纽约时报》表示，父亲死于自杀。家属随后起诉加州大学董事会，指控加州大学洛杉矶分校雷斯尼克神经精神病医院在卡拉丁因自杀念头住院期间，没有采取适当的安全措施，诉讼还涉及虐待老人和疏忽。这起诉讼于8月提起，法官已定于2027年2月22日在比佛利山法院举行撤诉听证。所谓非正常死亡诉讼，是指家属认为亲人的死亡与他人的过失或不当行为有关，因而要求追究责任。对家属来说，和解意味着这场官司有望以双方接受的方式收尾，但具体条款和金额目前仍不公开。"
     },
     {
       "type": "story",
       "article_index": 10,
       "category": "娱乐文化",
-      "title": "Netflix《琼贝妮特·拉姆齐谋杀案》第二周观看量增52%登顶",
-      "source_url": "https://deadline.com/2026/12/murder-of-jonbenet-ramsey-audience-grows-from-ranks-netflix-1237256775/",
-      "text": "Netflix这部真实犯罪限定剧《琼贝妮特·拉姆齐谋杀案》，第二周观看量又涨了52%，达到1200万，直接登上了英语剧集榜第一。它还在88个国家进了前十。这部剧由梅丽莎·麦卡西和克里夫·欧文主演，首周其实只排第三，观看量790万。第二周它超过了《Trinity》和《傲慢与偏见》，升到榜首。简单说，真实犯罪剧就是把真实案件改编成剧集，观众往往对悬案和调查过程特别好奇。这部剧讲的就是美国著名的琼贝妮特·拉姆齐案，所以话题度一直不低。对Netflix来说，这种剧能带动订阅和讨论，第二周还能逆势上涨，说明口碑或话题在持续发酵。"
+      "title": "《JonBenet Ramsey谋杀案》登顶流媒体收视榜",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-dec-7-13-2026-1236783240/",
+      "text": "Netflix新出的六集限定剧《JonBenet Ramsey谋杀案》，一上线就成了流媒体收视冠军。尼尔森统计，12月7日到13日这一周，这部剧的观看时长达到9.6亿分钟，排在所有流媒体内容的第一位。这个数字本身也值得注意：那一周没有任何剧集或电影突破10亿分钟，是4月底以来第一次出现这种情况。这部剧12月10日首播，由梅丽莎·麦卡西和克里夫·欧文主演，分别饰演帕蒂和约翰·拉姆齐。此前排第一的《狩猎妻子》掉到了第四，观看时长环比下降超过一半。需要说明的是，尼尔森的流媒体收视只统计美国电视端的观看，不包括电脑和手机。所以这个榜单反映的是客厅大屏上的热度，而不是全部观看量。"
     },
     {
       "type": "story",
       "article_index": 11,
-      "category": "娱乐文化",
-      "title": "百老汇假日票房环比增10%至5000万美元",
-      "source_url": "https://deadline.com/2026/12/broadway-box-office-december-20-2026-1237256802/",
-      "text": "百老汇在假日季迎来一波票房回暖。截至12月20日的一周，38部剧目总票房达到5000.9万美元，比前一周增长10%；观众33.55万人次，增长5%。其中《汉密尔顿》以396.25万美元居首，接近400万。百老汇联盟的数据显示，假日游客带动了多部剧目票房走高，有六部剧目票房超过200万美元。不过把时间拉长看，本季前30周累计票房约10.31亿美元，比去年同期下降约6%；累计观众812.7万人次，同比下降1%。也就是说，这一周的增长更像是假日效应，整体演出季仍面临压力。对普通观众来说，热门剧目在假期更抢手，票价和场次可能更紧张，但整个行业还没完全恢复到去年同期水平。"
+      "category": "消费科技",
+      "title": "Cloudflare称12月网络攻击响应呼叫激增3000%",
+      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "text": "互联网基础设施公司Cloudflare说，从12月1日以来，他们网络攻击响应团队的呼叫量增加了3000%。原因是黑客越来越多地用自主AI工具发动攻击。Cloudflare称，包括民族国家在内的各类威胁行为者，都在利用这些工具攻击政府目标。这个增长由公司的REACT事件响应部门追踪，该部门2025年10月启动，专门帮组织应对攻击和数据泄露。公司还提到，AI驱动的攻击往往先挑防御最薄弱的地方下手，比如暂存、开发、测试和质量保证站点。这些非生产环境通常缺乏严格监控和访问控制。Cloudflare的建议是对每个域名、子域名和API端点做清点。对普通用户来说，这意味着攻击可能更频繁、更自动，企业需要先把自家暴露在外的入口摸清楚。"
     },
     {
       "type": "story",
       "article_index": 12,
-      "category": "娱乐文化",
-      "title": "《古墓丽影：亚特兰蒂斯遗产》重制版将联动《Catalyst》",
-      "source_url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/",
-      "text": "《古墓丽影：亚特兰蒂斯遗产》重制版定在2月12日发售，登陆PlayStation 5、Xbox Series X和S、Steam以及Nintendo Switch 2。官方在预告片里确认，这款重制版会和下一部游戏《Catalyst》的现代剧情线直接联动。配音演员Alix Wilton Regan说，《Catalyst》先于重制版开始录制，两部作品故事相连，重制版被视为进入《Catalyst》的铺垫。重制版里，现代版劳拉在克罗夫特庄园遭遇雇佣兵，并围绕阿育王谜盒展开剧情，这个谜盒被描述为《Catalyst》现代故事的关键组成部分。简单说，重制版不只是把1996年的老游戏画面翻新，它还承担了给新作铺路的作用。对玩家来说，想看懂《Catalyst》的现代线，可能得先玩这款重制版。"
+      "category": "消费科技",
+      "title": "OpenAI CEO呼吁设立联邦AI安全机构",
+      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "text": "OpenAI联合创始人兼CEO Sam Altman呼吁美国政府设立一个新的联邦机构，负责保护公众免受AI危害，同时确保人们能从技术中受益。他在X上发文说，模型现在在某些重要方面已经比人更聪明，这种质变需要联邦政府关注。他提议的机构只关注最有能力的AI实验室，而且只针对合理可能造成灾难性危害的系统。这些系统必须遵守共同能力限制，并满足安全案例要求，才能继续推进。他还认为，这个机构最终将不得不限制AI相对于人类的智能水平，以确保人类保持对未来的控制。其他AI领袖目前还没有回应。这件事的影响在于，AI安全监管可能从行业自律走向联邦层面的专门机构，而限制AI智能水平这个说法，也会引发关于创新和管控边界的讨论。"
     },
     {
       "type": "story",
       "article_index": 13,
       "category": "消费科技",
-      "title": "FTC联合两州起诉Roblox及CEO 指控儿童安全虚假宣传",
-      "source_url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "text": "美国联邦贸易委员会FTC和宾夕法尼亚州、犹他州一起，周一起诉Roblox及其CEO David Baszucki。指控的核心是，Roblox在安全功能上误导家长，没有保护好儿童和青少年的个人信息。诉状说，Roblox宣传的聊天过滤和COPPA合规等安全保护是空头承诺，还指其设计选择把用户互动和收入放在了儿童安全之上。这里COPPA就是《儿童在线隐私保护法》，专门限制平台收集儿童个人信息。诉讼称Roblox违反多项联邦和州法律，家长控制和账户删除选项难以找到，聊天过滤器的准确性也被夸大。Roblox CEO回应说，FTC的提议有缺陷，单独针对Roblox只会把儿童推向限制更少的平台。此前已有多个州就儿童安全起诉Roblox，部分诉讼已和解。过去两年，Roblox也加强了对平台性内容的打击，改进家长控制，并开始按年龄段分组用户。"
+      "title": "LG宣布2027年webOS主屏改版，内容与个性化推荐优先",
+      "source_url": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/",
+      "text": "LG宣布，2027年的智能电视将推出新版webOS主屏，设计上以内容和个性化推荐为先。新系统叫webOS 27，主屏内容分成For You、Sports、Gaming和Apps等板块，通过半透明菜单栏访问，还会列出最近输入和Top Picks For You轮播。LG把新主屏描述为内容优先和移动端风格。意思是用户不用先打开某个应用，就能直接浏览各应用里的内容，推荐内容被重点突出。主屏仍然保留应用图标轮播，方便用户直接打开流媒体服务或应用。这个更新会在CES 2027之前发布，届时LG也会推出新电视硬件。对用户来说，电视首页会越来越像内容推荐流，而不是一排应用图标，找片子的方式会变，但想直接进某个应用也还有入口。"
     },
     {
       "type": "story",
       "article_index": 14,
       "category": "消费科技",
-      "title": "Linux内核曝8年高危提权漏洞 公开利用代码已发布",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "text": "安全研究人员发现Linux内核里有一个可追溯到2018年的漏洞，名叫Dirty Wrap，编号CVE-2026-145930，严重性评级7.8，属于高危。它允许没有特权的本地用户在数秒内拿到受影响系统的root权限，公开利用代码已经在12月16日发布。测试显示，Debian、Fedora、RHEL、SUSE和Amazon Linux等多个发行版都受影响，许多Ubuntu安装仍有风险。这个漏洞源于kTLS与页缓存交互中的编码错误，能让无特权用户修改只读文件的缓存内容。不过攻击者需要先在系统里获得本地代码执行权限，所以它不是独立的远程漏洞。研究人员还演示了利用它从Docker容器逃逸到宿主机root。上游稳定补丁已在12月14日发布。对普通用户来说，关键是尽快更新系统；对运行容器的服务器，风险更值得重视。"
+      "title": "Friend AI吊坠改为每月999美元订阅",
+      "source_url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+      "text": "Friend创始人Avi Schiffmann宣布，他们的AI吊坠改为每月999美元订阅，包含更换和升级。新版软件重写，续航40小时，扬声器识别改进，配五种颜色配件，未来几天开放订购，下周发货。网页版聊天机器人每月前50条消息后需付199美元，此前是10美元。旧款吊坠售价249美元、月费10美元，仍可连接新应用，老用户获三个月免费。Friend称活跃用户每月推理成本约500至900美元，预计随时间下降。这个定价把AI可穿戴设备的订阅成本推到了高位，直接影响消费者买不买。简单说，硬件之外，持续使用AI服务的费用成了主要门槛，而公司说成本会降，但眼下用户要先面对每月近千美元的账单。"
     },
     {
       "type": "story",
       "article_index": 15,
       "category": "消费科技",
-      "title": "Uber与文远知行将自动驾驶合作扩展至伦敦",
-      "source_url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "text": "Uber和文远知行要把自动驾驶合作扩展到伦敦了。文远知行将在伦敦开始自动驾驶车辆的地图绘制和测试，预计未来数周内把GXR自动驾驶车辆引入伦敦。这是英国政府自动驾驶车辆试验计划的一部分。伦敦目前还没有商业机器人出租车服务，但英国政府正在推进发放首批商业许可。两家公司2024年9月就宣布合作，计划把文远知行的机器人出租车引入Uber平台，先在阿布扎比推出。这项服务于2024年12月上线，配有安全员，2025年11月转为无人驾驶。文远知行的机器人出租车也在2025年底上线了迪拜的Uber应用。2025年5月，Uber承诺向文远知行追加投资1亿美元，并计划到2030年把机器人出租车服务扩展到另外15个城市，包括欧洲的马德里、苏黎世和伦敦。Uber已与超过30家自动驾驶公司合作，目标是到2029年成为全球最大的自动驾驶出行服务促成方。"
+      "title": "美国AI监管从原则走向行动仍存落差",
+      "source_url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "text": "美国到底要不要管人工智能，现在正卡在政治拉扯里。特朗普政府走的是反监管路线，新一届国会却有人要求问责，两边撞在一起。联邦层面迟迟没动作，一些州就开始自己补位。报道提到，拜登政府时期白宫曾提出AI权利法案路线图，还发过相关行政令。特朗普政府否定了这条路线，但那份文件到今天仍有影响力。曾在拜登政府担任白宫科技政策办公室代理主任的Alondra Nelson参与了一场讨论，话题是AI监管该实现什么目标，以及联邦缺位时州里在做什么。报道说，很多人因为一直看不到行动，对AI监管产生了习得性无助，也就是觉得怎么推都没用。但讨论提醒，如果真形成推动变革的政治意愿，局面可能很不一样。对普通人来说，这意味着AI怎么用、谁来兜底，短期内更可能由州一级先定规矩，而不是等联邦统一出手。"
     },
     {
       "type": "story",
       "article_index": 16,
-      "category": "消费科技",
-      "title": "Cognition将AI编程代理Devin引入iPhone和iPad",
-      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "text": "AI编程助手Devin现在可以在iPhone和iPad上用了。开发者能在手机上启动编程会话，Devin需要关注时会收到推送通知，还可以审阅和合并拉取请求，不用再守着电脑。应用免费下载，Devin Pro和Max订阅分别是每月25.99美元和259.99美元。Devin在云端运行，就算关掉应用也会继续工作，还支持实时语音会话。Cognition说，公司的一个Devin机器人构建了他们的Android应用，这个应用目前和iOS版本一起在Google Play开放测试。iOS版本从9月28日起处于候补测试阶段，现在已经获准在App Store上线。Cognition还称，公司的年化收入运行率从9月的近9亿美元增长到超过14亿美元。对开发者来说，这相当于把一部分编程工作交给云端代理，手机上就能查看进度、处理需要人工确认的环节。"
+      "category": "Apple",
+      "title": "苹果公布加州年龄验证新规，阿拉巴马州执行暂缓",
+      "source_url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/",
+      "text": "苹果公布了加州年龄验证的新安排，同时把阿拉巴马州的执行先按下了暂停。按苹果开发者网站的说法，从2027年1月1日起，加州18岁以下用户创建Apple Account，需要父母或监护人确认年龄。开发者可以通过Declared Age Range API获取用户的年龄段。这个接口让开发者按年龄段调整应用体验，不用拿到实际出生日期，但需要iOS 27.3、iPadOS 27.3或macOS 27.3及以上版本。阿拉巴马州的HB161也在1月1日生效，不过苹果说当地年龄验证规则还没最终确定，可能影响合规要求，所以暂缓原定计划。苹果还提到印度尼西亚和阿联酋的新年龄验证要求即将生效，但没给时间。对家长来说，重点是未成年账户的年龄确认会更多落到创建环节；对开发者来说，则要准备按年龄段而不是出生日期来适配。"
     },
     {
       "type": "story",
       "article_index": 17,
-      "category": "消费科技",
-      "title": "Friend AI吊坠转向高价订阅 月费最高999美元",
-      "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "text": "AI伴侣吊坠Friend调整了收费模式，价格高得让人吃惊。吊坠用户使用AI服务需要每月支付999美元，一年下来接近1.2万美元。只通过网页使用的独立聊天机器人每月收费199美元，免费额度是每月50条消息。新服务除了日常聊天，还能浏览网页并代用户购物。创始人Avi Schiffmann说，活跃用户的推理成本约为每月500到900美元，并向TechCrunch确认了这一定价。Friend是一款像项链一样佩戴的AI伴侣设备，此前没能获得主流消费者青睐。今年7月，公司为吊坠加入内置扬声器，让它能语音和用户交流。公司称目前有5000名用户，其中数百人拥有吊坠。新款吊坠据称电池续航40小时，并改进了扬声器识别，999美元月费服务包含免费更换和升级。Schiffmann表示，现有吊坠可以连接新应用，这些客户前三个月免费。"
+      "category": "Apple",
+      "title": "苹果回应Epic文件披露争议，称对方证据不相关",
+      "source_url": "https://appleinsider.com/articles/26/12/23/apple-insists-epic-is-asking-for-files-irrelevant-to-the-companies-lawsuit?utm_source=rss",
+      "text": "苹果和Epic又为App Store收费文件对上了。Epic指控苹果隐瞒与收费相关的文件，苹果提交法庭回应，说Epic引用的文件跟案件无关，计算方法也有误。苹果表示已经按法院命令提交了近2.6万份文件，并请求法院驳回Epic要求全面披露的动议，还提议由中立第三方来协助解决争议。这场纠纷的起点是Fortnite绕过App Store支付系统。2021年法院命令苹果允许开发者引导用户使用外部支付方式，苹果随后对通过外部链接的购买收取最高27%的佣金，并在2025年4月被裁定民事藐视法庭。现在双方在地区法院争的是苹果对外部链接购买到底能收多少佣金，苹果提议最高15%。这直接关系到开发者能不能把用户引到站外付款，以及引出去之后还要被抽多少。"
     },
     {
       "type": "story",
       "article_index": 18,
       "category": "Apple",
-      "title": "韩国App Store首页公告苹果违反法律",
-      "source_url": "https://appleinsider.com/articles/26/12/22/south-korean-app-store-giving-users-notice-that-apple-broke-the-law?utm_source=rss",
-      "text": "韩国地区的App Store首页出现了一则公告，直接写着苹果违反了法律。这则公告是监管裁决后的公开披露。此前，韩国媒体与通信委员会因为苹果不允许开发者使用替代支付系统，对苹果处以1550万美元罚款。罚款是在10月作出的。据AppleInsider报道，12月19日访问韩国地区App Store的用户可以在首页看到这则公告。对开发者来说，这件事的关键在于应用内支付的选择权。韩国监管机构要求允许开发者使用替代支付系统，而苹果此前没有放开，因此被罚。现在苹果在韩国App Store首页公开披露这一裁决，等于把违规信息直接展示给当地用户。这起事件也反映出，各国监管对应用商店支付规则的审查仍在持续。"
+      "title": "OpenAI将停止支持Intel Mac版ChatGPT与Codex",
+      "source_url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+      "text": "OpenAI宣布，从2027年1月15日起，停止对Intel Mac上的ChatGPT桌面应用、Codex CLI和Codex IDE扩展提供官方支持。已经装好的不会被禁用。如果你用的是Apple silicon的Mac，但装的是Intel版本，可以换成原生版本。OpenAI说，停止官方支持后仍可能发布更新，但不再保证兼容性，也不保证修复问题。对在脚本或持续集成里跑codex exec的开发者，OpenAI建议先检查实际执行任务的机器，把Intel Mac上的任务迁到Apple silicon Mac或兼容的Linux环境，切换前先验证任务能跑通。简单说，这不是马上不能用，而是以后出问题不再有官方兜底。还在用Intel Mac跑这些工具的开发者，最好提前把自动化任务挪走。"
     },
     {
       "type": "story",
       "article_index": 19,
       "category": "Apple",
-      "title": "苹果将增强安全警报扩展至加拿大iPhone用户",
-      "source_url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
-      "text": "苹果把增强安全警报功能扩展到了加拿大iPhone用户，随iOS 27.3一起推出。这个功能可以通过Wi-Fi或蜂窝数据向用户发出地震、洪水等紧急警报。加拿大现在和美国、台湾一起，被列入支持地区。增强安全警报位于设置里的通知菜单底部，地震警报和迫近威胁警报默认开启。苹果的警报在外观和声音上不同于运营商发送的政府警报，所以同一紧急事件用户可能收到两条警报。对加拿大用户来说，这意味着在紧急情况下多了一条通过苹果系统接收警报的渠道，但也要留意可能出现的重复提醒。"
+      "title": "苹果TikTok官方账号疑似被入侵后恢复",
+      "source_url": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/",
+      "text": "苹果的TikTok官方账号@apple疑似被入侵，随后恢复。事件中，这个账号一度被改名为insta.q._2，@apple这个用户名则被分配到一个没有粉丝、没有帖子的新账号。之后问题得到修复，@apple已经归还给苹果的TikTok页面。如果账号确实被接管，入侵者可能是想把这个用户名卖掉，但期间没有发布任何内容。窃取并出售有价值的用户名是常见做法，因为短而好记的名字本身就有交易价值。苹果目前还没有说明事件原因。对普通用户来说，这件事提醒的是，大品牌账号也可能被盯上，用户名本身就可能成为目标；不过这次没有内容被发布，苹果也没有给出更多细节。"
     },
     {
       "type": "story",
       "article_index": 20,
       "category": "Apple",
-      "title": "iOS 27.3苹果健康应用新增119美元血液检测",
-      "source_url": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/",
-      "text": "苹果在iOS 27.3重新设计的健康应用里，加了一个直接订购血液检测的选项，费用是119美元。检测由Quest在美国提供，覆盖心脏、代谢和器官功能等50多项生物标志物。用户可以在健康应用的“长寿”标签下预约，结果大概一周后返回，异常指标会优先显示，检测结果也会加入健康应用，并影响“健康年龄”。这里说的生物标志物，就是血液里能反映身体状态的一些指标，比如血糖、胆固醇这类。需要留意的是，报道指出应用会标记异常结果，但不会结合其他检测数据或历史结果给出综合解读。所以它更像是一个把检测和记录串起来的入口，而不是替你下结论的医生。对普通用户来说，好处是预约和查看结果更方便；但异常指标出现时，仍需要自己找医生进一步判断。"
-    },
-    {
-      "type": "story",
-      "article_index": 21,
-      "category": "Apple",
-      "title": "苹果警告Home应用开启Siri AI或致部分配件失去Siri支持",
-      "source_url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
-      "text": "苹果在支持文档里发了个警告：在Home应用里开启Siri AI，可能导致部分第三方智能家居配件失去Siri支持。这些配件是为“Siri Classic”开发的。也就是说，如果你家里有些老配件一直靠Siri控制，升级后可能突然不听使唤了。苹果没有说明具体是哪些型号受影响。好在有个恢复办法：用户可以在任意HomePod上把Siri AI切回Siri Classic，功能就能恢复。这个警告发布前一周，HomePod软件27.3刚给HomePod mini 2带来Siri AI。简单说，Siri AI是苹果新的智能助手版本，Siri Classic是旧版。对用户的影响很直接：想尝鲜新Siri，可能要先接受部分智能家居配件暂时用不了；如果家里依赖这些配件，可以先切回旧版，等苹果后续说明。"
-    },
-    {
-      "type": "story",
-      "article_index": 22,
-      "category": "Apple",
-      "title": "iOS 27支持两部iPhone通过Handoff共用号码",
-      "source_url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
-      "text": "iOS 27新增了一个iPhone Handoff功能，允许两部iPhone通过Handoff共用同一个电话号码。设置后，一部是主iPhone，另一部是共享号码的副iPhone。解锁你想用的那部设备，号码就会自动在那部设备上激活，但同一时间只能在一部iPhone上激活。这个功能面向拥有多部iPhone的用户。Handoff可以理解为苹果设备之间接力使用的机制，这里用来让号码在两部手机间切换。不过目前运营商支持有限，部分运营商服务，比如呼叫转移、来电显示和运营商账户管理，只能在主iPhone上操作。苹果计划扩展到更多运营商。对用户来说，好处是两部手机可以共用一个号码，不用来回换卡；但涉及运营商账户的操作，还是得回到主iPhone上处理。"
+      "title": "macOS 27.3新隐私权限引发罗技外设软件警告",
+      "source_url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
+      "text": "如果你用罗技的鼠标或键盘，最近在设置或者更新Logi Options+的时候，可能会看到一个以前没见过的警告。它说Mac无法保护你的数据免受这个应用的影响。听起来挺吓人，但罗技解释说，这个软件并不访问你的照片、邮件、消息或者浏览历史。它要这个权限，是为了执行快捷键、判断你当前在用哪个应用，好切换对应的自定义配置。 这事跟macOS 27.3调整隐私控制有关。罗技说他们已经就权限控制向苹果反馈，希望用户自定义设备时，不用授予超出必要的访问权限。那不给行不行？可以。不授予System & App Protection Override，罗技鼠标和键盘的标准功能照样能用。但自定义按键、手势、平滑滚动和应用专属设置，就得依赖这个扩展权限。 苹果在支持文档里也说明了授予这个权限的影响。"
     },
     {
       "type": "closing",
@@ -200,146 +184,134 @@
   ],
   "sources": [
     {
-      "title": "中共中央政治局常委会部署甘肃会宁抗震救灾",
-      "url": "https://tv.cctv.com/2026/12/22/VIDECr4tL7gGgFSt5eO2cs0Y261222.shtml",
+      "title": "李强将出席澜沧江—湄公河合作第五次领导人会议",
+      "url": "https://tv.cctv.com/2026/12/23/VIDEKesBufkPDLLVUqom5HEy261223.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "美通过出口管制新法收紧对华芯片管制 商务部警告反制",
-      "url": "https://www.zaobao.com.sg/news/china/story20261222-10192178",
+      "title": "王沪宁对柬埔寨进行正式友好访问",
+      "url": "https://tv.cctv.com/2026/12/23/VIDEvI0r0z9ncdhb2jKylzIY261223.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "《电力法》实施30年来首次系统性大修",
-      "url": "https://www.caixin.com/2026-12-22/102517956.html",
+      "title": "习近平对全国老干部工作作出重要指示",
+      "url": "https://tv.cctv.com/2026/12/23/VIDE1Mk8ITTUSDQyjqFJ8xPn261223.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "国家医保局印发CAR-T医疗服务价格和医保支付新规",
-      "url": "https://www.caixin.com/2026-12-23/102517987.html",
+      "title": "原重庆市市长胡衡华被双开",
+      "url": "https://www.zaobao.com.sg/news/china/story20261223-10197800",
       "category": "国内新闻"
     },
     {
-      "title": "王沪宁率中共代表团正式访问越南",
-      "url": "https://tv.cctv.com/2026/12/22/VIDEsonaY6lCAxx0FGvyQPof261222.shtml",
+      "title": "两家在华日企因违反出口管制法被罚超5亿元",
+      "url": "https://www.caixin.com/2026-12-24/102518407.html",
       "category": "国内新闻"
     },
     {
-      "title": "埃塞俄比亚就尼罗河项目向埃及索赔225亿美元",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+      "title": "美联邦法官暂时阻止遣返4400余名索马里难民",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "category": "国际政治"
     },
     {
-      "title": "墨西哥总统谴责又一名墨西哥人在美国移民拘留中死亡",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+      "title": "韩国数千学生抗议政府推动罢免最高法院首席大法官",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "法国2025年可卡因查获量创纪录达84吨",
-      "url": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
+      "title": "特朗普政府出售美国红十字会历史总部引质疑",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "狮门影业用AI为《迈克尔》重新配音，此前第三幕因涉及性侵指控而重拍",
-      "url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
+      "title": "《复仇者联盟：末日》导演回应口碑争议",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-criticism-interview-downey-1236783376/",
       "category": "娱乐文化"
     },
     {
-      "title": "纽约州长霍楚尔赦免说唱歌手50 Cent三十多年前毒品定罪",
-      "url": "https://www.hollywoodreporter.com/music/music-news/50-cent-pardoned-drug-convictions-1236782559/",
+      "title": "罗伯特·卡拉丁家属非正常死亡诉讼达成和解",
+      "url": "https://variety.com/2026/film/news/robert-carradine-family-settlement-wrongful-death-lawsuit-1236984068/",
       "category": "娱乐文化"
     },
     {
-      "title": "Netflix《琼贝妮特·拉姆齐谋杀案》第二周观看量增52%登顶",
-      "url": "https://deadline.com/2026/12/murder-of-jonbenet-ramsey-audience-grows-from-ranks-netflix-1237256775/",
+      "title": "《JonBenet Ramsey谋杀案》登顶流媒体收视榜",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-dec-7-13-2026-1236783240/",
       "category": "娱乐文化"
     },
     {
-      "title": "百老汇假日票房环比增10%至5000万美元",
-      "url": "https://deadline.com/2026/12/broadway-box-office-december-20-2026-1237256802/",
-      "category": "娱乐文化"
-    },
-    {
-      "title": "《古墓丽影：亚特兰蒂斯遗产》重制版将联动《Catalyst》",
-      "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/",
-      "category": "娱乐文化"
-    },
-    {
-      "title": "FTC联合两州起诉Roblox及CEO 指控儿童安全虚假宣传",
-      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "title": "Cloudflare称12月网络攻击响应呼叫激增3000%",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "category": "消费科技"
     },
     {
-      "title": "Linux内核曝8年高危提权漏洞 公开利用代码已发布",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "title": "OpenAI CEO呼吁设立联邦AI安全机构",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "category": "消费科技"
     },
     {
-      "title": "Uber与文远知行将自动驾驶合作扩展至伦敦",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "title": "LG宣布2027年webOS主屏改版，内容与个性化推荐优先",
+      "url": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/",
       "category": "消费科技"
     },
     {
-      "title": "Cognition将AI编程代理Devin引入iPhone和iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "title": "Friend AI吊坠改为每月999美元订阅",
+      "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
       "category": "消费科技"
     },
     {
-      "title": "Friend AI吊坠转向高价订阅 月费最高999美元",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "title": "美国AI监管从原则走向行动仍存落差",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "category": "消费科技"
     },
     {
-      "title": "韩国App Store首页公告苹果违反法律",
-      "url": "https://appleinsider.com/articles/26/12/22/south-korean-app-store-giving-users-notice-that-apple-broke-the-law?utm_source=rss",
+      "title": "苹果公布加州年龄验证新规，阿拉巴马州执行暂缓",
+      "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/",
       "category": "Apple"
     },
     {
-      "title": "苹果将增强安全警报扩展至加拿大iPhone用户",
-      "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
+      "title": "苹果回应Epic文件披露争议，称对方证据不相关",
+      "url": "https://appleinsider.com/articles/26/12/23/apple-insists-epic-is-asking-for-files-irrelevant-to-the-companies-lawsuit?utm_source=rss",
       "category": "Apple"
     },
     {
-      "title": "iOS 27.3苹果健康应用新增119美元血液检测",
-      "url": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/",
+      "title": "OpenAI将停止支持Intel Mac版ChatGPT与Codex",
+      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
       "category": "Apple"
     },
     {
-      "title": "苹果警告Home应用开启Siri AI或致部分配件失去Siri支持",
-      "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
+      "title": "苹果TikTok官方账号疑似被入侵后恢复",
+      "url": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/",
       "category": "Apple"
     },
     {
-      "title": "iOS 27支持两部iPhone通过Handoff共用号码",
-      "url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
+      "title": "macOS 27.3新隐私权限引发罗技外设软件警告",
+      "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
       "category": "Apple"
     }
   ],
-  "audio_url": "podcast/360997e53fe88d9b.mp3",
+  "audio_url": "podcast/e3a1611d575e9b0a.mp3",
   "article_audio": {
-    "0": "podcast/360997e53fe88d9b/article-01.mp3",
-    "1": "podcast/360997e53fe88d9b/article-02.mp3",
-    "2": "podcast/360997e53fe88d9b/article-03.mp3",
-    "3": "podcast/360997e53fe88d9b/article-04.mp3",
-    "4": "podcast/360997e53fe88d9b/article-05.mp3",
-    "5": "podcast/360997e53fe88d9b/article-06.mp3",
-    "6": "podcast/360997e53fe88d9b/article-07.mp3",
-    "7": "podcast/360997e53fe88d9b/article-08.mp3",
-    "8": "podcast/360997e53fe88d9b/article-09.mp3",
-    "9": "podcast/360997e53fe88d9b/article-10.mp3",
-    "10": "podcast/360997e53fe88d9b/article-11.mp3",
-    "11": "podcast/360997e53fe88d9b/article-12.mp3",
-    "12": "podcast/360997e53fe88d9b/article-13.mp3",
-    "13": "podcast/360997e53fe88d9b/article-14.mp3",
-    "14": "podcast/360997e53fe88d9b/article-15.mp3",
-    "15": "podcast/360997e53fe88d9b/article-16.mp3",
-    "16": "podcast/360997e53fe88d9b/article-17.mp3",
-    "17": "podcast/360997e53fe88d9b/article-18.mp3",
-    "18": "podcast/360997e53fe88d9b/article-19.mp3",
-    "19": "podcast/360997e53fe88d9b/article-20.mp3",
-    "20": "podcast/360997e53fe88d9b/article-21.mp3",
-    "21": "podcast/360997e53fe88d9b/article-22.mp3",
-    "22": "podcast/360997e53fe88d9b/article-23.mp3"
+    "0": "podcast/e3a1611d575e9b0a/article-01.mp3",
+    "1": "podcast/e3a1611d575e9b0a/article-02.mp3",
+    "2": "podcast/e3a1611d575e9b0a/article-03.mp3",
+    "3": "podcast/e3a1611d575e9b0a/article-04.mp3",
+    "4": "podcast/e3a1611d575e9b0a/article-05.mp3",
+    "5": "podcast/e3a1611d575e9b0a/article-06.mp3",
+    "6": "podcast/e3a1611d575e9b0a/article-07.mp3",
+    "7": "podcast/e3a1611d575e9b0a/article-08.mp3",
+    "8": "podcast/e3a1611d575e9b0a/article-09.mp3",
+    "9": "podcast/e3a1611d575e9b0a/article-10.mp3",
+    "10": "podcast/e3a1611d575e9b0a/article-11.mp3",
+    "11": "podcast/e3a1611d575e9b0a/article-12.mp3",
+    "12": "podcast/e3a1611d575e9b0a/article-13.mp3",
+    "13": "podcast/e3a1611d575e9b0a/article-14.mp3",
+    "14": "podcast/e3a1611d575e9b0a/article-15.mp3",
+    "15": "podcast/e3a1611d575e9b0a/article-16.mp3",
+    "16": "podcast/e3a1611d575e9b0a/article-17.mp3",
+    "17": "podcast/e3a1611d575e9b0a/article-18.mp3",
+    "18": "podcast/e3a1611d575e9b0a/article-19.mp3",
+    "19": "podcast/e3a1611d575e9b0a/article-20.mp3",
+    "20": "podcast/e3a1611d575e9b0a/article-21.mp3"
   },
   "tts_model": "qwen-audio-3.1-tts-flash",
   "tts_voice": "longshuo_v3.1",

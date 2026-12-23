@@ -1,0 +1,1632 @@
+{
+  "date": "2026-12-24",
+  "sections": [
+    {
+      "category": "国内新闻",
+      "candidates": [
+        {
+          "source_id": "S1",
+          "title": "大风蓝色预警：10省区市部分地区有大风 局地阵风可达10级以上",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753864.shtml"
+        },
+        {
+          "source_id": "S2",
+          "title": "盘点2026时尚消费：六成受访青年期待“科技国潮”",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753856.shtml"
+        },
+        {
+          "source_id": "S3",
+          "title": "沈泽玮：从特朗普涉台表态到学者论战",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261224-10198278"
+        },
+        {
+          "source_id": "S4",
+          "title": "努力塑造对外开放新格局-新华网",
+          "publisher": "新华网",
+          "url": "https://www.news.cn/fortune/20261224/bf33fe81ce6e406c9f20f80d1f5eb778/c.html"
+        },
+        {
+          "source_id": "S5",
+          "title": "财经早知道｜金价或创13年来最大年度跌幅",
+          "publisher": "财新",
+          "url": "https://finance.caixin.com/2026-12-24/102518413.html"
+        },
+        {
+          "source_id": "S6",
+          "title": "槟榔行业“不确定因素”风波背后：全国统一监管还有多远？",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34677582"
+        },
+        {
+          "source_id": "S7",
+          "title": "中国发起并举办首次余震预测技术国际大赛",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml"
+        },
+        {
+          "source_id": "S8",
+          "title": "[视频]习近平对全国老干部工作作出重要指示强调 强化政治引领管理监督激励关怀 努力让广大老干部生活幸福老有所为 蔡奇出席全国老干部工作先进集体和先进个人表彰大会并讲话",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/23/VIDE1Mk8ITTUSDQyjqFJ8xPn261223.shtml"
+        },
+        {
+          "source_id": "S9",
+          "title": "寒潮蓝色预警：东北华北江南等地降温8至10℃ 局地降幅超14℃",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753863.shtml"
+        },
+        {
+          "source_id": "S10",
+          "title": "新能源汽车出海，这些城市是“隐性搭子”",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753854.shtml"
+        },
+        {
+          "source_id": "S11",
+          "title": "下午察：中共打虎再破纪录 “还有很多人等着处理”",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261223-10197832"
+        },
+        {
+          "source_id": "S12",
+          "title": "其他方式无法送达 北京税务局公告通知SOHO中国张欣离岸信托纳税",
+          "publisher": "财新",
+          "url": "https://economy.caixin.com/2026-12-24/102518410.html"
+        },
+        {
+          "source_id": "S13",
+          "title": "外资对上海投下坚定信任票：前十个月实际使用外资同比增长11.8%",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34773533"
+        },
+        {
+          "source_id": "S14",
+          "title": "甘肃以林草织锦绣",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753770.shtml"
+        },
+        {
+          "source_id": "S15",
+          "title": "[视频]【新思想引领新征程】城市更新 让生活更美好",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/23/VIDEu3Ysp6peeobDrVieIFK3261223.shtml"
+        },
+        {
+          "source_id": "S16",
+          "title": "事关你的钱袋子！快到年底了，这些事没做的抓紧",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753862.shtml"
+        },
+        {
+          "source_id": "S17",
+          "title": "“AI+消费”多点开花，打开市场增长新空间",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753853.shtml"
+        },
+        {
+          "source_id": "S18",
+          "title": "英美促港府让黎智英保外就医 学者：可能性低",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261223-10198312"
+        },
+        {
+          "source_id": "S19",
+          "title": "两家在华日企因违反中国出口管制法被查处 合计被罚超5亿元",
+          "publisher": "财新",
+          "url": "https://www.caixin.com/2026-12-24/102518407.html"
+        },
+        {
+          "source_id": "S20",
+          "title": "公司给面试者发补贴引热议，经济日报：善待求职者也是长期投资",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34773689"
+        },
+        {
+          "source_id": "S21",
+          "title": "跨界对话：水生态故事怎样讲给大众听？",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753760.shtml"
+        },
+        {
+          "source_id": "S22",
+          "title": "[视频]李强将出席澜沧江—湄公河合作第五次领导人会议",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/23/VIDEKesBufkPDLLVUqom5HEy261223.shtml"
+        },
+        {
+          "source_id": "S23",
+          "title": "高架飙车189km/h？一男子AI合成视频博流量被查",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753861.shtml"
+        },
+        {
+          "source_id": "S24",
+          "title": "真相来了丨个头大的都是催大的吗？关于草莓的最新消费提示",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753852.shtml"
+        },
+        {
+          "source_id": "S25",
+          "title": "胡衡华被双开：搞家族式腐败 私阅严重政治问题书籍",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261223-10197800"
+        },
+        {
+          "source_id": "S26",
+          "title": "民企参与重大项目建设范围扩大 能否扭转民间投资下行？",
+          "publisher": "财新",
+          "url": "https://economy.caixin.com/2026-12-23/102518388.html"
+        },
+        {
+          "source_id": "S27",
+          "title": "人民日报：这一年，世界这样读懂中国式现代化",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34773506"
+        },
+        {
+          "source_id": "S28",
+          "title": "青海：自然资源保护利用将实现全链条和长效化",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753756.shtml"
+        },
+        {
+          "source_id": "S29",
+          "title": "[视频]王沪宁对柬埔寨进行正式友好访问",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/23/VIDEvI0r0z9ncdhb2jKylzIY261223.shtml"
+        },
+        {
+          "source_id": "S30",
+          "title": "北京今天有弱降雪气温下降 明后天将全天冰冻",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753860.shtml"
+        },
+        {
+          "source_id": "S31",
+          "title": "一“码”一“单”见证金融高水平开放步伐加快",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml"
+        },
+        {
+          "source_id": "S32",
+          "title": "中国前11个月以旧换新带动销售超2.2万亿元 低于去年同期",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261223-10197587"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S22"
+          ],
+          "reason": "澜沧江—湄公河合作第五次领导人会议将于12月27日至29日在广西桂林举行，李强与泰国总理共同主持，属重大周边外交与区域合作新进展。"
+        },
+        {
+          "source_ids": [
+            "S29"
+          ],
+          "reason": "王沪宁对柬埔寨进行正式友好访问并会见柬方高层，是近期中国周边外交的重要高层互动。"
+        },
+        {
+          "source_ids": [
+            "S8"
+          ],
+          "reason": "习近平对全国老干部工作作出重要指示，蔡奇出席表彰大会，属中央层面重要政治部署，影响面广。"
+        },
+        {
+          "source_ids": [
+            "S25"
+          ],
+          "reason": "原重庆市委副书记、市长胡衡华被双开，官方通报涉家族式腐败等问题，属重大反腐进展。"
+        },
+        {
+          "source_ids": [
+            "S19"
+          ],
+          "reason": "两家在华日企因未经许可出口管制物项金属镓被罚超5亿元，是出口管制执法的重要新进展，涉及半导体关键材料。"
+        },
+        {
+          "source_ids": [
+            "S26"
+          ],
+          "reason": "国家发改委出台完善民营企业参与国家重大项目建设长效机制实施方案，扩大民企准入范围，属重大财经政策动向。"
+        },
+        {
+          "source_ids": [
+            "S4"
+          ],
+          "reason": "中央经济工作会议将推进高水平对外开放列为明年重大问题，新华网阐释开放新格局，属权威政策解读。"
+        },
+        {
+          "source_ids": [
+            "S12",
+            "S5"
+          ],
+          "reason": "北京税务局公告通知SOHO中国张欣就离岸信托收益申报个税，涉及高净值人群税收监管，财新两篇报道共同支撑。"
+        },
+        {
+          "source_ids": [
+            "S6"
+          ],
+          "reason": "槟榔行业监管动向持续发酵，多地加强管控、企业暂停收购后又恢复，全国统一监管走向受关注，属民生监管议题。"
+        },
+        {
+          "source_ids": [
+            "S15"
+          ],
+          "reason": "央视新闻联播报道城市更新进展，前三季度改造老旧小区1.6万个、惠及502万户，属重大民生工程。"
+        },
+        {
+          "source_ids": [
+            "S32"
+          ],
+          "reason": "商务部数据显示前11个月以旧换新带动销售超2.2万亿元但低于去年同期，是消费政策效果的重要财经数据。"
+        },
+        {
+          "source_ids": [
+            "S13"
+          ],
+          "reason": "上海前10个月实际使用外资同比增长11.8%，跨国公司地区总部和研发中心持续增加，反映外资信心与开放成效。"
+        },
+        {
+          "source_ids": [
+            "S10"
+          ],
+          "reason": "前11个月新能源汽车出口517.4万辆、同比增长1.2倍，占汽车出口过半，属外贸与产业重大动向。"
+        },
+        {
+          "source_ids": [
+            "S17"
+          ],
+          "reason": "商务部等8部门印发加快“人工智能+消费”发展实施意见，属消费与科技融合的政策新进展。"
+        },
+        {
+          "source_ids": [
+            "S31"
+          ],
+          "reason": "外籍人士来华扫码支付改善、中资新能源车险落地欧洲，体现金融高水平开放与人民币国际化推进。"
+        },
+        {
+          "source_ids": [
+            "S9",
+            "S1"
+          ],
+          "reason": "中央气象台同日发布寒潮蓝色预警和大风蓝色预警，影响东北华北江南等多地，属大范围民生天气事件，两源合并为一组。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S3",
+          "reason": "特朗普涉台表态与学者论战属评论分析，缺乏直接新事件证据，且偏国际政治评论。"
+        },
+        {
+          "source_id": "S11",
+          "reason": "“打虎”纪录盘点属综述评论，与S25等具体反腐事件部分重叠，独立新闻性较弱。"
+        },
+        {
+          "source_id": "S18",
+          "reason": "黎智英保外就医诉求属外部施压与学者判断，无港府新决定，新闻进展有限。"
+        },
+        {
+          "source_id": "S2",
+          "reason": "国潮消费调查属青年调查类软新闻，公共影响与新闻性弱于政策财经选题。"
+        },
+        {
+          "source_id": "S7",
+          "reason": "余震预测国际大赛属科技活动，影响范围有限。"
+        },
+        {
+          "source_id": "S14",
+          "reason": "甘肃林草治理属地方“十五五”规划解读，全国性影响有限。"
+        },
+        {
+          "source_id": "S28",
+          "reason": "青海自然资源保护利用属地方规划发布会内容，重要性低于全国性政策。"
+        },
+        {
+          "source_id": "S21",
+          "reason": "水生态传播高峰对话属行业研讨活动，公共影响有限。"
+        },
+        {
+          "source_id": "S20",
+          "reason": "面试补贴引热议属社会话题评论，新闻性偏软。"
+        },
+        {
+          "source_id": "S23",
+          "reason": "AI合成飙车视频被查属个案社会新闻，影响范围有限。"
+        },
+        {
+          "source_id": "S24",
+          "reason": "草莓消费提示属科普辟谣类内容，重要性较低。"
+        },
+        {
+          "source_id": "S16",
+          "reason": "年底个税确认与医保缴费提醒属服务性提示，非重大新闻事件。"
+        },
+        {
+          "source_id": "S30",
+          "reason": "北京弱降雪天气属地方天气提示，与S9/S1全国预警重复且范围小。"
+        },
+        {
+          "source_id": "S27",
+          "reason": "中国式现代化年度综述属宣传评论，非具体新事件。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "李强将出席澜沧江—湄公河合作第五次领导人会议",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://tv.cctv.com/2026/12/23/VIDEKesBufkPDLLVUqom5HEy261223.shtml",
+              "publisher": "央视网·新闻联播"
+            }
+          ]
+        },
+        {
+          "title": "王沪宁对柬埔寨进行正式友好访问",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://tv.cctv.com/2026/12/23/VIDEvI0r0z9ncdhb2jKylzIY261223.shtml",
+              "publisher": "央视网·新闻联播"
+            }
+          ]
+        },
+        {
+          "title": "习近平对全国老干部工作作出重要指示",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://tv.cctv.com/2026/12/23/VIDE1Mk8ITTUSDQyjqFJ8xPn261223.shtml",
+              "publisher": "央视网·新闻联播"
+            }
+          ]
+        },
+        {
+          "title": "原重庆市市长胡衡华被双开",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://www.zaobao.com.sg/news/china/story20261223-10197800",
+              "publisher": "联合早报·中国"
+            }
+          ]
+        },
+        {
+          "title": "两家在华日企因违反出口管制法被罚超5亿元",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.caixin.com/2026-12-24/102518407.html",
+              "publisher": "财新"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "国际政治",
+      "candidates": [
+        {
+          "source_id": "S33",
+          "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+        },
+        {
+          "source_id": "S34",
+          "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S35",
+          "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "source_id": "S36",
+          "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss"
+        },
+        {
+          "source_id": "S37",
+          "title": "Steinmeier: German democracy 'stronger than some believe'",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S38",
+          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+          "publisher": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+        },
+        {
+          "source_id": "S39",
+          "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss"
+        },
+        {
+          "source_id": "S40",
+          "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss"
+        },
+        {
+          "source_id": "S41",
+          "title": "South Korean students protest ousting of Supreme Court chief justice",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss"
+        },
+        {
+          "source_id": "S42",
+          "title": "International force to deploy to Gaza by February: Board of Peace official",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss"
+        },
+        {
+          "source_id": "S43",
+          "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss"
+        },
+        {
+          "source_id": "S44",
+          "title": "Beirut port blast: Are victims’ families closer to justice?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss"
+        },
+        {
+          "source_id": "S45",
+          "title": "Is Trump planning to invade Cuba? What we know",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss"
+        },
+        {
+          "source_id": "S46",
+          "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss"
+        },
+        {
+          "source_id": "S47",
+          "title": "Ukraine: Christmas holiday ceasefire goes into effect",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S48",
+          "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+        },
+        {
+          "source_id": "S49",
+          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+          "publisher": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+        },
+        {
+          "source_id": "S50",
+          "title": "El Nino fueled mudslides kill dozens in Peru",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S51",
+          "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S52",
+          "title": "Spain's conservatives take control of new parliament with support from far right",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right"
+        },
+        {
+          "source_id": "S53",
+          "title": "How the ‘pink city’ of Toulouse became France’s third largest",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse"
+        },
+        {
+          "source_id": "S54",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S55",
+          "title": "Six people arrested in Panama over deaths of two American women",
+          "publisher": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama"
+        },
+        {
+          "source_id": "S56",
+          "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S33",
+            "S35",
+            "S47",
+            "S54"
+          ],
+          "reason": "俄乌圣诞停火生效但此前俄军大规模空袭致至少十余人死亡，停火脆弱且双方威胁报复，属重大地区冲突新进展。"
+        },
+        {
+          "source_ids": [
+            "S42"
+          ],
+          "reason": "国际稳定部队预计2027年2月部署加沙，并给出重建与哈马斯解除武装的具体时间表，是中东外交与安全格局的重要新动向。"
+        },
+        {
+          "source_ids": [
+            "S48"
+          ],
+          "reason": "联合国大会批准波拉德出任代理秘书长，系1961年以来首次因僵局产生临时领导人，直接影响联合国治理与全球外交。"
+        },
+        {
+          "source_ids": [
+            "S52"
+          ],
+          "reason": "西班牙人民党在极右翼Vox支持下掌控新议会两院，影响预算与立法走向，是欧洲政治右转的重要选举结果。"
+        },
+        {
+          "source_ids": [
+            "S45"
+          ],
+          "reason": "美军在关塔那摩附近进行两栖训练并传出部署，古巴方面否认威胁，美古紧张升级涉及重大地区安全与外交。"
+        },
+        {
+          "source_ids": [
+            "S38",
+            "S46",
+            "S50"
+          ],
+          "reason": "强厄尔尼诺引发南美洪灾与泥石流，玻利维亚矿工被困、巴拉圭宣布气候灾难、秘鲁至少54人死亡，属重大跨国灾害与人道事件。"
+        },
+        {
+          "source_ids": [
+            "S39"
+          ],
+          "reason": "智利监管机构下令关闭英美资源旗下大型铜矿，涉及环境危机与高管法律责任，影响全球铜供应与矿业监管。"
+        },
+        {
+          "source_ids": [
+            "S49"
+          ],
+          "reason": "联邦法官暂时阻止特朗普政府遣返4400余名索马里难民，涉及美国移民政策与司法制衡的重大争议。"
+        },
+        {
+          "source_ids": [
+            "S41"
+          ],
+          "reason": "韩国数千学生抗议政府推动罢免最高法院首席大法官，涉及司法独立与政治对抗，属重大国内政治事件。"
+        },
+        {
+          "source_ids": [
+            "S44"
+          ],
+          "reason": "黎巴嫩法官起诉50余人，贝鲁特港爆炸受害者家属追责出现新进展，但判决仍可能遥遥无期。"
+        },
+        {
+          "source_ids": [
+            "S51"
+          ],
+          "reason": "德国萨克森-安哈尔特州AfD政府计划设立“再移民协调办公室”，极右翼政策落地引发全国及欧洲关注。"
+        },
+        {
+          "source_ids": [
+            "S56"
+          ],
+          "reason": "孟加拉国前总理哈西娜宣布有意回国，支持者与2024年抗议运动领袖冲突加剧，政局紧张升级。"
+        },
+        {
+          "source_ids": [
+            "S40"
+          ],
+          "reason": "特朗普政府将美国红十字会历史总部出售给私人基金会的交易引发民主党质疑，涉及公共资产处置争议。"
+        },
+        {
+          "source_ids": [
+            "S37"
+          ],
+          "reason": "德国总统施泰因迈尔发表任内最后一次圣诞讲话，强调民主韧性，在极右翼抬头背景下具有政治象征意义。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S34",
+          "reason": "美国暴风雪属天气灾害与国内民生，非国际政治核心议题，且影响范围限于美国国内。"
+        },
+        {
+          "source_id": "S36",
+          "reason": "伯利恒隔离墙壁画属文化表达，缺乏明确政策或外交影响，重要性不足。"
+        },
+        {
+          "source_id": "S43",
+          "reason": "也门家庭赊账维生属人道民生特写，无新政策或重大事件进展。"
+        },
+        {
+          "source_id": "S53",
+          "reason": "图卢兹成为法国第三大城市属城市人口统计话题，非国际政治重大动向。"
+        },
+        {
+          "source_id": "S55",
+          "reason": "巴拿马逮捕涉两名美国女性死亡案嫌疑人属刑事案件，国际政治影响有限。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "美联邦法官暂时阻止遣返4400余名索马里难民",
+          "rank": 8,
+          "sources": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+              "publisher": "The Guardian World"
+            }
+          ]
+        },
+        {
+          "title": "韩国数千学生抗议政府推动罢免最高法院首席大法官",
+          "rank": 9,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "特朗普政府出售美国红十字会历史总部引质疑",
+          "rank": 13,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "娱乐文化",
+      "candidates": [
+        {
+          "source_id": "S57",
+          "title": "Clint Eastwood: Embraced by Hollywood Even as He Rewrote Its Rules",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-critics-appreciation-actor-director-1236783528/"
+        },
+        {
+          "source_id": "S58",
+          "title": "Netflix’s World Cup Deal Enters the Political Arena",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/"
+        },
+        {
+          "source_id": "S59",
+          "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096/"
+        },
+        {
+          "source_id": "S60",
+          "title": "Happy Holidays, We’ve Got a Lot to Do. Signed, Skydance Bosses",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/skydance-ceos-end-of-year-note-1236783492/"
+        },
+        {
+          "source_id": "S61",
+          "title": "Lamorne Morris Recalls Jon Hamm Gag During ‘Fargo’ Finale Scene: “He Took So Much Pressure Off”",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/lamorne-morris-jon-hamm-gag-fargo-finale-scene-1236783441/"
+        },
+        {
+          "source_id": "S62",
+          "title": "Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/"
+        },
+        {
+          "source_id": "S63",
+          "title": "Why ‘Timberlake’ Didn’t Rescue Justin Timberlake’s Problematic Reputation",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/music/columns/timberlake-finale-review-justin-timberlake-apple-tv-1236984074/"
+        },
+        {
+          "source_id": "S64",
+          "title": "Lionsgate, Studio With “For Sale” Sign Attached, Is On a Winning Streak",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/lionsgate-screen-adaptations-1236783184/"
+        },
+        {
+          "source_id": "S65",
+          "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-directors-bad-reviews-deaths-kids-movie-1236984067/"
+        },
+        {
+          "source_id": "S66",
+          "title": "Meryl Streep Remembers Her ‘Bridges Of Madison County’ Co-Star & Director Clint Eastwood As “Singularly American Giant”",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/meryl-streep-clint-eastwood-tribute-bridges-of-madison-county-1237257618/"
+        },
+        {
+          "source_id": "S67",
+          "title": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-criticism-interview-downey-1236783376/"
+        },
+        {
+          "source_id": "S68",
+          "title": "Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/robert-carradine-family-settlement-wrongful-death-lawsuit-1236984068/"
+        },
+        {
+          "source_id": "S69",
+          "title": "‘Cupertino’ Creators Michelle & Robert King Accuse Real-Life Tech Bros Of Stealing Plot Points From Their CBS Drama: “Find Your Own”",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/cupertino-creators-tech-bros-inteview-1237252754/"
+        },
+        {
+          "source_id": "S70",
+          "title": "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/"
+        },
+        {
+          "source_id": "S71",
+          "title": "Josh Brolin Recalls Childhood Memories With Clint Eastwood Following Dad James Brolin’s Tribute",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/josh-brolin-childhood-clint-eastwood-james-brolin-tribute-1236783359/"
+        },
+        {
+          "source_id": "S72",
+          "title": "Joe Russo Didn’t Direct ‘Avengers: Doomsday,’ But He’s Still Getting All Your Tweets About It",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/joe-russo-avengers-doomsday-tweets-1236783264/"
+        },
+        {
+          "source_id": "S73",
+          "title": "The Night Clint Eastwood Saved The Oscars From Charlton Heston (Video)",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/clint-eastwood-saved-oscars-charlton-heston-video-1973-1237257553/"
+        },
+        {
+          "source_id": "S74",
+          "title": "CMAT, One of 2026’s Music Breakthroughs, on Her Rise to Stardom: ‘I Love Fame — I Just Don’t Know That I Love It for Me’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/music/news/cmat-rising-star-irish-interview-1236984045/"
+        },
+        {
+          "source_id": "S75",
+          "title": "Streaming Ratings: ‘Murder of JonBenet Ramsey’ Premieres at No. 1",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-dec-7-13-2026-1236783240/"
+        },
+        {
+          "source_id": "S76",
+          "title": "Cannes Chief Thierry Frémaux Pays Tribute to Clint Eastwood: ‘His Body of Work Is Inseparable From His Presence, His Face, His Physicality’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/global/cannes-thierry-fremaux-remembers-clint-eastwood-1236984039/"
+        },
+        {
+          "source_id": "S77",
+          "title": "Clint Eastwood’s Cause Of Death Confirmed",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/"
+        },
+        {
+          "source_id": "S78",
+          "title": "‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/"
+        },
+        {
+          "source_id": "S79",
+          "title": "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537/"
+        },
+        {
+          "source_id": "S80",
+          "title": "M. Night Shyamalan’s Next Movie Sets 2028 Release From Warner Bros. as Ryan Reynolds’ ‘Animal Friends’ Removed From Calendar",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/m-night-shyamalan-release-warner-bros-animal-friends-nasty-1236783254/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S65",
+            "S67",
+            "S70"
+          ],
+          "reason": "《复仇者联盟：末日》创北美首周末票房纪录但口碑争议，导演回应及前主演表态构成同一事件的新进展，体现重要作品的市场与舆论影响。"
+        },
+        {
+          "source_ids": [
+            "S58"
+          ],
+          "reason": "Netflix独家获得世界杯美国转播权引发国会关注，涉及流媒体付费墙与公共观看权，是娱乐产业与政策交叉的重要新进展。"
+        },
+        {
+          "source_ids": [
+            "S60"
+          ],
+          "reason": "Skydance完成派拉蒙与华纳兄弟合并后启动裁员、买断和重组，直接反映好莱坞重大并购后的行业结构调整。"
+        },
+        {
+          "source_ids": [
+            "S59"
+          ],
+          "reason": "《Frisco King》创Paramount+史上第四大首播成绩，是流媒体平台原创内容竞争的重要数据进展。"
+        },
+        {
+          "source_ids": [
+            "S64"
+          ],
+          "reason": "狮门影业在潜在出售背景下大举收购文学IP并迎来业绩连胜，体现制片厂战略与并购动向。"
+        },
+        {
+          "source_ids": [
+            "S68"
+          ],
+          "reason": "罗伯特·卡拉丁家属就非正常死亡诉讼达成和解，涉及演员家庭与加州大学，是娱乐界法律事件的新进展。"
+        },
+        {
+          "source_ids": [
+            "S75"
+          ],
+          "reason": "《JonBenet Ramsey谋杀案》登顶流媒体收视榜，反映真实犯罪题材剧集的市场表现。"
+        },
+        {
+          "source_ids": [
+            "S78",
+            "S79",
+            "S80"
+          ],
+          "reason": "华纳兄弟调整多部影片档期，包括沙马兰新片定档2028年及《动物朋友》撤档，是制片厂发行策略的集中新进展。"
+        },
+        {
+          "source_ids": [
+            "S69"
+          ],
+          "reason": "《Cupertino》主创公开指责硅谷科技高管“窃取剧情”，涉及CBS剧集与科技行业互动，具有话题性。"
+        },
+        {
+          "source_ids": [
+            "S63"
+          ],
+          "reason": "贾斯汀·汀布莱克纪录片未能修复其公众形象，反映明星公关与音乐行业声誉管理问题。"
+        },
+        {
+          "source_ids": [
+            "S74"
+          ],
+          "reason": "CMAT成为2026年音乐突破新星，体现音乐行业新人崛起与节展表现。"
+        },
+        {
+          "source_ids": [
+            "S62"
+          ],
+          "reason": "马修·默瑟披露《Critical Role》真人电影剧本及游戏配音项目，涉及IP开发与跨媒体布局。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S61",
+          "reason": "演员回忆《冰血暴》片场趣事，属幕后花絮，缺乏行业影响和新进展。"
+        },
+        {
+          "source_id": "S72",
+          "reason": "同名编剧乔·鲁索因推特被误认，属网络趣闻，公共影响有限。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "《复仇者联盟：末日》导演回应口碑争议",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-criticism-interview-downey-1236783376/",
+              "publisher": "The Hollywood Reporter"
+            },
+            {
+              "url": "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/",
+              "publisher": "Variety"
+            }
+          ]
+        },
+        {
+          "title": "罗伯特·卡拉丁家属非正常死亡诉讼达成和解",
+          "rank": 6,
+          "sources": [
+            {
+              "url": "https://variety.com/2026/film/news/robert-carradine-family-settlement-wrongful-death-lawsuit-1236984068/",
+              "publisher": "Variety"
+            }
+          ]
+        },
+        {
+          "title": "《JonBenet Ramsey谋杀案》登顶流媒体收视榜",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-dec-7-13-2026-1236783240/",
+              "publisher": "The Hollywood Reporter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "消费科技",
+      "candidates": [
+        {
+          "source_id": "S81",
+          "title": "In Memoriam: Clint Eastwood",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
+        },
+        {
+          "source_id": "S82",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "source_id": "S83",
+          "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+        },
+        {
+          "source_id": "S84",
+          "title": "Ways you can improve your Google search results",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/"
+        },
+        {
+          "source_id": "S85",
+          "title": "LG is updating the webOS home screen for 2027",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/"
+        },
+        {
+          "source_id": "S86",
+          "title": "Tesla delivers its first Cybercab to a private customer",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+        },
+        {
+          "source_id": "S87",
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+        },
+        {
+          "source_id": "S88",
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+        },
+        {
+          "source_id": "S89",
+          "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+        },
+        {
+          "source_id": "S90",
+          "title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/"
+        },
+        {
+          "source_id": "S91",
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        },
+        {
+          "source_id": "S92",
+          "title": "Hundreds of papers include randomly generated data",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+        },
+        {
+          "source_id": "S93",
+          "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/"
+        },
+        {
+          "source_id": "S94",
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+        },
+        {
+          "source_id": "S95",
+          "title": "Roku's home screen is recommending Fox apps following acquisition",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/"
+        },
+        {
+          "source_id": "S96",
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+        },
+        {
+          "source_id": "S97",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        },
+        {
+          "source_id": "S98",
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+        },
+        {
+          "source_id": "S99",
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+        },
+        {
+          "source_id": "S100",
+          "title": "That AI wearable you don't like just got worse (again)",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/"
+        },
+        {
+          "source_id": "S101",
+          "title": "US AI regulations, from principles to (a lack of) actions",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+        },
+        {
+          "source_id": "S102",
+          "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/"
+        },
+        {
+          "source_id": "S103",
+          "title": "Handy tech tips that will get you through TSA faster this holiday season",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2348211/tsa-tricks-tsa-faster-holiday-season/"
+        },
+        {
+          "source_id": "S104",
+          "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S86",
+            "S99"
+          ],
+          "reason": "特斯拉首次向私人买家交付无方向盘、无踏板的Cybercab，属消费科技重大新进展，且联邦安全调查仍在进行，影响范围广。"
+        },
+        {
+          "source_ids": [
+            "S96",
+            "S94"
+          ],
+          "reason": "中国据报考虑稀土出口禁令以反制美国AI芯片限制，可能冲击全球芯片生产，属重大行业与供应链动向。"
+        },
+        {
+          "source_ids": [
+            "S97"
+          ],
+          "reason": "Cloudflare报告12月网络攻击响应呼叫激增3000%，AI黑客工具加速攻击，直接关系消费者与企业网络安全。"
+        },
+        {
+          "source_ids": [
+            "S82"
+          ],
+          "reason": "OpenAI CEO公开呼吁设立联邦AI安全机构，是可归因的政策倡议，涉及AI监管走向与公众利益。"
+        },
+        {
+          "source_ids": [
+            "S85"
+          ],
+          "reason": "LG宣布2027年webOS主屏改版，内容与个性化推荐优先，直接影响智能电视用户使用体验。"
+        },
+        {
+          "source_ids": [
+            "S95"
+          ],
+          "reason": "Roku收购后主屏推荐Fox应用，反映流媒体平台并购对消费者界面与内容分发的影响。"
+        },
+        {
+          "source_ids": [
+            "S100"
+          ],
+          "reason": "Friend AI吊坠改为每月999美元订阅，商业模式剧变，直接关系消费者购买决策。"
+        },
+        {
+          "source_ids": [
+            "S102"
+          ],
+          "reason": "99美元Violet Phone采用开源微内核并支持用户自行编写应用，属新型消费设备尝试。"
+        },
+        {
+          "source_ids": [
+            "S91"
+          ],
+          "reason": "Palo Alto Networks收购Terra Security以应对AI安全威胁，属网络安全行业重要并购。"
+        },
+        {
+          "source_ids": [
+            "S88"
+          ],
+          "reason": "报道称Anthropic由数万AI代理运营，涉及AI公司治理与就业影响，但依赖内部报告，证据待核实。"
+        },
+        {
+          "source_ids": [
+            "S89"
+          ],
+          "reason": "英国就业法庭因AI生成投诉激增不堪重负，反映AI对司法与公共服务的现实冲击。"
+        },
+        {
+          "source_ids": [
+            "S101"
+          ],
+          "reason": "美国AI监管从原则到行动的讨论，涉及联邦与州监管走向，属行业政策议题。"
+        },
+        {
+          "source_ids": [
+            "S83",
+            "S98"
+          ],
+          "reason": "SpaceX就乌克兰Starlink限制作出说明，涉及卫星互联网服务控制与国会审查，但偏国际政治与安全。"
+        },
+        {
+          "source_ids": [
+            "S92"
+          ],
+          "reason": "数百篇论文含随机生成数据，涉及科研诚信与AI数据问题，但非直接消费科技产品。"
+        },
+        {
+          "source_ids": [
+            "S104"
+          ],
+          "reason": "星舰两级安全返回是航天重大进展，但属航天领域而非消费科技。"
+        },
+        {
+          "source_ids": [
+            "S87"
+          ],
+          "reason": "BepiColombo水星任务隔热罩未能抛弃，属航天工程问题，与消费科技关联弱。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S81",
+          "reason": "克林特·伊斯特伍德去世属娱乐文化人物新闻，非消费科技选题。"
+        },
+        {
+          "source_id": "S84",
+          "reason": "Google搜索技巧属使用指南，无新进展或行业影响。"
+        },
+        {
+          "source_id": "S90",
+          "reason": "《三体》第二季预告属娱乐文化内容，非消费科技行业变化。"
+        },
+        {
+          "source_id": "S93",
+          "reason": "Android流媒体盒子对比属导购评测，无新闻事件。"
+        },
+        {
+          "source_id": "S103",
+          "reason": "TSA出行科技提示属服务性指南，无新闻价值。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "Cloudflare称12月网络攻击响应呼叫激增3000%",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+              "publisher": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI CEO呼吁设立联邦AI安全机构",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+              "publisher": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "title": "LG宣布2027年webOS主屏改版，内容与个性化推荐优先",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/",
+              "publisher": "Engadget"
+            }
+          ]
+        },
+        {
+          "title": "Friend AI吊坠改为每月999美元订阅",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+              "publisher": "Engadget"
+            }
+          ]
+        },
+        {
+          "title": "美国AI监管从原则走向行动仍存落差",
+          "rank": 12,
+          "sources": [
+            {
+              "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+              "publisher": "Ars Technica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Apple",
+      "candidates": [
+        {
+          "source_id": "S105",
+          "title": "How Apple's lawsuit quietly delayed Alabama's age assurance law",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/23/how-apples-lawsuit-quietly-delayed-alabamas-age-assurance-law?utm_source=rss"
+        },
+        {
+          "source_id": "S106",
+          "title": "Should You Upgrade to the 2026 Apple TV 4K?",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/23/apple-tv-4k-upgrade-video/"
+        },
+        {
+          "source_id": "S107",
+          "title": "ChatGPT & Codex for Intel-based Macs will no longer be supported",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/23/chatgpt-codex-for-intel-based-macs-will-no-longer-be-supported?utm_source=rss"
+        },
+        {
+          "source_id": "S108",
+          "title": "New Apple Account Rules for California Teens Start January 1",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/"
+        },
+        {
+          "source_id": "S109",
+          "title": "Apple insists Epic is demanding files irrelevant to the legal battle",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/23/apple-insists-epic-is-asking-for-files-irrelevant-to-the-companies-lawsuit?utm_source=rss"
+        },
+        {
+          "source_id": "S110",
+          "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/"
+        },
+        {
+          "source_id": "S111",
+          "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026/"
+        },
+        {
+          "source_id": "S112",
+          "title": "Apple details age assurance requirements for California, Alabama rollout paused",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/"
+        },
+        {
+          "source_id": "S113",
+          "title": "How to use SteamCMD to install game servers using macOS Terminal",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/inside/macos/tips/how-to-use-steamcmd-to-install-game-servers-using-macos-terminal?utm_source=rss"
+        },
+        {
+          "source_id": "S114",
+          "title": "Apple says Epic’s document review fails to prove it withheld key records",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/"
+        },
+        {
+          "source_id": "S115",
+          "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features/"
+        },
+        {
+          "source_id": "S116",
+          "title": "Apple TV Show 'Severance' Now Has Playing Cards",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/23/severance-playing-cards/"
+        },
+        {
+          "source_id": "S117",
+          "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/"
+        },
+        {
+          "source_id": "S118",
+          "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it/"
+        },
+        {
+          "source_id": "S119",
+          "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/"
+        },
+        {
+          "source_id": "S120",
+          "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
+          "publisher": "9to5Mac",
+          "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/"
+        },
+        {
+          "source_id": "S121",
+          "title": "Apple Home has two new products launching next year, here’s what’s coming",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/"
+        },
+        {
+          "source_id": "S122",
+          "title": "AirPods with cameras might be Apple's Siri AI gateway drug",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/23/airpods-with-cameras-might-be-apples-siri-ai-gateway-drug?utm_source=rss"
+        },
+        {
+          "source_id": "S123",
+          "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/"
+        },
+        {
+          "source_id": "S124",
+          "title": "Design revisions have not been kind to iPhone 18, will still be a huge seller",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/23/design-revisions-have-not-been-kind-to-iphone-18-will-still-be-a-huge-seller?utm_source=rss"
+        },
+        {
+          "source_id": "S125",
+          "title": "Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/"
+        },
+        {
+          "source_id": "S126",
+          "title": "Pluribus season 2 gets new update as higher episode count revealed",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/23/pluribus-season-2-gets-new-update-as-higher-episode-count-revealed/"
+        },
+        {
+          "source_id": "S127",
+          "title": "Weezer's live performance on Zane Lowe's show is now on Apple Music",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/23/weezers-live-performance-on-zane-lowes-show-is-now-on-apple-music?utm_source=rss"
+        },
+        {
+          "source_id": "S128",
+          "title": "Why Apple Scaled Back Its iPhone 20 Pro Redesign",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/23/why-apple-scaled-back-its-iphone-20-pro-redesign/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S105",
+            "S108",
+            "S112"
+          ],
+          "reason": "苹果因诉讼推迟阿拉巴马州年龄验证法执行，同时公布加州新规，直接影响App Store用户与开发者，属Apple主体且有明确新进展。"
+        },
+        {
+          "source_ids": [
+            "S109",
+            "S114"
+          ],
+          "reason": "Epic与苹果就文件披露争议提交新法庭文件，涉及App Store收费诉讼，是苹果法律与平台政策的重要进展。"
+        },
+        {
+          "source_ids": [
+            "S107",
+            "S110"
+          ],
+          "reason": "OpenAI宣布停止支持Intel Mac版ChatGPT与Codex，直接影响苹果Mac用户和产品生态，属苹果产品相关新进展。"
+        },
+        {
+          "source_ids": [
+            "S125"
+          ],
+          "reason": "苹果发布支持文档警告iPhone Duo内屏贴膜可能损坏折叠屏，涉及苹果产品使用安全与消费者指引。"
+        },
+        {
+          "source_ids": [
+            "S123"
+          ],
+          "reason": "苹果TikTok官方账号疑似被入侵并更名，涉及苹果品牌与账号安全，事件具体且已更新修复。"
+        },
+        {
+          "source_ids": [
+            "S117"
+          ],
+          "reason": "macOS 27.3新隐私权限引发罗技外设软件警告，涉及苹果系统隐私控制与用户实际使用体验。"
+        },
+        {
+          "source_ids": [
+            "S111"
+          ],
+          "reason": "苹果TV 2026年获得近300项奖项并达成EGOT，属苹果服务业务重要成绩，有明确行业影响。"
+        },
+        {
+          "source_ids": [
+            "S106"
+          ],
+          "reason": "2026款Apple TV 4K涨价至299美元，涉及苹果产品定价与消费者升级决策，属产品评测类新信息。"
+        },
+        {
+          "source_ids": [
+            "S115"
+          ],
+          "reason": "iOS 27.4发布时间与功能预期，涉及苹果系统更新节奏和iPhone用户功能，属产品服务新进展。"
+        },
+        {
+          "source_ids": [
+            "S118"
+          ],
+          "reason": "iOS 27为AirPods Pro新增控制中心自适应音频设置，涉及苹果产品功能更新与用户使用。"
+        },
+        {
+          "source_ids": [
+            "S126"
+          ],
+          "reason": "Apple TV剧集《Pluribus》第二季集数增加并获演员更新，属苹果内容业务新进展。"
+        },
+        {
+          "source_ids": [
+            "S121"
+          ],
+          "reason": "苹果Home明年将推出两款新产品，涉及苹果智能家居产品线，但主要基于传闻，证据强度有限。"
+        },
+        {
+          "source_ids": [
+            "S122"
+          ],
+          "reason": "带摄像头AirPods被视为苹果Siri AI入口，涉及苹果未来产品方向，但属传闻分析。"
+        },
+        {
+          "source_ids": [
+            "S124"
+          ],
+          "reason": "爆料称iPhone 18设计缩水但仍将热销，涉及苹果主力产品，但为泄露信息，证据有限。"
+        },
+        {
+          "source_ids": [
+            "S128"
+          ],
+          "reason": "古尔曼称iPhone 20 Pro因玻璃装配问题缩减设计，涉及苹果旗舰产品，但属播客传闻。"
+        },
+        {
+          "source_ids": [
+            "S116"
+          ],
+          "reason": "Apple TV剧集《Severance》推出主题扑克牌，属苹果内容衍生品，影响范围较小。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S113",
+          "reason": "SteamCMD安装游戏服务器教程，属操作指南，非苹果主体新闻。"
+        },
+        {
+          "source_id": "S119",
+          "reason": "Friend AI项链涨价至每年1.2万美元，属消费科技其他公司产品，非苹果直接相关。"
+        },
+        {
+          "source_id": "S120",
+          "reason": "YouTube Music界面更新，属其他公司消费科技产品，非苹果相关。"
+        },
+        {
+          "source_id": "S127",
+          "reason": "Weezer在Apple Music的现场演出上线，属内容发布，行业影响有限。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "苹果公布加州年龄验证新规，阿拉巴马州执行暂缓",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/",
+              "publisher": "MacRumors"
+            },
+            {
+              "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        },
+        {
+          "title": "苹果回应Epic文件披露争议，称对方证据不相关",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://appleinsider.com/articles/26/12/23/apple-insists-epic-is-asking-for-files-irrelevant-to-the-companies-lawsuit?utm_source=rss",
+              "publisher": "AppleInsider"
+            },
+            {
+              "url": "https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI将停止支持Intel Mac版ChatGPT与Codex",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        },
+        {
+          "title": "苹果TikTok官方账号疑似被入侵后恢复",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/",
+              "publisher": "MacRumors"
+            }
+          ]
+        },
+        {
+          "title": "macOS 27.3新隐私权限引发罗技外设软件警告",
+          "rank": 6,
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
