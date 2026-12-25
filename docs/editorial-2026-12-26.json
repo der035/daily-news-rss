@@ -1,0 +1,1726 @@
+{
+  "date": "2026-12-26",
+  "sections": [
+    {
+      "category": "国内新闻",
+      "candidates": [
+        {
+          "source_id": "S1",
+          "title": "山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml"
+        },
+        {
+          "source_id": "S2",
+          "title": "美拟签新法收紧对华晶片出口 中国商务部：必将反制",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261226-10205835"
+        },
+        {
+          "source_id": "S3",
+          "title": "中国人民银行：推动货币政策操作框架改革完善",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml"
+        },
+        {
+          "source_id": "S4",
+          "title": "“工作不好找？”强身健体找准新动向——三谈警惕所谓“经济寒冬论”流感病毒",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34790469"
+        },
+        {
+          "source_id": "S5",
+          "title": "台青知世派｜台商二代：大陆是台胞安心发展的沃土",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755099.shtml"
+        },
+        {
+          "source_id": "S6",
+          "title": "[视频]中共中央政治局召开民主生活会强调 持之以恒推进全面从严治党 以实际行动迎接党的二十一大胜利召开 中共中央总书记习近平主持会议并发表重要讲话",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/25/VIDEjRBxCaLvV4A1g6VUme6x261225.shtml"
+        },
+        {
+          "source_id": "S7",
+          "title": "央行：完善资本市场稳市机制 提供充足流动性保障",
+          "publisher": "财新",
+          "url": "https://finance.caixin.com/2026-12-25/102519107.html"
+        },
+        {
+          "source_id": "S8",
+          "title": "“AI数学家”袭来，人类数学家何为",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml"
+        },
+        {
+          "source_id": "S9",
+          "title": "基隆市两议员退出国民党后当选正副议长",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261225-10205093"
+        },
+        {
+          "source_id": "S10",
+          "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml"
+        },
+        {
+          "source_id": "S11",
+          "title": "京冀首条跨省域地铁正式通车",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34790185"
+        },
+        {
+          "source_id": "S12",
+          "title": "探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754990.shtml"
+        },
+        {
+          "source_id": "S13",
+          "title": "[视频]【学习贯彻党的二十届五中全会精神】深入基层宣讲 推动全会精神走深走实",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/25/VIDEQbALrRBZxY2OOhP1uv9h261225.shtml"
+        },
+        {
+          "source_id": "S14",
+          "title": "下周前瞻：美加关税战再起；美国新一届国会启幕",
+          "publisher": "财新",
+          "url": "https://china.caixin.com/2026-12-25/102519094.html"
+        },
+        {
+          "source_id": "S15",
+          "title": "一票难求！APEC盛会主会场开放预约",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml"
+        },
+        {
+          "source_id": "S16",
+          "title": "中国办展纪念收复南中国海诸岛80周年 重申主权主张",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261225-10204866"
+        },
+        {
+          "source_id": "S17",
+          "title": "金价今年跌超16% 明年或将怎么走？",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml"
+        },
+        {
+          "source_id": "S18",
+          "title": "国际锐评丨所谓“贸易失衡”怪不到中国头上",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34789433"
+        },
+        {
+          "source_id": "S19",
+          "title": "中国国际友好城市联合会第六届理事会第二次会议在长沙召开",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754988.shtml"
+        },
+        {
+          "source_id": "S20",
+          "title": "[视频]中共中央组织部下发通知要求 在元旦春节期间开展走访慰问生活困难党员、老党员、老干部活动",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/25/VIDEFFVrghO4WIxBAFiB51Wd261225.shtml"
+        },
+        {
+          "source_id": "S21",
+          "title": "图集｜俄乌冲突以来首次节日停火开启",
+          "publisher": "财新",
+          "url": "https://photos.caixin.com/2026-12-25/102519023.html"
+        },
+        {
+          "source_id": "S22",
+          "title": "灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml"
+        },
+        {
+          "source_id": "S23",
+          "title": "浙江宣传：完善稳市机制并非为投资者收益兜底",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261225-10204737"
+        },
+        {
+          "source_id": "S24",
+          "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml"
+        },
+        {
+          "source_id": "S25",
+          "title": "言短意长丨定制校车比公交还贵？不能让运营压力全由家长来背",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34787843"
+        },
+        {
+          "source_id": "S26",
+          "title": "宁夏第四次全国农业普查现场登记将于2027年1月1日启动",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754975.shtml"
+        },
+        {
+          "source_id": "S27",
+          "title": "[视频]各地各部门出台多项关爱举措 保障困难群众温暖过节",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/25/VIDEjeWIn8YT0IXwOzaXfJCU261225.shtml"
+        },
+        {
+          "source_id": "S28",
+          "title": "GPT周报｜字节跳动大模型“一号位”吴永辉辞职；OpenAI智能体“结婚”“生女” 后被叫停；法院判决Meta在荷兰停售AI眼镜",
+          "publisher": "财新",
+          "url": "https://www.caixin.com/2026-12-25/102519010.html"
+        },
+        {
+          "source_id": "S29",
+          "title": "“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml"
+        },
+        {
+          "source_id": "S30",
+          "title": "中国多地明确不组织跨年庆祝活动",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261225-10205011"
+        },
+        {
+          "source_id": "S31",
+          "title": "财经老王丨明年，国家的钱要怎么花？",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml"
+        },
+        {
+          "source_id": "S32",
+          "title": "上海气温将跌破冰点，这次“冷”要当心什么？",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34788338"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S6"
+          ],
+          "reason": "中共中央政治局召开民主生活会，部署全面从严治党并迎接党的二十一大，属最高层级政治动向，公共影响最大。"
+        },
+        {
+          "source_ids": [
+            "S2"
+          ],
+          "reason": "美方拟签署收紧对华AI芯片出口法案，商务部明确将坚决反制，直接关系中美经贸科技博弈与全球产供链，属重大外交财经动向。"
+        },
+        {
+          "source_ids": [
+            "S1"
+          ],
+          "reason": "山西新绛化工厂爆炸造成5人失联、周边村镇受损，后续人员安置与房屋排查同步推进，是重大安全生产事件的最新进展。"
+        },
+        {
+          "source_ids": [
+            "S7",
+            "S23"
+          ],
+          "reason": "央行货币政策委员会例会提出完善资本市场稳市机制、提供充足流动性，浙江宣传同步阐释稳市机制并非收益兜底，属重大财经政策动向。"
+        },
+        {
+          "source_ids": [
+            "S3"
+          ],
+          "reason": "央行明确继续实施适度宽松货币政策并推动操作框架改革，是宏观政策层面的重要部署。"
+        },
+        {
+          "source_ids": [
+            "S31"
+          ],
+          "reason": "全国财政工作会议闭幕，明确2027年实施更加积极有效的财政政策并部署就业、养老等支出，关系国家财政与民生。"
+        },
+        {
+          "source_ids": [
+            "S11"
+          ],
+          "reason": "京冀首条跨省域地铁北京地铁22号线正式通车，串联燕郊与北京CBD，是京津冀协同发展的标志性民生工程新进展。"
+        },
+        {
+          "source_ids": [
+            "S16"
+          ],
+          "reason": "中国在海南举办纪念收复南海诸岛80周年展览并重申主权主张，属重大外交与主权议题。"
+        },
+        {
+          "source_ids": [
+            "S12"
+          ],
+          "reason": "国产新一代大推力军用涡扇发动机“天山”首次公开亮相并披露研制团队攻坚情况，是国防科技自主创新的重要进展。"
+        },
+        {
+          "source_ids": [
+            "S27"
+          ],
+          "reason": "民政部、财政部向特困人员、孤儿等困难群众发放一次性生活补助，各地出台关爱举措保障温暖过节，属民生保障重大动向。"
+        },
+        {
+          "source_ids": [
+            "S20"
+          ],
+          "reason": "中组部下发通知要求元旦春节期间走访慰问生活困难党员、老党员、老干部，是节日期间重要党建与民生安排。"
+        },
+        {
+          "source_ids": [
+            "S30"
+          ],
+          "reason": "中国多地官方通报不组织跨年庆祝活动并采取管控措施，涉及公共安全与节日秩序，影响面广。"
+        },
+        {
+          "source_ids": [
+            "S10"
+          ],
+          "reason": "各地推出跨年迎新消费季活动，消费结构从商品转向服务体验，是扩大内需与消费市场的重要动向。"
+        },
+        {
+          "source_ids": [
+            "S25"
+          ],
+          "reason": "多地通学定制公交收费争议突出，运营压力转嫁家长，属教育交通民生服务落地问题。"
+        },
+        {
+          "source_ids": [
+            "S32"
+          ],
+          "reason": "上海寒潮进入最强时段、气温跌破冰点并可能出现冷流降雪，是影响公众出行的气象民生预警。"
+        },
+        {
+          "source_ids": [
+            "S26"
+          ],
+          "reason": "宁夏第四次全国农业普查现场登记将于2027年1月1日启动，并应用遥感、无人机等技术，属重大统计与农业政策动向。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S4",
+          "reason": "就业形势评论文章，属观点阐释而非新发生事件，且与已入选财政就业部署部分重叠。"
+        },
+        {
+          "source_id": "S5",
+          "reason": "台商二代人物报道，属宣传性人物故事，缺乏重大事件新进展。"
+        },
+        {
+          "source_id": "S8",
+          "reason": "AI数学家话题属科技文化评论，非国内重大政策或事件动向。"
+        },
+        {
+          "source_id": "S9",
+          "reason": "台湾基隆市议会正副议长选举属地方政治，影响范围有限。"
+        },
+        {
+          "source_id": "S13",
+          "reason": "全会精神基层宣讲属常规宣传报道，无独立新进展。"
+        },
+        {
+          "source_id": "S14",
+          "reason": "下周前瞻为日程预报，非已发生事件，且与S2等事件重叠。"
+        },
+        {
+          "source_id": "S15",
+          "reason": "APEC主会场开放预约属场馆参观热度，公共影响有限。"
+        },
+        {
+          "source_id": "S17",
+          "reason": "金价走势分析属一般财经市场话题，非国内重大政策动向。"
+        },
+        {
+          "source_id": "S18",
+          "reason": "贸易失衡评论属观点文章，非新发生事件。"
+        },
+        {
+          "source_id": "S19",
+          "reason": "友城联合会理事会属常规工作会议，公共影响有限。"
+        },
+        {
+          "source_id": "S21",
+          "reason": "俄乌停火属国际政治事件，非本栏目国内新闻重点。"
+        },
+        {
+          "source_id": "S22",
+          "reason": "元旦消费市场报道与S10消费季事件重叠，且信息量较弱。"
+        },
+        {
+          "source_id": "S24",
+          "reason": "消费品品种数据属统计解读，与S10消费主题重叠。"
+        },
+        {
+          "source_id": "S28",
+          "reason": "GPT周报为科技行业动态汇总，非国内重大事件。"
+        },
+        {
+          "source_id": "S29",
+          "reason": "外国博主看北京属城市形象宣传，公共影响有限。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "中共中央政治局召开民主生活会 部署全面从严治党",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://tv.cctv.com/2026/12/25/VIDEjRBxCaLvV4A1g6VUme6x261225.shtml",
+              "publisher": "央视网·新闻联播"
+            }
+          ]
+        },
+        {
+          "title": "美拟签法案收紧对华AI芯片出口 商务部称必将反制",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://www.zaobao.com.sg/news/china/story20261226-10205835",
+              "publisher": "联合早报·中国"
+            }
+          ]
+        },
+        {
+          "title": "山西新绛化工厂爆炸后续处置推进 人员安置与房屋排查同步",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
+              "publisher": "中国新闻网·社会"
+            }
+          ]
+        },
+        {
+          "title": "央行提出完善资本市场稳市机制 提供充足流动性保障",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://finance.caixin.com/2026-12-25/102519107.html",
+              "publisher": "财新"
+            },
+            {
+              "url": "https://www.zaobao.com.sg/news/china/story20261225-10204737",
+              "publisher": "联合早报·中国"
+            }
+          ]
+        },
+        {
+          "title": "京冀首条跨省域地铁北京地铁22号线正式通车",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://www.thepaper.cn/newsDetail_forward_34790185",
+              "publisher": "澎湃新闻"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "国际政治",
+      "candidates": [
+        {
+          "source_id": "S33",
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S34",
+          "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss"
+        },
+        {
+          "source_id": "S35",
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
+        },
+        {
+          "source_id": "S36",
+          "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
+        },
+        {
+          "source_id": "S37",
+          "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss"
+        },
+        {
+          "source_id": "S38",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S39",
+          "title": "UK homeless remain on streets despite PM’s festive pledge",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss"
+        },
+        {
+          "source_id": "S40",
+          "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S41",
+          "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss"
+        },
+        {
+          "source_id": "S42",
+          "title": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch"
+        },
+        {
+          "source_id": "S43",
+          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+        },
+        {
+          "source_id": "S44",
+          "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss"
+        },
+        {
+          "source_id": "S45",
+          "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+        },
+        {
+          "source_id": "S46",
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S47",
+          "title": "Israeli strikes leave widespread destruction across Gaza",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss"
+        },
+        {
+          "source_id": "S48",
+          "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss"
+        },
+        {
+          "source_id": "S49",
+          "title": "Nigeria: Christmas Day stampede leaves many dead",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S50",
+          "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
+        },
+        {
+          "source_id": "S51",
+          "title": "Saudi pop music is thriving — but for the right reasons?",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S52",
+          "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S53",
+          "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message"
+        },
+        {
+          "source_id": "S54",
+          "title": "Ex-PM Hasina plans to enter Bangladesh",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh"
+        },
+        {
+          "source_id": "S55",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S56",
+          "title": "Myanmar: Tense Christmas in Karen region",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S33",
+            "S43"
+          ],
+          "reason": "圣诞停火到期后俄军即对基辅发动导弹袭击，停火破裂是重大地区冲突新进展，直接影响乌克兰安全与后续外交斡旋。"
+        },
+        {
+          "source_ids": [
+            "S40"
+          ],
+          "reason": "苏丹交战双方在埃塞俄比亚边境附近激战并波及埃塞城镇，冲突外溢风险上升，属重大地区安全事件。"
+        },
+        {
+          "source_ids": [
+            "S35",
+            "S44"
+          ],
+          "reason": "伊朗革命卫队威胁打击美国AI基础设施，叠加特朗普再度对伊施压，美伊对抗升级涉及海湾安全与全球能源贸易。"
+        },
+        {
+          "source_ids": [
+            "S54"
+          ],
+          "reason": "被判处死刑的前总理哈西娜计划返孟，可能激化已致多人死亡的国内冲突，是南亚政治重大动向。"
+        },
+        {
+          "source_ids": [
+            "S36",
+            "S37",
+            "S45"
+          ],
+          "reason": "巴基斯坦关闭半岛电视台伊斯兰堡分社，涉及新闻自由与政府监管争议，具国际舆论影响。"
+        },
+        {
+          "source_ids": [
+            "S47"
+          ],
+          "reason": "以色列对加沙持续空袭造成大范围破坏，属重大地区冲突事件，但信源单一、细节有限。"
+        },
+        {
+          "source_ids": [
+            "S50"
+          ],
+          "reason": "秘鲁泥石流死亡人数升至73人且数十人失踪，属重大自然灾害与民生事件。"
+        },
+        {
+          "source_ids": [
+            "S49"
+          ],
+          "reason": "尼日利亚圣诞日发放食品引发踩踏致至少19人死亡，涉及公共安全与信息误导问题。"
+        },
+        {
+          "source_ids": [
+            "S38"
+          ],
+          "reason": "美国冬季风暴致约15万户断电、数千航班延误取消，影响范围广，属重大民生与交通事件。"
+        },
+        {
+          "source_ids": [
+            "S34"
+          ],
+          "reason": "巴西里约发布史上最高高温警报，圣保罗创三年最高温，属影响广泛的极端天气事件。"
+        },
+        {
+          "source_ids": [
+            "S56"
+          ],
+          "reason": "缅甸克伦地区基督徒在战火中度过圣诞，反映内战对平民的持续冲击，具地区人道影响。"
+        },
+        {
+          "source_ids": [
+            "S52"
+          ],
+          "reason": "俄罗斯出生率降至两百年最低并投入巨资推动反堕胎项目，属人口政策重大动向。"
+        },
+        {
+          "source_ids": [
+            "S48"
+          ],
+          "reason": "特朗普圣诞讲话聚焦犯罪与移民并淡化中期选举失利，反映美国政治议程与选举态势。"
+        },
+        {
+          "source_ids": [
+            "S53"
+          ],
+          "reason": "英国国王查尔斯圣诞致辞警告技术不应遮蔽人性，属具有公共影响力的王室政策表态。"
+        },
+        {
+          "source_ids": [
+            "S55"
+          ],
+          "reason": "教皇利奥十四世圣诞祝福呼吁关注乌克兰、加沙和苏丹儿童，具国际人道与宗教影响。"
+        },
+        {
+          "source_ids": [
+            "S39"
+          ],
+          "reason": "英国无家可归者圣诞仍露宿街头，与首相承诺形成反差，属民生政策落空事件。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S41",
+          "reason": "刚果埃博拉患儿收到圣诞礼物属人道关怀报道，公共影响有限，未达重大事件门槛。"
+        },
+        {
+          "source_id": "S42",
+          "reason": "NBA圣诞大战属体育赛事，非本栏目国际政治重点。"
+        },
+        {
+          "source_id": "S46",
+          "reason": "南非网红遇害属社会刑事案件，国际政治关联弱。"
+        },
+        {
+          "source_id": "S51",
+          "reason": "沙特流行音乐发展属文化娱乐话题，非国际政治优先项。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "圣诞停火到期 乌克兰民众担忧袭击再起",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "孟加拉国前总理哈西娜计划返国",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+              "publisher": "France 24"
+            }
+          ]
+        },
+        {
+          "title": "巴基斯坦关闭半岛电视台伊斯兰堡分社",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+              "publisher": "France 24"
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "以色列持续空袭加沙 造成大范围破坏",
+          "rank": 6,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "巴西里约发布史上最高高温警报",
+          "rank": 10,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "娱乐文化",
+      "candidates": [
+        {
+          "source_id": "S57",
+          "title": "Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/jamie-lee-curtis-shares-holiday-message-the-bear-donna-1237258693/"
+        },
+        {
+          "source_id": "S58",
+          "title": "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/"
+        },
+        {
+          "source_id": "S59",
+          "title": "Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/"
+        },
+        {
+          "source_id": "S60",
+          "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/"
+        },
+        {
+          "source_id": "S61",
+          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/"
+        },
+        {
+          "source_id": "S62",
+          "title": "Russell Brand’s Company Could Be Dissolved Within Weeks",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/news/general-news/russell-brand-company-dissolved-1236783978/"
+        },
+        {
+          "source_id": "S63",
+          "title": "Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/"
+        },
+        {
+          "source_id": "S64",
+          "title": "Trump Touts ‘Home Alone 2’ Cameo as Macaulay Culkin Reveals What Happened On Set",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/donald-trump-home-alone-2-cameo-macaulay-culkin-on-set-1236783968/"
+        },
+        {
+          "source_id": "S65",
+          "title": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/"
+        },
+        {
+          "source_id": "S66",
+          "title": "Savannah Guthrie Honors Missing Mom Nancy Guthrie on Christmas Eve: “A Hole in Our Hearts That Will Never Be Filled”",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-christmas-eve-nancy-guthrie-tribute-1236783970/"
+        },
+        {
+          "source_id": "S67",
+          "title": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/"
+        },
+        {
+          "source_id": "S68",
+          "title": "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/"
+        },
+        {
+          "source_id": "S69",
+          "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/"
+        },
+        {
+          "source_id": "S70",
+          "title": "‘Emily In Paris’ Star Lily Collins Breaks Down “More Mature” New Love Interest In Season 6: “They Couldn’t Help Their Feelings”",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/emily-in-paris-season-6-new-love-interest-lily-collins-1237258528/"
+        },
+        {
+          "source_id": "S71",
+          "title": "Netflix Drops Christmas Day Look at ‘Bridgerton’ Season 5, Announces Premiere Date",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922/"
+        },
+        {
+          "source_id": "S72",
+          "title": "Trump Tells Troops He Prefers ‘Home Alone 2’ to the Original Because ‘I’m in It’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/"
+        },
+        {
+          "source_id": "S73",
+          "title": "Jeff Headlee Dies: ‘Mountain Monsters’ Cast Member Was 69",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/jeff-headlee-dead-mountain-monsters-1237258611/"
+        },
+        {
+          "source_id": "S74",
+          "title": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071/"
+        },
+        {
+          "source_id": "S75",
+          "title": "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/"
+        },
+        {
+          "source_id": "S76",
+          "title": "‘Doomsday’ Ties With ‘Brand New Day’ As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; ‘Jumanji’ Leads Previews",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/"
+        },
+        {
+          "source_id": "S77",
+          "title": "Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/"
+        },
+        {
+          "source_id": "S78",
+          "title": "‘Harry Potter’: What The Critics Are Saying About HBO’s Big-Budget TV Adaptation Of J. K. Rowling’s Book Series",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/"
+        },
+        {
+          "source_id": "S79",
+          "title": "How HBO’s ‘Harry Potter’ Series Introduces Paapa Essiedu’s Professor Severus Snape",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777/"
+        },
+        {
+          "source_id": "S80",
+          "title": "HBO’s ‘Harry Potter’ TV Series Distinguishes Itself With Key Changes In Premiere Episode",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/hbo-harry-potter-tv-series-premiere-changes-differences-1237257764/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S68",
+            "S69",
+            "S76"
+          ],
+          "reason": "《复仇者联盟：末日》圣诞夜票房约2400万美元、创该档期历史第二高，并逼近北美5亿美元，是娱乐产业层面有明确市场影响的新进展。"
+        },
+        {
+          "source_ids": [
+            "S58",
+            "S61",
+            "S74",
+            "S78"
+          ],
+          "reason": "HBO《哈利·波特》剧集首播后，原作者罗琳公开评价“这次做对了”，同时媒体评论呈分化，构成重要IP重启的行业反响与口碑新进展。"
+        },
+        {
+          "source_ids": [
+            "S75",
+            "S77"
+          ],
+          "reason": "克林特·伊斯特伍德去世后其子斯科特首次公开致谢影迷，是重要影人离世事件的后续进展，具有明确行业影响。"
+        },
+        {
+          "source_ids": [
+            "S62"
+          ],
+          "reason": "罗素·布兰德制片公司因未提交强制年报收到英国公司注册处注销通知，涉及在押艺人的商业实体存续，属可核实的行业新进展。"
+        },
+        {
+          "source_ids": [
+            "S71"
+          ],
+          "reason": "Netflix公布《布里奇顿》第五季首播日期及先导内容，并明确新一季以弗朗西斯卡与米凯拉·斯特林恋情为核心，是流媒体重点剧集的重要发布信息。"
+        },
+        {
+          "source_ids": [
+            "S63"
+          ],
+          "reason": "曾参演《大白鲨》《夺宝奇兵》并与斯皮尔伯格多次合作的特技演员兼演员泰德·格罗斯曼去世，属重要行业人物讣闻。"
+        },
+        {
+          "source_ids": [
+            "S65"
+          ],
+          "reason": "长期担任UPI、《洛杉矶时报》等媒体电视评论员的里克·杜布罗去世，是电视评论行业的重要人物讣闻。"
+        },
+        {
+          "source_ids": [
+            "S73"
+          ],
+          "reason": "真人秀《山怪猎人》成员杰夫·黑德利去世，属娱乐节目相关人物讣闻，影响范围相对有限。"
+        },
+        {
+          "source_ids": [
+            "S60",
+            "S66"
+          ],
+          "reason": "《今日秀》主播萨凡纳·格思里在平安夜发文纪念失踪母亲，是持续近一年的失踪案在娱乐新闻层面的后续关注点。"
+        },
+        {
+          "source_ids": [
+            "S59"
+          ],
+          "reason": "小罗伯特·唐尼发布“末日博士圣诞清单”，以角色物料暗示《秘密战争》可能加入的超级英雄，属漫威新片宣传中的可归因新信息。"
+        },
+        {
+          "source_ids": [
+            "S70"
+          ],
+          "reason": "《艾米丽在巴黎》最终季引入新恋情线，主演莉莉·柯林斯解读角色变化，属重点剧集内容进展。"
+        },
+        {
+          "source_ids": [
+            "S67"
+          ],
+          "reason": "《哈利·波特》剧集海格扮演者尼克·弗罗斯特谈角色重塑与经典台词处理，属该剧首播后的创作层面新信息。"
+        },
+        {
+          "source_ids": [
+            "S79"
+          ],
+          "reason": "HBO《哈利·波特》剧集介绍帕帕·埃西杜版斯内普的登场方式，属剧集角色改编的具体新信息。"
+        },
+        {
+          "source_ids": [
+            "S80"
+          ],
+          "reason": "HBO《哈利·波特》首集对原著和电影作出关键改动，属剧集改编差异的具体新信息。"
+        },
+        {
+          "source_ids": [
+            "S57"
+          ],
+          "reason": "杰米·李·柯蒂斯借《熊家餐馆》角色发布节日寄语，属演员与热门剧集相关的轻量级新信息。"
+        },
+        {
+          "source_ids": [
+            "S64",
+            "S72"
+          ],
+          "reason": "特朗普在圣诞通话中称更喜欢自己客串的《小鬼当家2》，属名人言论类轻量娱乐新闻。"
+        }
+      ],
+      "excluded": [],
+      "selected": [
+        {
+          "title": "克林特·伊斯特伍德去世 其子斯科特公开致谢影迷",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/",
+              "publisher": "Variety"
+            }
+          ]
+        },
+        {
+          "title": "Netflix公布《布里奇顿》第五季首播日期",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922/",
+              "publisher": "The Hollywood Reporter"
+            }
+          ]
+        },
+        {
+          "title": "曾参演《大白鲨》《夺宝奇兵》的特技演员泰德·格罗斯曼去世",
+          "rank": 6,
+          "sources": [
+            {
+              "url": "https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/",
+              "publisher": "Deadline"
+            }
+          ]
+        },
+        {
+          "title": "真人秀《山怪猎人》成员杰夫·黑德利去世 享年69岁",
+          "rank": 8,
+          "sources": [
+            {
+              "url": "https://deadline.com/2026/12/jeff-headlee-dead-mountain-monsters-1237258611/",
+              "publisher": "Deadline"
+            }
+          ]
+        },
+        {
+          "title": "《今日秀》主播格思里平安夜发文纪念失踪母亲",
+          "rank": 9,
+          "sources": [
+            {
+              "url": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
+              "publisher": "Variety"
+            },
+            {
+              "url": "https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-christmas-eve-nancy-guthrie-tribute-1236783970/",
+              "publisher": "The Hollywood Reporter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "消费科技",
+      "candidates": [
+        {
+          "source_id": "S81",
+          "title": "A look back at the European unicorns of 2026",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+        },
+        {
+          "source_id": "S82",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        },
+        {
+          "source_id": "S83",
+          "title": "Electrify America 明年将在美国纽约开设室内旗舰充电站，并推出 800kW 新一代充电桩",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/764.htm"
+        },
+        {
+          "source_id": "S84",
+          "title": "Your next set of power tools may include Bluetooth — here's why",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/"
+        },
+        {
+          "source_id": "S85",
+          "title": "Here's how much AppleCare cost in 2020 vs. 2026",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/"
+        },
+        {
+          "source_id": "S86",
+          "title": "Common reasons your iPhone battery can drain while charging",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/"
+        },
+        {
+          "source_id": "S87",
+          "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/762.htm"
+        },
+        {
+          "source_id": "S88",
+          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+        },
+        {
+          "source_id": "S89",
+          "title": "完美世界旗下“88 完美邮箱”停运后续安排：靓号用户全额退款，自行导出数据",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/748.htm"
+        },
+        {
+          "source_id": "S90",
+          "title": "Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/745.htm"
+        },
+        {
+          "source_id": "S91",
+          "title": "北京移动宣布陆续关闭境外来电和短信接收功能，北京联通可手动关闭",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/744.htm"
+        },
+        {
+          "source_id": "S92",
+          "title": "沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/741.htm"
+        },
+        {
+          "source_id": "S93",
+          "title": "5 ways Apple's accessibility features have updated with iOS 27",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/"
+        },
+        {
+          "source_id": "S94",
+          "title": "北京地铁 22 号线、青岛地铁 2 号线二期、济滨高铁等明日通车",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/737.htm"
+        },
+        {
+          "source_id": "S95",
+          "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones"
+        },
+        {
+          "source_id": "S96",
+          "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"
+        },
+        {
+          "source_id": "S97",
+          "title": "Element Roku TV Smart Projector Review: Simply Budget",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/review/element-roku-tv-smart-projector/"
+        },
+        {
+          "source_id": "S98",
+          "title": "X's free users can now post long-form articles",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/"
+        },
+        {
+          "source_id": "S99",
+          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+        },
+        {
+          "source_id": "S100",
+          "title": "Folding Phones Finally Broke Through in 2026",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/"
+        },
+        {
+          "source_id": "S101",
+          "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/"
+        },
+        {
+          "source_id": "S102",
+          "title": "Everything to Look for When Buying a New Laptop Right Now",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/"
+        },
+        {
+          "source_id": "S103",
+          "title": "This Is What a Quantum Guitar Sounds Like",
+          "publisher": "Wired",
+          "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"
+        },
+        {
+          "source_id": "S104",
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S91"
+          ],
+          "reason": "北京移动、北京联通宣布陆续关闭境外来电和短信接收功能以防范电信诈骗，直接影响大量消费者通信服务，属消费科技栏目且为运营商正式公告。"
+        },
+        {
+          "source_ids": [
+            "S89"
+          ],
+          "reason": "88完美邮箱停运后公布靓号全额退款与数据导出时限，涉及用户数据权益和退款安排，是面向消费者的明确新进展。"
+        },
+        {
+          "source_ids": [
+            "S83"
+          ],
+          "reason": "Electrify America宣布纽约室内旗舰充电站及800kW新一代充电桩计划，直接影响电动车用户充电体验，属消费科技基础设施动向。"
+        },
+        {
+          "source_ids": [
+            "S98"
+          ],
+          "reason": "X向免费用户开放长文和文章发布功能，改变社交平台内容发布规则，直接影响普通用户使用，属消费科技产品变化。"
+        },
+        {
+          "source_ids": [
+            "S85"
+          ],
+          "reason": "AppleCare从一次性购买转为订阅且Pro iPhone保障费用上涨约50%，直接影响苹果消费者售后成本，属Apple栏目且主体明确。"
+        },
+        {
+          "source_ids": [
+            "S93"
+          ],
+          "reason": "iOS 27以AI强化无障碍功能，涉及苹果产品对残障用户的实际可用性提升，属Apple栏目且有具体功能更新。"
+        },
+        {
+          "source_ids": [
+            "S100"
+          ],
+          "reason": "苹果iPhone Duo推动折叠屏手机在2026年突破，涉及苹果新品对消费电子行业格局的影响，属Apple栏目。"
+        },
+        {
+          "source_ids": [
+            "S96"
+          ],
+          "reason": "苹果首款OLED触屏MacBook Pro的使用与个性化设置，属苹果产品直接相关的消费科技内容。"
+        },
+        {
+          "source_ids": [
+            "S87"
+          ],
+          "reason": "日本印西市AI数据中心因距住宅仅11米遭居民起诉，反映数据中心扩张对周边居民生活的直接影响，属消费科技行业变化。"
+        },
+        {
+          "source_ids": [
+            "S92"
+          ],
+          "reason": "沐曦高管称国产算力跨过可用关口并预警2027年半导体供应链紧张，涉及国产芯片供应链与AI算力产业动向。"
+        },
+        {
+          "source_ids": [
+            "S82"
+          ],
+          "reason": "2026年至少16名AI研究人员因安全担忧离职，反映AI行业人才与监管压力，属消费科技行业重要变化。"
+        },
+        {
+          "source_ids": [
+            "S90"
+          ],
+          "reason": "Spotify开发曲库清理工具Library Doctor，帮助用户识别闲置和重复歌单，属消费者直接使用的产品功能新进展。"
+        },
+        {
+          "source_ids": [
+            "S84"
+          ],
+          "reason": "蓝牙电动工具兴起并带来实际便利，属消费科技产品趋势，但影响范围相对有限。"
+        },
+        {
+          "source_ids": [
+            "S95"
+          ],
+          "reason": "漂浮无人机用紫外线清除湖泊藻华，属消费科技与环保技术结合的新应用，但尚处早期。"
+        },
+        {
+          "source_ids": [
+            "S99"
+          ],
+          "reason": "烟雾报警器等电子产品到期与可维修性讨论，涉及消费者电子产品的可持续使用问题。"
+        },
+        {
+          "source_ids": [
+            "S97"
+          ],
+          "reason": "Element Roku TV智能投影仪评测，属消费电子产品评测，影响范围限于选购参考。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S81",
+          "reason": "欧洲独角兽年度回顾属创投财经话题，非消费者直接使用的产品服务变化。"
+        },
+        {
+          "source_id": "S86",
+          "reason": "iPhone充电时掉电原因属使用技巧类内容，非新闻事件。"
+        },
+        {
+          "source_id": "S88",
+          "reason": "英国国王圣诞致辞谈AI属王室讲话与一般评论，非消费科技行业事件。"
+        },
+        {
+          "source_id": "S94",
+          "reason": "北京地铁22号线等通车与已入选的北京地铁22号线通车为同一事件，不重复入选。"
+        },
+        {
+          "source_id": "S101",
+          "reason": "反刷屏消费趋势评论属生活方式话题，非具体产品服务新闻。"
+        },
+        {
+          "source_id": "S102",
+          "reason": "笔记本选购指南属导购内容，非新闻事件。"
+        },
+        {
+          "source_id": "S103",
+          "reason": "量子吉他属趣味科技展示，公共影响有限。"
+        },
+        {
+          "source_id": "S104",
+          "reason": "黄仁勋与创始人神话评论属公司治理评论，非消费科技产品服务事件。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "88完美邮箱停运后续：靓号用户全额退款，数据导出设时限",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/047/748.htm",
+              "publisher": "AnyFeeder·IT之家"
+            }
+          ]
+        },
+        {
+          "title": "Electrify America明年在纽约开设室内旗舰充电站并推800kW充电桩",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/047/764.htm",
+              "publisher": "AnyFeeder·IT之家"
+            }
+          ]
+        },
+        {
+          "title": "X向免费用户开放长文和文章发布功能",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
+              "publisher": "Engadget"
+            }
+          ]
+        },
+        {
+          "title": "iPhone Duo推动折叠屏手机2026年增长",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+              "publisher": "Wired"
+            }
+          ]
+        },
+        {
+          "title": "日本印西市数据中心遭居民起诉 距住宅仅11米",
+          "rank": 9,
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/047/762.htm",
+              "publisher": "AnyFeeder·IT之家"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Apple",
+      "candidates": [
+        {
+          "source_id": "S105",
+          "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/"
+        },
+        {
+          "source_id": "S106",
+          "title": "Is Apple One still worth it in 2027? We did the math.",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/25/is-apple-one-still-worth-it-in-2027-we-did-the-math?utm_source=rss"
+        },
+        {
+          "source_id": "S107",
+          "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/"
+        },
+        {
+          "source_id": "S108",
+          "title": "Unwrapped New AirPods? Try These 5 Tips First",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/25/new-airpods-5-tips/"
+        },
+        {
+          "source_id": "S109",
+          "title": "How to get started with the new iPhone you got for Christmas",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/inside/iphone/tips/how-to-get-started-with-the-new-iphone-you-got-for-christmas?utm_source=rss"
+        },
+        {
+          "source_id": "S110",
+          "title": "What’s new with the Carv digital ski coach and how it’s making me better",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/"
+        },
+        {
+          "source_id": "S111",
+          "title": "iPhone Duo, John Ternus, and more: Apple's best moments of 2026",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/25/iphone-duo-john-ternus-and-more-apples-best-moments-of-2026?utm_source=rss"
+        },
+        {
+          "source_id": "S112",
+          "title": "What to do first with the Mac you got for Christmas",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/inside/mac/tips/what-to-do-first-with-the-mac-you-got-for-christmas?utm_source=rss"
+        },
+        {
+          "source_id": "S113",
+          "title": "Anniversary iPhone 20 Pro's bezel-free design shown in first component leak",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/25/anniversary-iphone-20-pros-bezel-free-design-shown-in-first-component-leak?utm_source=rss"
+        },
+        {
+          "source_id": "S114",
+          "title": "Apple's best of 2026 & 2027 moonshots on the AppleInsider Podcast",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/25/apples-best-of-2026-2027-moonshots-on-the-appleinsider-podcast?utm_source=rss"
+        },
+        {
+          "source_id": "S115",
+          "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50/"
+        },
+        {
+          "source_id": "S116",
+          "title": "Here's What MacRumors Readers Got for Christmas 25 Years Ago",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/25/what-readers-got-for-christmas-25-years-ago/"
+        },
+        {
+          "source_id": "S117",
+          "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/"
+        },
+        {
+          "source_id": "S118",
+          "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/"
+        },
+        {
+          "source_id": "S119",
+          "title": "How to Send an iPhone App as a Last-Minute Christmas Gift",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/24/how-to-send-an-iphone-app-as-a-last-minute-christmas-gift/"
+        },
+        {
+          "source_id": "S120",
+          "title": "Two Apple TV fireplace apps to make your home feel a little more festive",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/"
+        },
+        {
+          "source_id": "S121",
+          "title": "How to Add Medical Records and Lab Results to Apple Health",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/how-to/apple-health-medical-records/"
+        },
+        {
+          "source_id": "S122",
+          "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/"
+        },
+        {
+          "source_id": "S123",
+          "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/"
+        },
+        {
+          "source_id": "S124",
+          "title": "Happy holidays and Merry Christmas, from AppleInsider",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/24/happy-holidays-and-merry-christmas-from-appleinsider?utm_source=rss"
+        },
+        {
+          "source_id": "S125",
+          "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable/"
+        },
+        {
+          "source_id": "S126",
+          "title": "'For All Mankind' spin-off among shows cancelled by Apple TV",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/24/for-all-mankind-spin-off-among-shows-cancelled-by-apple-tv?utm_source=rss"
+        },
+        {
+          "source_id": "S127",
+          "title": "ARM Hackintosh with 128 cores hints at what Mac Pro could have been",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/24/arm-hackintosh-with-128-cores-hints-at-what-mac-pro-could-have-been?utm_source=rss"
+        },
+        {
+          "source_id": "S128",
+          "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S122",
+            "S123",
+            "S126"
+          ],
+          "reason": "Apple TV 被曝一次性取消或不再续订多部剧集，涉及《Dark Matter》《Loot》《Sugar》及《For All Mankind》衍生剧等，属苹果流媒体业务的重要内容调整，多家媒体交叉报道。"
+        },
+        {
+          "source_ids": [
+            "S105"
+          ],
+          "reason": "沃尔玛线上渠道恢复并确认将全面支持 Apple Pay，直接影响苹果支付服务的用户覆盖与零售合作，属苹果服务生态的实质进展。"
+        },
+        {
+          "source_ids": [
+            "S113",
+            "S117"
+          ],
+          "reason": "iPhone 20 Pro 无边框四曲面玻璃组件首次泄露，指向苹果下一代旗舰的重大设计变化，属可归因的新信息但需按传闻处理。"
+        },
+        {
+          "source_ids": [
+            "S106"
+          ],
+          "reason": "Apple One 2026年两轮涨价后各档位性价比变化，直接关系苹果订阅服务定价与消费者选择，属苹果服务业务动向。"
+        },
+        {
+          "source_ids": [
+            "S125",
+            "S128"
+          ],
+          "reason": "苹果发布 Apple Watch Series 12 健身主题新广告，配合新年目标营销，属苹果产品推广的正式动作。"
+        },
+        {
+          "source_ids": [
+            "S111"
+          ],
+          "reason": "苹果2026年度回顾涵盖 iPhone Duo 发布、CEO 更替等重大节点，属苹果公司层面的年度重要事件梳理。"
+        },
+        {
+          "source_ids": [
+            "S121"
+          ],
+          "reason": "Apple Health 支持导入医疗记录与化验结果，并随 iOS 27.3 调整界面，属苹果健康服务功能演进。"
+        },
+        {
+          "source_ids": [
+            "S107"
+          ],
+          "reason": "苹果为新 iPhone/iPad 用户提供免费临时 iCloud 存储用于换机备份，属苹果官方服务政策，影响换机体验。"
+        },
+        {
+          "source_ids": [
+            "S127"
+          ],
+          "reason": "128核 ARM 设备原生运行 macOS 27 的 Hackintosh 案例，间接反映苹果芯片与系统生态边界，属技术圈可归因信息。"
+        },
+        {
+          "source_ids": [
+            "S118"
+          ],
+          "reason": "支持 Matter 与 Apple Home 的低价智能插座长期使用体验，属苹果智能家居生态的消费者向产品观察。"
+        },
+        {
+          "source_ids": [
+            "S114"
+          ],
+          "reason": "AppleInsider 播客讨论 Vision Pro 前景与2027年展望，属苹果平台与产品线的行业讨论。"
+        },
+        {
+          "source_ids": [
+            "S109"
+          ],
+          "reason": "圣诞节新 iPhone 开箱设置指南，属苹果产品消费者使用向内容，时效性强但公共影响有限。"
+        },
+        {
+          "source_ids": [
+            "S112"
+          ],
+          "reason": "圣诞节新 Mac 首次设置指南，属苹果产品消费者使用向内容，时效性强但公共影响有限。"
+        },
+        {
+          "source_ids": [
+            "S108"
+          ],
+          "reason": "新 AirPods 使用技巧汇总，属苹果产品消费者使用向内容，公共影响有限。"
+        },
+        {
+          "source_ids": [
+            "S115"
+          ],
+          "reason": "苹果礼品卡50美元消费建议，属苹果服务消费向内容，公共影响有限。"
+        },
+        {
+          "source_ids": [
+            "S119"
+          ],
+          "reason": "通过 App Store 赠送应用作为圣诞礼物，属苹果服务功能使用向内容，公共影响有限。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S110",
+          "reason": "Carv 数字滑雪教练属第三方产品评测，与苹果无直接关联，不符合 Apple 栏目。"
+        },
+        {
+          "source_id": "S116",
+          "reason": "25年前 MacRumors 读者圣诞礼物回顾，属怀旧内容，无新闻价值。"
+        },
+        {
+          "source_id": "S120",
+          "reason": "Apple TV 壁炉应用推荐，属节日消费向软文，公共影响有限。"
+        },
+        {
+          "source_id": "S124",
+          "reason": "AppleInsider 节日问候，非新闻事件。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "Apple TV被曝取消或不再续订多部剧集",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/",
+              "publisher": "MacRumors"
+            },
+            {
+              "url": "https://appleinsider.com/articles/26/12/24/for-all-mankind-spin-off-among-shows-cancelled-by-apple-tv?utm_source=rss",
+              "publisher": "AppleInsider"
+            }
+          ]
+        },
+        {
+          "title": "沃尔玛线上渠道恢复支持Apple Pay 预计2027年初完成",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        },
+        {
+          "title": "iPhone 20 Pro无边框四曲面玻璃组件首次泄露",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://appleinsider.com/articles/26/12/25/anniversary-iphone-20-pros-bezel-free-design-shown-in-first-component-leak?utm_source=rss",
+              "publisher": "AppleInsider"
+            },
+            {
+              "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        },
+        {
+          "title": "Apple One 2026年两轮涨价后各档位性价比变化",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://appleinsider.com/articles/26/12/25/is-apple-one-still-worth-it-in-2027-we-did-the-math?utm_source=rss",
+              "publisher": "AppleInsider"
+            }
+          ]
+        },
+        {
+          "title": "苹果发布Apple Watch Series 12健身主题新广告",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable/",
+              "publisher": "MacRumors"
+            },
+            {
+              "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
