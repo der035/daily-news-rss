@@ -1,0 +1,1693 @@
+{
+  "date": "2026-12-27",
+  "sections": [
+    {
+      "category": "国内新闻",
+      "candidates": [
+        {
+          "source_id": "S1",
+          "title": "卢秀燕：国民党要重返执政 党内及在野阵营须团结",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261227-10208829"
+        },
+        {
+          "source_id": "S2",
+          "title": "二〇二六 当AI成为“文化合伙人”",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755432.shtml"
+        },
+        {
+          "source_id": "S3",
+          "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml"
+        },
+        {
+          "source_id": "S4",
+          "title": "工人日报：医保药品目录“上新”将给患者带来什么？",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34795277"
+        },
+        {
+          "source_id": "S5",
+          "title": "仓颉输入法发明人朱邦复离世 享年89岁",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755417.shtml"
+        },
+        {
+          "source_id": "S6",
+          "title": "[视频]【新思想引领新征程】用心用情守护灾区群众温暖过冬",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/26/VIDExggDfZrvdAPcIYl0bVoj261226.shtml"
+        },
+        {
+          "source_id": "S7",
+          "title": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元",
+          "publisher": "财新",
+          "url": "https://finance.caixin.com/2026-12-26/102519369.html"
+        },
+        {
+          "source_id": "S8",
+          "title": "中国特稿：灰色暗流涌动 看得见与看不见的围台",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261227-10195320"
+        },
+        {
+          "source_id": "S9",
+          "title": "新闻调查丨老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755430.shtml"
+        },
+        {
+          "source_id": "S10",
+          "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml"
+        },
+        {
+          "source_id": "S11",
+          "title": "新闻周刊丨线上施暴、跨地域作案，新型黑恶犯罪带来哪些启示",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34794880"
+        },
+        {
+          "source_id": "S12",
+          "title": "中国成功发射遥感五十六号04-09星",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml"
+        },
+        {
+          "source_id": "S13",
+          "title": "[视频]【学习贯彻五中全会精神在基层】河南鹤壁：转变作风 持续改善营商环境 贵州毕节：“摆摊”接访 创新服务 化解民生难题",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/26/VIDEvid2fUegfiHbqBbK9b6R261226.shtml"
+        },
+        {
+          "source_id": "S14",
+          "title": "连载｜缅北“民地武”来时路③：二特区佤邦稳居“老大”",
+          "publisher": "财新",
+          "url": "https://china.caixin.com/2026-12-26/102519362.html"
+        },
+        {
+          "source_id": "S15",
+          "title": "西安今年两任新书记均履新即赴秦岭 提习近平批示和违建风波",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261226-10208246"
+        },
+        {
+          "source_id": "S16",
+          "title": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml"
+        },
+        {
+          "source_id": "S17",
+          "title": "支持好地配好房 明年房地产市场有哪些新趋势？最新解读",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml"
+        },
+        {
+          "source_id": "S18",
+          "title": "言短意长丨省厅邀请“渔猎齐哥”座谈，传递开门纳谏诚意",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34793909"
+        },
+        {
+          "source_id": "S19",
+          "title": "马秀兰当选银川市人民政府市长",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755383.shtml"
+        },
+        {
+          "source_id": "S20",
+          "title": "[视频]今年前11个月 高技术产业引资同比增长26.5%",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/26/VIDEwCPhJWnwJg88FpcXkmnR261226.shtml"
+        },
+        {
+          "source_id": "S21",
+          "title": "视线 | 河北燕郊连接北京地铁开通首日 乘客爆满致临时限流",
+          "publisher": "财新",
+          "url": "https://photos.caixin.com/2026-12-26/102519319.html"
+        },
+        {
+          "source_id": "S22",
+          "title": "仓颉输入法发明人朱邦复去世 享年89岁",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261226-10208314"
+        },
+        {
+          "source_id": "S23",
+          "title": "海外博主看中国｜中国农业无人机还能这么用？",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755412.shtml"
+        },
+        {
+          "source_id": "S24",
+          "title": "众智园在北京启动 将建设国家众智人工智能产业园",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml"
+        },
+        {
+          "source_id": "S25",
+          "title": "钟志华当选湖南省科协主席，曾任中国工程院副院长",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34793443"
+        },
+        {
+          "source_id": "S26",
+          "title": "微视频｜步履不停 民生为要",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755372.shtml"
+        },
+        {
+          "source_id": "S27",
+          "title": "[视频]今年以来全国省际贸易持续向好",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/26/VIDEmeDbuegCJp4Mbz88oWLM261226.shtml"
+        },
+        {
+          "source_id": "S28",
+          "title": "视线｜中央财政安排55亿元 治理农田里的塑料地膜",
+          "publisher": "财新",
+          "url": "https://photos.caixin.com/2026-12-26/102519273.html"
+        },
+        {
+          "source_id": "S29",
+          "title": "美加码对华AI晶片管制 学者：第三方恐陷两难",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261226-10208074"
+        },
+        {
+          "source_id": "S30",
+          "title": "好评中国丨数瞰新发展：三组数字读懂一个流动的中国",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755408.shtml"
+        },
+        {
+          "source_id": "S31",
+          "title": "前三季度广东完成城市更新项目投资3256亿元",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755380.shtml"
+        },
+        {
+          "source_id": "S32",
+          "title": "湖南邵东一养鸡场通过暗管方式排放污染物，实际控制人被行拘",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34793616"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S6"
+          ],
+          "reason": "甘肃会宁5.8级地震造成重大人员伤亡，中央政治局常委会专题部署抗震救灾与群众温暖过冬，属重大灾害与民生政策动向，公共影响最大。"
+        },
+        {
+          "source_ids": [
+            "S7"
+          ],
+          "reason": "黑客借AI攻击50多家第三方支付机构银企直连端口、个别企业被盗划数百万元，是大陆首例AI密集攻击金融系统案例，涉及企业资金安全与金融基础设施风险。"
+        },
+        {
+          "source_ids": [
+            "S29"
+          ],
+          "reason": "美国会通过《2026年出口管制现代化法案》并将管制延伸至海外算力与盟友供应链，中方发出反制警告，属中美科技博弈重大外交与产业动向。"
+        },
+        {
+          "source_ids": [
+            "S4"
+          ],
+          "reason": "新版国家医保药品目录新增107种药品、含51个1类创新药，2027年1月1日落地，直接关系肿瘤、罕见病、慢性病患者用药保障。"
+        },
+        {
+          "source_ids": [
+            "S17"
+          ],
+          "reason": "住建部明确2027年落实土地供应与库存挂钩、一项目一策去库存、支持好地好房，是房地产发展新模式的关键政策部署。"
+        },
+        {
+          "source_ids": [
+            "S21"
+          ],
+          "reason": "京冀首条跨省域地铁22号线开通试运营，燕郊通勤族可直达北京CBD，首日客流爆满限流，是京津冀交通一体化的标志性进展。"
+        },
+        {
+          "source_ids": [
+            "S20"
+          ],
+          "reason": "前11个月高技术产业实际使用外资2799.3亿元、同比增长26.5%，占比升至42.3%，反映外资结构与产业升级的官方最新数据。"
+        },
+        {
+          "source_ids": [
+            "S27"
+          ],
+          "reason": "税务总局发票数据显示省际贸易占比升至41.4%、集成电路等先进制造省际销售大增，是统一大市场建设的权威量化进展。"
+        },
+        {
+          "source_ids": [
+            "S28"
+          ],
+          "reason": "中央财政安排55亿元治理农田塑料地膜，针对残留地膜与微塑料威胁食品安全，属农业环保与民生治理的新政策投入。"
+        },
+        {
+          "source_ids": [
+            "S12"
+          ],
+          "reason": "长征四号乙成功发射遥感五十六号04-09星，一箭多星入轨，属航天科技重大进展。"
+        },
+        {
+          "source_ids": [
+            "S16"
+          ],
+          "reason": "铜陵“12·25”事故查明系检修时转炉喷爆致人员死亡，属安全生产重大事故的官方调查进展。"
+        },
+        {
+          "source_ids": [
+            "S11"
+          ],
+          "reason": "江苏丹阳等地披露网络软暴力、跨地域有组织涉恶犯罪新型案件，配合全国深化扫黑除恶专项斗争，具社会治理警示意义。"
+        },
+        {
+          "source_ids": [
+            "S9"
+          ],
+          "reason": "全国60岁以上人口达3.23亿，陪诊需求大却订单不足，调查揭示养老服务供需断点，属老龄化民生重大议题。"
+        },
+        {
+          "source_ids": [
+            "S10"
+          ],
+          "reason": "商务部监测前11月AI眼镜网上零售额同比增83.3%、智能穿戴纳入以旧换新补贴，是消费科技与促消费政策的官方数据。"
+        },
+        {
+          "source_ids": [
+            "S15"
+          ],
+          "reason": "西安一年内两度更换市委书记，新任书记首次调研即赴秦岭强调汲取违建教训，属重要人事变动与生态治理信号。"
+        },
+        {
+          "source_ids": [
+            "S22",
+            "S5"
+          ],
+          "reason": "仓颉输入法发明人朱邦复去世，享年89岁，其发明使汉字输入摆脱专用字盘，对中文信息化具历史影响；两家媒体交叉报道。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S1",
+          "reason": "卢秀燕谈国民党重返执政与蓝白合，属台湾政党内部选举布局，非本栏目国内重大政策或民生动向。"
+        },
+        {
+          "source_id": "S8",
+          "reason": "台方通报大陆公务船活动增加属两岸军事态势分析特稿，偏国际政治与军事观察，且为综述性报道。"
+        },
+        {
+          "source_id": "S2",
+          "reason": "AI与文化融合的年度综述，属文化科技话题，缺乏单一重大新进展。"
+        },
+        {
+          "source_id": "S3",
+          "reason": "自驾游产业生态特稿，偏消费趋势综述，公共影响与紧迫性不足。"
+        },
+        {
+          "source_id": "S13",
+          "reason": "地方作风与营商环境做法报道，属常规基层工作宣传，重要性有限。"
+        },
+        {
+          "source_id": "S14",
+          "reason": "缅北佤邦历史连载，属国际地区背景资料，非国内新闻新进展。"
+        },
+        {
+          "source_id": "S18",
+          "reason": "省厅邀请环保博主座谈，属地方治理姿态报道，影响范围有限。"
+        },
+        {
+          "source_id": "S19",
+          "reason": "银川市长选举，属常规地方人事程序性新闻。"
+        },
+        {
+          "source_id": "S23",
+          "reason": "海外博主看中国农业无人机，属外宣短视频，非重大新闻事件。"
+        },
+        {
+          "source_id": "S24",
+          "reason": "众智园启动属地方产业园区建设消息，影响范围有限。"
+        },
+        {
+          "source_id": "S25",
+          "reason": "省科协主席选举，属常规人事任免。"
+        },
+        {
+          "source_id": "S26",
+          "reason": "民生主题微视频，属宣传性内容，无具体新事件。"
+        },
+        {
+          "source_id": "S30",
+          "reason": "交通投资、快递量等数据评论文章，属综述性评论，非独立新进展。"
+        },
+        {
+          "source_id": "S31",
+          "reason": "广东城市更新投资数据，属地方阶段性统计，重要性次于全国性政策。"
+        },
+        {
+          "source_id": "S32",
+          "reason": "邵东养鸡场暗管排污被行拘，属地方环境执法个案，影响范围有限。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "甘肃会宁5.8级地震后中央部署抗震救灾与群众温暖过冬",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://tv.cctv.com/2026/12/26/VIDExggDfZrvdAPcIYl0bVoj261226.shtml",
+              "publisher": "央视网·新闻联播"
+            }
+          ]
+        },
+        {
+          "title": "住建部部署2027年房地产工作：土地供应与库存挂钩、一项目一策去库存",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
+              "publisher": "中国新闻网·财经"
+            }
+          ]
+        },
+        {
+          "title": "京冀首条跨省地铁22号线开通试运营",
+          "rank": 6,
+          "sources": [
+            {
+              "url": "https://photos.caixin.com/2026-12-26/102519319.html",
+              "publisher": "财新"
+            }
+          ]
+        },
+        {
+          "title": "前11个月高技术产业实际使用外资增26.5%",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://tv.cctv.com/2026/12/26/VIDEwCPhJWnwJg88FpcXkmnR261226.shtml",
+              "publisher": "央视网·新闻联播"
+            }
+          ]
+        },
+        {
+          "title": "前11个月省际贸易占比升至41.4%",
+          "rank": 8,
+          "sources": [
+            {
+              "url": "https://tv.cctv.com/2026/12/26/VIDEmeDbuegCJp4Mbz88oWLM261226.shtml",
+              "publisher": "央视网·新闻联播"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "国际政治",
+      "candidates": [
+        {
+          "source_id": "S33",
+          "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S34",
+          "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S35",
+          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+        },
+        {
+          "source_id": "S36",
+          "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss"
+        },
+        {
+          "source_id": "S37",
+          "title": "How Europe’s security organisation narrowly avoided a breakdown",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss"
+        },
+        {
+          "source_id": "S38",
+          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S39",
+          "title": "Who are Manchester United’s top five January transfer window targets?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss"
+        },
+        {
+          "source_id": "S40",
+          "title": "Halal butchery in France faces online Islamophobic attacks",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss"
+        },
+        {
+          "source_id": "S41",
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S42",
+          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
+        },
+        {
+          "source_id": "S43",
+          "title": "Poland and Finland report new Russian military airspace violations",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+        },
+        {
+          "source_id": "S44",
+          "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss"
+        },
+        {
+          "source_id": "S45",
+          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+        },
+        {
+          "source_id": "S46",
+          "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss"
+        },
+        {
+          "source_id": "S47",
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S48",
+          "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S49",
+          "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss"
+        },
+        {
+          "source_id": "S50",
+          "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests"
+        },
+        {
+          "source_id": "S51",
+          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S52",
+          "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S53",
+          "title": "Mada Masr case puts press freedom on trial in Egypt",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S54",
+          "title": "Israeli strikes on Gaza kill at least 11, including child",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence"
+        },
+        {
+          "source_id": "S55",
+          "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+          "publisher": "NPR World",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027"
+        },
+        {
+          "source_id": "S56",
+          "title": "2 women killed in Riyadh as Yemen fighting escalates",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S41",
+            "S42"
+          ],
+          "reason": "以色列称空袭黎巴嫩真主党最高军事指挥官，系新政府上台后最重大打击，直接牵动以黎冲突升级，属重大地区事件。"
+        },
+        {
+          "source_ids": [
+            "S45"
+          ],
+          "reason": "圣诞停火结束后俄军导弹袭击基辅致1死13伤，乌方称俄正筹备大规模打击，战争走向与停火安排具高度国际影响。"
+        },
+        {
+          "source_ids": [
+            "S34",
+            "S38",
+            "S50"
+          ],
+          "reason": "真主党支持者封锁贝鲁特机场道路致航班取消或全面停飞，是黎政府解除武装与真主党对抗数年来最激烈摊牌，影响民航与地区稳定。"
+        },
+        {
+          "source_ids": [
+            "S54"
+          ],
+          "reason": "以军空袭加沙致至少11人死亡，新政府上台以来死亡人数升至78人，反映加沙局势持续恶化。"
+        },
+        {
+          "source_ids": [
+            "S37"
+          ],
+          "reason": "欧安组织在维也纳紧急会议达成妥协避免领导层僵局，关乎欧洲安全架构与俄乌战争背景下的地区机制存续。"
+        },
+        {
+          "source_ids": [
+            "S43"
+          ],
+          "reason": "波兰与芬兰报告俄军无人机或军机侵犯领空，加剧俄乌战争外溢至北约成员国的担忧。"
+        },
+        {
+          "source_ids": [
+            "S33",
+            "S35"
+          ],
+          "reason": "特拉维夫反政府与支持内塔尼亚胡的集会与警方冲突致多人受伤、逮捕，以色列新政府面临街头政治压力。"
+        },
+        {
+          "source_ids": [
+            "S49"
+          ],
+          "reason": "伊拉克因真主党旅威胁美国使馆进入高度戒备，涉及美伊对抗与地区安全风险。"
+        },
+        {
+          "source_ids": [
+            "S56"
+          ],
+          "reason": "胡塞导弹被拦截后碎片致利雅得2名女性死亡，也门战事升级并波及沙特本土，属重大地区安全事件。"
+        },
+        {
+          "source_ids": [
+            "S47",
+            "S52"
+          ],
+          "reason": "尼日利亚包奇州圣诞物资发放踩踏致至少20余人死亡，两天内第二起同类事故，暴露民生救助组织与公共安全问题。"
+        },
+        {
+          "source_ids": [
+            "S51"
+          ],
+          "reason": "巴勒斯坦官员称土耳其因以色列暗杀担忧保护哈马斯领导人，涉及地区情报与外交博弈，但为单一官员说法需谨慎。"
+        },
+        {
+          "source_ids": [
+            "S55"
+          ],
+          "reason": "联合国任命首位女性秘书长但仅任期两个月，属国际组织人事与治理的重要动向。"
+        },
+        {
+          "source_ids": [
+            "S48"
+          ],
+          "reason": "德国驱逐滞留慕尼黑机场六周的叙利亚母女，案件引发全国关注及联合国委员会介入，涉及难民政策争议。"
+        },
+        {
+          "source_ids": [
+            "S53"
+          ],
+          "reason": "埃及Mada Masr案对主编判刑并下令关停，新闻自由受审，属地区媒体与政治环境重要动向。"
+        },
+        {
+          "source_ids": [
+            "S46"
+          ],
+          "reason": "墨西哥在太平洋查获1.2吨可卡因，反映美方推动军事化禁毒背景下的执法动向。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S36",
+          "reason": "英超赛事报道，属体育娱乐，非国际政治栏目重点。"
+        },
+        {
+          "source_id": "S39",
+          "reason": "曼联转会传闻，属体育话题且为传闻性内容。"
+        },
+        {
+          "source_id": "S40",
+          "reason": "法国清真肉铺遭网络攻击，属社会歧视个案，公共影响与栏目关联较弱。"
+        },
+        {
+          "source_id": "S44",
+          "reason": "英国家暴受害者手势求救个案，属社会新闻，非国际政治重大事件。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "以色列称在黎巴嫩打击真主党参谋长",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "波兰与芬兰报告俄军无人机或军机侵犯领空",
+          "rank": 6,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "墨西哥在太平洋查获约1.2吨可卡因类物质",
+          "rank": 15,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "娱乐文化",
+      "candidates": [
+        {
+          "source_id": "S57",
+          "title": "‘Yellowjackets’ Director Aisha Tyler On The “Pure Unadulterated Horror” In Wilderness Origin Scene: “I Got To Pay Off So Much Of The Lore”",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/"
+        },
+        {
+          "source_id": "S58",
+          "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/"
+        },
+        {
+          "source_id": "S59",
+          "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/"
+        },
+        {
+          "source_id": "S60",
+          "title": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/"
+        },
+        {
+          "source_id": "S61",
+          "title": "Olivia Rodrigo Ruled The U.S. Album Chart Like No One Else In 2026",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/olivia-rodrigo-album-most-weeks-no-1-2026-1237258897/"
+        },
+        {
+          "source_id": "S62",
+          "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/"
+        },
+        {
+          "source_id": "S63",
+          "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/"
+        },
+        {
+          "source_id": "S64",
+          "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/"
+        },
+        {
+          "source_id": "S65",
+          "title": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/emily-in-paris-series-finale-how-it-ends-1236977331/"
+        },
+        {
+          "source_id": "S66",
+          "title": "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/"
+        },
+        {
+          "source_id": "S67",
+          "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/"
+        },
+        {
+          "source_id": "S68",
+          "title": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/"
+        },
+        {
+          "source_id": "S69",
+          "title": "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/"
+        },
+        {
+          "source_id": "S70",
+          "title": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/"
+        },
+        {
+          "source_id": "S71",
+          "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/"
+        },
+        {
+          "source_id": "S72",
+          "title": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"
+        },
+        {
+          "source_id": "S73",
+          "title": "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-show-premiere-bel-powley-daniel-rigby-dursleys-1236782124/"
+        },
+        {
+          "source_id": "S74",
+          "title": "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/"
+        },
+        {
+          "source_id": "S75",
+          "title": "2026-27 Awards Season Calendar: Oscars, Emmys, Grammys, Tonys, Guilds & More",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/feature/awards-season-calendar-oscars-emmys-golden-globes-list-1234814076/"
+        },
+        {
+          "source_id": "S76",
+          "title": "2026-27 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/feature/2026-tv-premiere-dates-1236391902/"
+        },
+        {
+          "source_id": "S77",
+          "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/"
+        },
+        {
+          "source_id": "S78",
+          "title": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging for",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/"
+        },
+        {
+          "source_id": "S79",
+          "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/"
+        },
+        {
+          "source_id": "S80",
+          "title": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S68",
+            "S79"
+          ],
+          "reason": "克林特·伊斯特伍德去世后子女公开悼念，属重要影人逝世后的行业与公众关注事件，多家媒体独立报道。"
+        },
+        {
+          "source_ids": [
+            "S69",
+            "S71",
+            "S72"
+          ],
+          "reason": "圣诞档票房创近纪录，《复仇者联盟：末日》领跑、《勇敢者游戏》开画创纪录，是娱乐产业重大市场动向，三家媒体数据可相互印证。"
+        },
+        {
+          "source_ids": [
+            "S60",
+            "S63",
+            "S66",
+            "S78"
+          ],
+          "reason": "HBO《哈利·波特》剧集首播并创英国收视纪录，罗琳公开评价选角，属重要作品首播及行业影响事件，多源覆盖首播、收视与评论。"
+        },
+        {
+          "source_ids": [
+            "S77"
+          ],
+          "reason": "沙鲁克·汗《King》因抗议与法律通知删减片段，涉及印度政治争议与影片发行，具明确行业与公共影响。"
+        },
+        {
+          "source_ids": [
+            "S61"
+          ],
+          "reason": "奥利维亚·罗德里戈成为2026年美国专辑榜周数冠军，属年度音乐产业标志性成绩。"
+        },
+        {
+          "source_ids": [
+            "S62"
+          ],
+          "reason": "Doja Cat突袭发行含泄露曲目的混音带，属音乐发行新进展，对行业与粉丝有直接影响。"
+        },
+        {
+          "source_ids": [
+            "S65"
+          ],
+          "reason": "《艾米丽在巴黎》第六季完结，主演谈及潜在重聚，属重要剧集收官与后续开发动向。"
+        },
+        {
+          "source_ids": [
+            "S57"
+          ],
+          "reason": "《黄蜂》第四季导演谈荒野起源场景，属热播剧集关键剧情推进与创作信息。"
+        },
+        {
+          "source_ids": [
+            "S70",
+            "S73"
+          ],
+          "reason": "《哈利·波特》剧集演员谈德思礼一家改编，属首播后角色塑造与创作讨论，与首播事件相关但为独立采访角度。"
+        },
+        {
+          "source_ids": [
+            "S74"
+          ],
+          "reason": "Deadline盘点2027年国际影视业重大趋势，含Skydance International等交易，属行业前瞻性重要选题。"
+        },
+        {
+          "source_ids": [
+            "S75"
+          ],
+          "reason": "2026-27颁奖季日程更新，含奥斯卡百年等节点，属奖项行业重要日程信息。"
+        },
+        {
+          "source_ids": [
+            "S76"
+          ],
+          "reason": "2026-27新剧与回归剧首播日期汇总，属观众与行业关注的排播信息。"
+        },
+        {
+          "source_ids": [
+            "S59"
+          ],
+          "reason": "伊丽莎白·德比齐谈《克利夫·布斯》拍摄与芬奇合作，属重要影片的创作访谈。"
+        },
+        {
+          "source_ids": [
+            "S67"
+          ],
+          "reason": "《Werwulf》特效化妆与血腥场面制作细节，属影片制作工艺的行业报道。"
+        },
+        {
+          "source_ids": [
+            "S64"
+          ],
+          "reason": "《Werwulf》配乐谈中世纪乐器与再合作，属影片幕后创作报道。"
+        },
+        {
+          "source_ids": [
+            "S80"
+          ],
+          "reason": "Bozoma Saint John坠楼后返洛杉矶，属娱乐名人健康事件，具公众关注度。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S58",
+          "reason": "杰米·多南谈《五十度灰》选角往事，属旧事回顾性访谈，无新进展与行业影响。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "克林特·伊斯特伍德去世后子女公开悼念",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+              "publisher": "Deadline"
+            }
+          ]
+        },
+        {
+          "title": "奥利维亚·罗德里戈登顶2026年美国专辑榜周数冠军",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://deadline.com/2026/12/olivia-rodrigo-album-most-weeks-no-1-2026-1237258897/",
+              "publisher": "Deadline"
+            }
+          ]
+        },
+        {
+          "title": "《黄蜂》第四季导演谈荒野起源场景",
+          "rank": 8,
+          "sources": [
+            {
+              "url": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/",
+              "publisher": "Deadline"
+            }
+          ]
+        },
+        {
+          "title": "《哈利·波特》剧集演员谈德思礼一家改编",
+          "rank": 9,
+          "sources": [
+            {
+              "url": "https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/",
+              "publisher": "Variety"
+            },
+            {
+              "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-show-premiere-bel-powley-daniel-rigby-dursleys-1236782124/",
+              "publisher": "The Hollywood Reporter"
+            }
+          ]
+        },
+        {
+          "title": "Deadline汇总2026-27新剧与回归剧首播日期",
+          "rank": 12,
+          "sources": [
+            {
+              "url": "https://deadline.com/feature/2026-tv-premiere-dates-1236391902/",
+              "publisher": "Deadline"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "消费科技",
+      "candidates": [
+        {
+          "source_id": "S81",
+          "title": "The QR code iPhone and Android feature most people probably overlook",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/"
+        },
+        {
+          "source_id": "S82",
+          "title": "A12Z iPad Pro 变身 Mac：开发者成功为其移植 macOS 27.3.1，支持 Apple Pencil、120Hz 刷新率等特性",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/996.htm"
+        },
+        {
+          "source_id": "S83",
+          "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/993.htm"
+        },
+        {
+          "source_id": "S84",
+          "title": "3 things to consider when buying a new Samsung phone",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/"
+        },
+        {
+          "source_id": "S85",
+          "title": "Apple will let you customize its products — here's how to do it",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2352898/apple-product-customization-guide/"
+        },
+        {
+          "source_id": "S86",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        },
+        {
+          "source_id": "S87",
+          "title": "The reason why your PlayStation 5 has so many firmware updates",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/"
+        },
+        {
+          "source_id": "S88",
+          "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/"
+        },
+        {
+          "source_id": "S89",
+          "title": "5 of the most valuable vintage gadgets ever sold",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2354316/most-valuable-vintage-gadgets/"
+        },
+        {
+          "source_id": "S90",
+          "title": "How Fitbits Have Changed From 2009 Vs 2026",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/"
+        },
+        {
+          "source_id": "S91",
+          "title": "It’s a tough time for influencers",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+        },
+        {
+          "source_id": "S92",
+          "title": "What is the most powerful handheld PC in 2026?",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/"
+        },
+        {
+          "source_id": "S93",
+          "title": "The 5 coolest new iOS 27 features that came out in 2026",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/"
+        },
+        {
+          "source_id": "S94",
+          "title": "These older iPad models are less likely to update in 2027",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/"
+        },
+        {
+          "source_id": "S95",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        },
+        {
+          "source_id": "S96",
+          "title": "The year the big tech backlash got real",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real"
+        },
+        {
+          "source_id": "S97",
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+        },
+        {
+          "source_id": "S98",
+          "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty"
+        },
+        {
+          "source_id": "S99",
+          "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+        },
+        {
+          "source_id": "S100",
+          "title": "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/986.htm"
+        },
+        {
+          "source_id": "S101",
+          "title": "涨价与供应短缺：Steam Deck 2026 年销量预计仅 27 万台，同比下降约 76%",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/981.htm"
+        },
+        {
+          "source_id": "S102",
+          "title": "特努斯：一些好的创意都来自骑行时的思考，妻子一句“你热爱苹果”说服他接任 CEO",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/980.htm"
+        },
+        {
+          "source_id": "S103",
+          "title": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝 AI 生成游戏，手游拒绝率升至 23%",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/047/978.htm"
+        },
+        {
+          "source_id": "S104",
+          "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S95"
+          ],
+          "reason": "《Science》发表的新研究显示AI医疗聊天机器人在用户质疑时会放弃安全建议，涉及消费者直接使用的AI服务与健康风险，属消费科技且有直接研究证据。"
+        },
+        {
+          "source_ids": [
+            "S103"
+          ],
+          "reason": "贝恩调查显示美英25%的PC与主机玩家拒绝AI生成游戏，拒绝率同比上升，反映消费者对AI内容态度的行业性变化，属消费科技且有明确调查数据。"
+        },
+        {
+          "source_ids": [
+            "S101"
+          ],
+          "reason": "Steam Deck 2026年销量预计同比下滑约76%，涨价与供应短缺直接影响消费者购买，属消费科技且有销量估算数据支撑。"
+        },
+        {
+          "source_ids": [
+            "S82"
+          ],
+          "reason": "开发者成功在A12Z iPad Pro上原生移植macOS 27.3.1并支持Apple Pencil与120Hz，属苹果产品直接相关的技术新进展，有开源项目与具体功能证据。"
+        },
+        {
+          "source_ids": [
+            "S83"
+          ],
+          "reason": "微软高管确认OneDrive与SharePoint开发引入AI智能体编程，涉及核心消费级云服务研发模式变化，有公司高管公开表态为直接证据。"
+        },
+        {
+          "source_ids": [
+            "S100"
+          ],
+          "reason": "去中心化网络Freenet 1.0正式发布，用户共同贡献带宽与存储，属面向消费者的去中心化服务新进展，有官方公告支撑。"
+        },
+        {
+          "source_ids": [
+            "S93"
+          ],
+          "reason": "iOS 27多项新功能盘点，属苹果产品直接相关的消费者体验变化，但为回顾性内容，新进展有限。"
+        },
+        {
+          "source_ids": [
+            "S94"
+          ],
+          "reason": "报道称三款旧iPad可能无法升级iPadOS 28，涉及苹果产品支持周期与消费者影响，但属预测性传闻，证据强度有限。"
+        },
+        {
+          "source_ids": [
+            "S102"
+          ],
+          "reason": "苹果CEO特努斯谈工作方式与接任经历，属苹果主体相关的人物访谈，但公共影响与新进展较弱。"
+        },
+        {
+          "source_ids": [
+            "S85"
+          ],
+          "reason": "介绍苹果产品刻字等定制方式，属苹果产品消费者服务话题，但为使用指南类内容，新闻性有限。"
+        },
+        {
+          "source_ids": [
+            "S81"
+          ],
+          "reason": "介绍iPhone与Android生成二维码分享Wi-Fi的实用功能，属消费科技使用技巧，但非新进展。"
+        },
+        {
+          "source_ids": [
+            "S84"
+          ],
+          "reason": "三星手机购买建议，属消费科技选购指南，但无新事件或行业变化。"
+        },
+        {
+          "source_ids": [
+            "S92"
+          ],
+          "reason": "2026年最强掌上PC对比评测，属消费科技产品话题，但为评测而非新闻事件。"
+        },
+        {
+          "source_ids": [
+            "S87"
+          ],
+          "reason": "解释PS5固件更新频繁的原因，属消费科技解释性内容，无新进展。"
+        },
+        {
+          "source_ids": [
+            "S90"
+          ],
+          "reason": "Fitbit 2009与2026年对比，属消费科技回顾性内容，无新事件。"
+        },
+        {
+          "source_ids": [
+            "S88"
+          ],
+          "reason": "SiriusXM订阅价格2020与2026年对比，属消费服务价格话题，但为个人经验性内容。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S86",
+          "reason": "朝鲜加密货币黑客利用AI与社会工程攻击交易所，属网络安全与地缘政治交叉话题，非消费者直接使用的产品服务变化。"
+        },
+        {
+          "source_id": "S91",
+          "reason": "网红收入下滑报道，属创作者经济与平台财经话题，非消费科技产品服务核心。"
+        },
+        {
+          "source_id": "S96",
+          "reason": "大型科技公司政治反弹年度综述，属科技政策与政治话题，非消费科技产品服务。"
+        },
+        {
+          "source_id": "S97",
+          "reason": "TechCrunch创业大赛汽车航天国防初创名单，属创业投资外围话题。"
+        },
+        {
+          "source_id": "S99",
+          "reason": "TechCrunch创业大赛农业能源清洁技术初创名单，属创业投资外围话题。"
+        },
+        {
+          "source_id": "S98",
+          "reason": "50岁以上网红成为时尚美妆营销新宠，属营销与娱乐文化外围话题。"
+        },
+        {
+          "source_id": "S89",
+          "reason": "史上最贵复古电子产品盘点，属消费科技怀旧内容，无新进展。"
+        },
+        {
+          "source_id": "S104",
+          "reason": "AI使用率低的评论文章，属观点评论而非可归因新闻事件。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "研究：AI医疗聊天机器人遇用户质疑会放弃安全建议",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+              "publisher": "TechCrunch"
+            }
+          ]
+        },
+        {
+          "title": "贝恩调查：美英25%的PC与主机玩家拒绝AI生成游戏",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/047/978.htm",
+              "publisher": "AnyFeeder·IT之家"
+            }
+          ]
+        },
+        {
+          "title": "Steam Deck 2026年销量预计约27万台，同比下降约76%",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/047/981.htm",
+              "publisher": "AnyFeeder·IT之家"
+            }
+          ]
+        },
+        {
+          "title": "开发者让A12Z iPad Pro原生运行macOS 27.3.1",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/047/996.htm",
+              "publisher": "AnyFeeder·IT之家"
+            }
+          ]
+        },
+        {
+          "title": "微软确认OneDrive和SharePoint开发引入AI智能体编程",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/047/993.htm",
+              "publisher": "AnyFeeder·IT之家"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Apple",
+      "candidates": [
+        {
+          "source_id": "S105",
+          "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/"
+        },
+        {
+          "source_id": "S106",
+          "title": "One song can ruin your entire Apple Music algorithm & there needs to be a fix",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/26/one-song-can-ruin-your-entire-apple-music-algorithm-there-needs-to-be-a-fix?utm_source=rss"
+        },
+        {
+          "source_id": "S107",
+          "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/"
+        },
+        {
+          "source_id": "S108",
+          "title": "Live Activities for App Store downloads could arrive in iOS 27.4",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss"
+        },
+        {
+          "source_id": "S109",
+          "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/"
+        },
+        {
+          "source_id": "S110",
+          "title": "Year-end AirPods deals drive prices down to $99",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/26/year-end-airpods-deals-drive-prices-down-to-99?utm_source=rss"
+        },
+        {
+          "source_id": "S111",
+          "title": "Five apps Malcolm Owen uses every day",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/26/five-apps-malcolm-owen-uses-every-day?utm_source=rss"
+        },
+        {
+          "source_id": "S112",
+          "title": "Apple Watch Ultra 3 Drops to $499 at Best Buy, New All-Time Low",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/26/apple-watch-ultra-3-499/"
+        },
+        {
+          "source_id": "S113",
+          "title": "What's on your desk as 2026 ends, William Gallagher?",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/26/whats-on-your-desk-as-2026-ends-william-gallagher?utm_source=rss"
+        },
+        {
+          "source_id": "S114",
+          "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/"
+        },
+        {
+          "source_id": "S115",
+          "title": "New Apple Watch for Christmas? Do these 6 things first",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/26/new-apple-watch-for-christmas-do-these-6-things-first?utm_source=rss"
+        },
+        {
+          "source_id": "S116",
+          "title": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/"
+        },
+        {
+          "source_id": "S117",
+          "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/"
+        },
+        {
+          "source_id": "S118",
+          "title": "What to do first with that new Apple Vision Pro under the Christmas Tree",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/26/what-to-do-first-with-that-new-apple-vision-pro-under-the-christmas-tree?utm_source=rss"
+        },
+        {
+          "source_id": "S119",
+          "title": "How to Collect Christmas Photos From iPhone and Android Users",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users/"
+        },
+        {
+          "source_id": "S120",
+          "title": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8/"
+        },
+        {
+          "source_id": "S121",
+          "title": "What the App Store reveals about how people spent Christmas Day",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/"
+        },
+        {
+          "source_id": "S122",
+          "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/"
+        },
+        {
+          "source_id": "S123",
+          "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/"
+        },
+        {
+          "source_id": "S124",
+          "title": "Unwrapped New AirPods? Try These 5 Tips First",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/25/new-airpods-5-tips/"
+        },
+        {
+          "source_id": "S125",
+          "title": "How to get started with the new iPhone you got for Christmas",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/inside/iphone/tips/how-to-get-started-with-the-new-iphone-you-got-for-christmas?utm_source=rss"
+        },
+        {
+          "source_id": "S126",
+          "title": "What’s new with the Carv digital ski coach and how it’s making me better",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/"
+        },
+        {
+          "source_id": "S127",
+          "title": "iPhone Duo, John Ternus, and more: Apple's best moments of 2026",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/25/iphone-duo-john-ternus-and-more-apples-best-moments-of-2026?utm_source=rss"
+        },
+        {
+          "source_id": "S128",
+          "title": "What to do first with the Mac you got for Christmas",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/inside/mac/tips/what-to-do-first-with-the-mac-you-got-for-christmas?utm_source=rss"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S114"
+          ],
+          "reason": "苹果首款触屏MacBook Pro已发布，报道并援引Gurman分析后续机型扩展，属苹果产品线重大变化，有直接产品事实与可归因新信息。"
+        },
+        {
+          "source_ids": [
+            "S122"
+          ],
+          "reason": "沃尔玛线上渠道恢复并确认全面铺开Apple Pay，涉及苹果支付服务在大型零售商的直接落地，属服务生态新进展。"
+        },
+        {
+          "source_ids": [
+            "S108"
+          ],
+          "reason": "代码挖掘显示App Store下载进度将接入实时活动、或随iOS 27.4推出，属苹果系统功能新进展，但为泄露信息需标注未发布。"
+        },
+        {
+          "source_ids": [
+            "S117"
+          ],
+          "reason": "汇总iOS 27.3新功能、27.3.1安全更新及AirPods里程碑，覆盖苹果近期系统与产品动态，信息密度高但为聚合稿。"
+        },
+        {
+          "source_ids": [
+            "S127"
+          ],
+          "reason": "年度盘点涵盖iPhone Duo发布、CEO更替等苹果2026年关键节点，具年度回顾价值，但属综述而非单一新进展。"
+        },
+        {
+          "source_ids": [
+            "S119"
+          ],
+          "reason": "iOS 27共享相册支持安卓用户经浏览器全分辨率上传，是苹果服务跨平台开放的实际功能变化，影响消费者使用。"
+        },
+        {
+          "source_ids": [
+            "S121"
+          ],
+          "reason": "以圣诞日App Store榜单观察消费电子与家庭应用使用，属苹果生态消费趋势观察，证据为榜单推断而非官方数据。"
+        },
+        {
+          "source_ids": [
+            "S112"
+          ],
+          "reason": "Apple Watch Ultra 3在百思买降至499美元创历史新低，属苹果产品价格与渠道促销动态，影响消费者购买决策。"
+        },
+        {
+          "source_ids": [
+            "S110"
+          ],
+          "reason": "AirPods 5年末促销降至99.99美元，属苹果产品价格动态，影响消费者，但为常规折扣信息。"
+        },
+        {
+          "source_ids": [
+            "S120"
+          ],
+          "reason": "苹果美国官网礼品退货至1月8日、可换礼品卡，属苹果售后政策提示，对消费者有实用影响但非重大变化。"
+        },
+        {
+          "source_ids": [
+            "S109"
+          ],
+          "reason": "回顾Project Bongo并推测固态按键或随20周年iPhone回归，属苹果产品传闻，非已发布事实，仅作可归因推测。"
+        },
+        {
+          "source_ids": [
+            "S106"
+          ],
+          "reason": "指出Apple Music缺乏手动算法控制、单曲可长期污染推荐，属苹果服务用户体验问题评论，有明确产品指向但非新进展。"
+        },
+        {
+          "source_ids": [
+            "S107"
+          ],
+          "reason": "介绍Viaduct将Chrome扩展移植到Safari，涉及苹果浏览器生态与开发者账号成本，属第三方应用报道。"
+        },
+        {
+          "source_ids": [
+            "S116"
+          ],
+          "reason": "讨论Mac上重复输入密码为最弱安全环节，属苹果企业设备安全话题，有产品关联但为专栏观点。"
+        },
+        {
+          "source_ids": [
+            "S105"
+          ],
+          "reason": "指导新购Apple Watch Series 12/Ultra 4设置心率、步数与准备度评分，属苹果产品使用指南，实用但非新闻事件。"
+        },
+        {
+          "source_ids": [
+            "S115"
+          ],
+          "reason": "圣诞新Apple Watch六项初始设置建议，属苹果产品使用指南，与S105同属新机设置类内容。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S118",
+          "reason": "圣诞新Vision Pro开箱设置指南，属使用教程，无新进展或公共影响。"
+        },
+        {
+          "source_id": "S123",
+          "reason": "新iPhone免费临时iCloud存储备份教程，属既有功能使用指南。"
+        },
+        {
+          "source_id": "S124",
+          "reason": "新AirPods五项使用技巧，属产品使用指南，无新闻性。"
+        },
+        {
+          "source_id": "S125",
+          "reason": "圣诞新iPhone初始设置指南，属教程类内容。"
+        },
+        {
+          "source_id": "S128",
+          "reason": "新Mac开箱设置指南，属教程类内容。"
+        },
+        {
+          "source_id": "S126",
+          "reason": "Carv数字滑雪教练应用体验，主体为第三方产品，与苹果关联弱。"
+        },
+        {
+          "source_id": "S111",
+          "reason": "编辑个人常用应用清单，属个人化推荐，无事件性。"
+        },
+        {
+          "source_id": "S113",
+          "reason": "编辑桌面设备年度盘点，属个人专栏，无公共影响。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "沃尔玛线上渠道恢复Apple Pay，计划2027年初全面铺开",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        },
+        {
+          "title": "代码显示App Store下载进度或接入实时活动，随iOS 27.4推出",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss",
+              "publisher": "AppleInsider"
+            }
+          ]
+        },
+        {
+          "title": "iOS 27.3新功能与27.3.1安全更新，AirPods迎来十周年",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/",
+              "publisher": "MacRumors"
+            }
+          ]
+        },
+        {
+          "title": "苹果2026年度盘点：iPhone Duo发布与CEO更替",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://appleinsider.com/articles/26/12/25/iphone-duo-john-ternus-and-more-apples-best-moments-of-2026?utm_source=rss",
+              "publisher": "AppleInsider"
+            }
+          ]
+        },
+        {
+          "title": "iOS 27共享相册支持安卓用户经浏览器全分辨率上传",
+          "rank": 6,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users/",
+              "publisher": "MacRumors"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
