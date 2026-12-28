@@ -1,205 +1,205 @@
 {
-  "date": "2026-12-28",
-  "edition_id": "5c4b68d10a59523c",
+  "date": "2026-12-29",
+  "edition_id": "4d068c420f6157da",
   "status": "audio_ready",
   "narration_style": "podcast",
-  "title": "THE DAILY NOISE · 2026-12-28",
+  "title": "THE DAILY NOISE · 2026-12-29",
   "segments": [
     {
       "type": "opening",
-      "text": "欢迎收听每日噪音。现在是12月28日的新闻时间。接下来，聊聊今天值得关注的几件事。"
+      "text": "欢迎收听每日噪音。现在是12月29日的新闻时间。接下来，聊聊今天值得关注的几件事。"
     },
     {
       "type": "story",
       "article_index": 0,
       "category": "国内新闻",
-      "title": "医保法、新药首发价机制等一批新规明年施行",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-28/10755728.shtml",
-      "text": "明年1月1日起，一批新规要落地了，跟你看病吃药、买车开车都有关。先说医保，医疗保障法正式施行，一共7章56条，管的是医保体系、基金、服务和监督。同时，新上市药品首发价格机制也来了，药企任选一个省申报，价格全国共享，叫“一省办理、全国通行”。这意思是新药挂网流程简化了，上市落地周期能压缩，企业定价也得合理。再说车，智能网联汽车的组合驾驶辅助系统有了强制性国家标准，这是安全底线。车门把手也有新要求，新车禁用全隐藏式门把手。这几件事同一天生效，患者用药、汽车消费、公共安全都受影响，值得留意。"
+      "title": "特朗普宣布美军对古巴实施“精确打击”",
+      "source_url": "https://photos.caixin.com/2026-12-28/102519825.html",
+      "text": "美国总统特朗普宣布，美军对古巴首都哈瓦那港的一处军事设施和海军造船厂发动了精确打击。他是在社交平台上公布这一消息的，称这个设施是古巴政权制造、组装和测试两栖和空中攻击无人机的地方，这些武器可能直接威胁美国本土、船只、航道和飞机。特朗普强调行动取得了完全的成功，并警告古巴如果采取任何进攻性行动，将遭到更加猛烈和严厉的打击。这是特朗普宣布的美军对古巴直接军事行动，他把行动定性为清除可能威胁美国本土的进攻性武器。据财新报道，古巴国家主席称已做好反侵略准备。接下来古巴如何回应、国际社会什么反应，都值得关注。对普通听众来说，这件事的影响在于，美古之间的紧张关系可能进一步升级，地区局势和航运安全也会受到牵动。"
     },
     {
       "type": "story",
       "article_index": 1,
       "category": "国内新闻",
-      "title": "证监会走访多部委共商稳市 谋划增量政策",
-      "source_url": "https://finance.caixin.com/2026-12-28/102519434.html",
-      "text": "证监会主席吴清最近带队去了央行、国资委和金融监管总局，坐下来谈怎么稳资本市场。大家谈出三个发力方向。第一，发挥“国家队”的稳市作用，优化中央汇金这类“平准基金”的功能，平准基金就是市场大跌时出手托底的钱。第二，推动险资、年金这些长线资金入市。第三，引导国有上市公司带头做市值管理，多分红、多回购。背景是央行货币政策委员会四季度例会提出，继续实施适度宽松的货币政策，保持流动性充裕，完善资本市场稳市机制。所以这次走访是在谋划增量政策，涉及平准基金、长线资金和分红回购，对股市是重大动向。"
+      "title": "全国人大常委会审议国有资产法、刑事诉讼法修正草案等",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/12-28/10756305.shtml",
+      "text": "十四届全国人大常委会第二十六次会议12月28日上午在北京人民大会堂举行第一次全体会议，赵乐际委员长主持。会议听取了国有资产法草案三审稿、刑事诉讼法修正草案二审稿的修改情况汇报，还审议了金融法、银行业监督管理法、中国人民银行法、国家消防救援人员法、托育服务法、招标投标法等草案。宪法和法律委员会建议，国有资产法草案和刑事诉讼法修正草案经本次常委会会议审议后，由常委会决定提请十四届全国人大五次会议审议。会议还审议了产业工人队伍建设法草案、价格法修正草案、教师法修订草案、人工智能法草案等议案。来龙去脉方面，国有资产法草案三审稿充实了境外国有资产管理、数据资产开发利用的内容，并增加上级政府对下级政府国有资产管理情况进行监督的规定。刑事诉讼法修正草案二审稿扩展了法律援助辩护的适用阶段，完善了延长拘留期限的情形。"
     },
     {
       "type": "story",
       "article_index": 2,
       "category": "国内新闻",
-      "title": "前11月规模以上工业企业利润同比增长14.8%",
-      "source_url": "https://tv.cctv.com/2026/12/27/VIDExFdQ7oIaHTdrAZGCTBg4261227.shtml",
-      "text": "国家统计局刚公布，今年前11个月，全国规模以上工业企业利润总额74548.5亿元，同比增长14.8%。这个增速不低，主要靠电子行业撑着。电子行业利润同比增长1.0倍，单它一个就拉动全部规模以上工业企业利润增长10.0个百分点。分行业看，41个工业大类里，有色金属冶炼和压延加工业、煤炭开采和洗选业等16个行业利润增加，农副食品加工业、汽车制造业等利润下降。为什么电子这么猛？人工智能快速发展，带动计算机整机制造、电子专用材料制造等行业利润大幅增长。简单说，工业利润整体在涨，但行业之间冷热不均，电子是最大亮点。"
+      "title": "澜湄合作第五次领导人会议在桂林举行",
+      "source_url": "https://tv.cctv.com/2026/12/28/VIDEYJ09mvEo3hjO2zzEkOlH261228.shtml",
+      "text": "国务院总理李强12月28日在广西桂林出席澜沧江—湄公河合作第五次领导人会议，与泰国总理阿努廷共同主持，柬埔寨首相洪玛奈、老挝总理沙伦赛、缅甸总统敏昂莱、越南总理黎明兴出席。李强表示，中方愿同各方加快打造澜湄合作2.0，建设具有韧性的澜湄流域经济发展带，加强数字经济、人工智能、新能源汽车等领域合作，推进绿色澜湄计划，加大打击网赌电诈。同一天，李强主持中柬泰三方领导人会晤，柬泰领导人感谢中方劝和促谈，愿巩固停火局面、重建互信。澜湄合作启动10年，已成为覆盖中国与湄公河五国的区域合作机制。这次会议把互联互通、新兴领域合作、生态治理和打击跨境犯罪列为重点。中柬泰三方会晤则聚焦柬泰边境冲突后的停火与关系修复，体现中国在周边安全事务中的斡旋角色。对普通人来说，这些合作关系到跨境贸易、旅游和电信诈骗治理。"
     },
     {
       "type": "story",
       "article_index": 3,
       "category": "国内新闻",
-      "title": "中纪委披露基层“蝇贪蚁腐”整治数据",
-      "source_url": "https://www.zaobao.com.sg/news/china/story20261227-10211298",
-      "text": "中纪委最近披露了一组基层反腐数据。《中国纪检监察》今年最后一期集中刊登多篇文章，聚焦系统性惩治“蝇贪蚁腐”，就是群众身边的小官小贪。文章说，中纪委国家监委直接指导县级主战场办案，全国共查处相关问题257万个，处分178万1000人，推动返还民众财物超过3100亿元。整治重点在农村集体“三资”、医保基金、养老服务等领域，严查贪污侵占、截留挪用、虚报冒领、优亲厚友这些侵害群众利益的问题。背景是2024年4月中纪委启动群众身边不正之风和腐败问题集中整治，今年是三年集中整治的攻坚决战之年。这些数字说明，基层反腐力度在加大，老百姓被侵占的钱物也在往回追。"
+      "title": "2027年关税调整方案发布 936项商品实施进口暂定税率",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
+      "text": "国务院关税税则委员会发布了2027年关税调整方案，从2027年1月1日起，对部分商品的进口关税税率和税目进行调整。方案对936项商品实施低于最惠国税率的进口暂定税率，降低燃料电池用气体扩散层等关键零部件、部分癌症和罕见病治疗药品及原料药、非奈利酮和人工晶状体等医疗产品、饲料用虾粉和柠檬油等生产原料的进口关税。同时对高速针刺机、液晶玻璃基板、硝酸钡等取消进口暂定税率，恢复最惠国税率。方案还增列了钠离子蓄电池、抹茶、一体式智能坐便器等本国子目，调整后税则共包括本国子目8982项。来龙去脉方面，最惠国税率是世贸组织成员之间通常适用的关税水平，暂定税率则是在一定期限内对特定商品实行的更低税率。"
     },
     {
       "type": "story",
       "article_index": 4,
       "category": "国内新闻",
-      "title": "前10月服务进出口增长8.7% 服务贸易提质向优",
-      "source_url": "https://tv.cctv.com/2026/12/27/VIDE0GkPCF2wFnVVzOwgkfhC261227.shtml",
-      "text": "今年前10个月，我国服务进出口总额63993.9亿元，同比增长8.7%。服务贸易的新业态新模式在加速拓展，结构持续向优，进出口双向发力。这背后有几件事在推。新修订的对外贸易法正式施行，把跨境服务贸易负面清单管理制度等上升为法律制度，负面清单就是清单之外的领域原则上都放开。国家服务贸易创新发展示范区建设也在提速，北京、天津、武汉等16个城市和海南省率先探索制度创新、规则对接。服务业扩大开放试点稳步推进，增值电信、生物技术、金融等领域市场准入进一步放宽。对普通人来说，这意味着更多服务能进来，国内服务也能更好地走出去。"
+      "title": "全国首批阿尔茨海默病皮下注射剂在沪临床应用",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34803657",
+      "text": "2026年12月28日，上海市精神卫生中心为5名阿尔茨海默病患者开展了全国首批仑卡奈单抗皮下注射剂治疗。这个剂型于2026年9月获国家药监局批准上市，用于治疗由阿尔茨海默病引起的轻度认知障碍或轻度阿尔茨海默病痴呆，是国内首个可实现居家给药的抗β淀粉样蛋白疾病修饰疗法。患者需要先在医院完成前两次注射，经过培训、操作能力评估和考核后，可以由家属协助居家给药。来龙去脉方面，阿尔茨海默病需要长期干预和持续随访，以往注射治疗需要患者定期往返医院。新剂型采用预充式自动注射笔，每周一次500mg，由两支250mg自动注射笔依次完成，每支约15秒，无需配液和建立静脉通路。上海市精神卫生中心表示，将完善认知障碍筛查、基因与影像评估、居家注射培训、定期随访的完整流程。对患者家庭来说，居家给药能减少往返医院的负担，但前提是经过规范培训和随访。"
     },
     {
       "type": "story",
       "article_index": 5,
       "category": "国际政治",
-      "title": "加勒比共同体提出斡旋美古紧张局势",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "text": "加勒比共同体最近表示，愿意在美国和古巴之间斡旋，并警告说，美国如果对古巴采取军事行动，可能影响整个加勒比地区的社会经济稳定。这个表态的背景是，特朗普此前说，将在未来几周决定是否对古巴动武。古巴总统迪亚斯-卡内尔回应说，不会向美国侵略屈服，但愿意在互利基础上继续对话。值得注意的是，圭亚那和特立尼达和多巴哥没有支持这份声明。美古紧张从特朗普1月实施燃料封锁以来持续升级，古巴频繁停电，经济危机加剧。美国从1962年起对古巴实施贸易和经济禁运，近期还在关塔那摩湾基地附近举行海军演习。墨西哥、巴西等国呼吁对话，反对美国威胁。对加勒比邻国来说，一旦局势失控，旅游、贸易和地区稳定都会受到冲击。"
+      "title": "尼日利亚西北部选举集会前遭枪击 至少21人死亡",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+      "text": "尼日利亚西北部一个村庄在周末遭到武装分子袭击，至少21人死亡，还有大约50名妇女被绑架。当地传统领袖和居民向法新社、美联社确认了这些情况，说袭击者后来在安全部队追击下放弃了被绑走的妇女。袭击发生在副总统谢蒂马到该州首府举行竞选集会的前一天。尼日利亚定在1月16日举行总统和议会选举。分析人士担心，如果选民因为安全担忧不敢去投票站，选举的可信度就会受到挑战。尼日利亚西北部长期受到以谋财为目的的武装团伙困扰，本月早些时候，扎姆法拉州另一起袭击造成至少25人死亡。对普通人来说，这意味着选举前安全形势仍然紧张，投票能否顺利、结果能否被广泛接受，都面临考验。"
     },
     {
       "type": "story",
       "article_index": 6,
       "category": "国际政治",
-      "title": "加沙医生阿布·萨菲亚进入以色列羁押第三年",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-      "text": "加沙医生胡萨姆·阿布·萨菲亚，已经在没有受到指控、也没有经过审判的情况下，进入以色列羁押的第三年。这条报道聚焦的是他长期被羁押的状态，涉及人道和司法方面的争议。需要说明的是，现有素材没有提供更多案情细节，所以外界能确认的核心事实，就是他至今仍处于羁押之中，而且没有公开的指控或审判程序。对普通听众来说，这件事之所以受关注，是因为它触及一个基本问题：一个人被长期关押，却看不到明确的罪名和司法程序，这在国际人道法和司法公正讨论中一直有争议。报道没有给出他的健康状况、羁押地点或案件进展等更多信息，这些仍有待后续披露。"
+      "title": "普京就俄导弹侵入芬兰领空向芬兰总统致歉",
+      "source_url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+      "text": "俄罗斯总统普京周一和芬兰总统斯图布通了电话，承认一枚俄罗斯巡航导弹上周因为技术故障侵入了芬兰领空，并就此表示歉意。斯图布说，是普京主动打来的电话，他还说俄方道歉相当罕见。芬兰空军称，12月23日在芬兰中部皮赫蒂普达斯附近的乡村上空击落了这枚Kh-101巡航导弹。巡航导弹是一种靠喷气发动机飞行、能长距离打击目标的导弹。这件事的背景是，这是2022年2月俄罗斯全面入侵乌克兰以来，北约成员国首次在本国领土上空击落俄罗斯巡航导弹。芬兰在2023年加入北约。斯图布表示，芬兰会继续调查，并要求俄罗斯提供完整说明、配合调查。对芬兰来说，这既涉及领空安全，也关系到它作为北约新成员如何与俄罗斯打交道。"
     },
     {
       "type": "story",
       "article_index": 7,
       "category": "国际政治",
-      "title": "厄瓜多尔暴雨致船只倾覆至少6人死亡",
-      "source_url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
-      "text": "厄瓜多尔埃斯梅拉达斯省沿海发生一起船只倾覆事故，造成至少6人死亡，2人获救，3人失踪，另有4人被送医。当地应急部门说，事故发生在帕莱斯蒂纳教区近海，武装部队参与了搜救。这起事故的背景是，厄瓜多尔正遭遇强降雨和严重风暴。当局把暴雨归因于人为气候变化和强厄尔尼诺现象的共同影响。埃斯梅拉达斯省近期河流决堤、山体滑坡频发，警方等力量已经部署到当地清理泥浆和道路。对沿海居民来说，恶劣天气不仅带来洪水和滑坡，也让出海和交通变得更危险。目前失踪者仍在搜寻中，事故的具体原因还有待进一步确认。"
+      "title": "孟加拉国前总理哈西娜试图从印度返回 面临死刑判决",
+      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+      "text": "被罢免的孟加拉国前总理谢赫·哈西娜试图从印度越境返回孟加拉国，尽管她在国内面临死刑判决。半岛电视台的讨论节目探讨了她为什么在面临死刑的情况下仍想回国，以及这件事对孟加拉国和印度关系的影响。哈西娜被罢免后流亡印度。她试图返回的举动，引发了对南亚外交与政治稳定的关注。分析人士讨论了孟加拉国和印度在这件事上面临的困难。简单说，哈西娜回国与否，不只是她个人的选择，也会牵动两国之间的外交安排。对普通听众来说，值得关注的是，一个面临死刑判决的前领导人试图回国，会让孟加拉国国内政治和印孟关系同时承受压力，后续如何发展仍有不确定性。"
     },
     {
       "type": "story",
       "article_index": 8,
       "category": "国际政治",
-      "title": "伊拉克总理承诺六个月内收编武装派系",
-      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-      "text": "伊拉克总理阿里·扎伊迪自今年5月上任以来承诺，要把不受国家权威控制的武装派系纳入政府全面控制，并说将在六个月内结束它们的活动。他目前正主导针对伊朗支持的“真主党旅”的行动。这里说的武装派系，指的是拥有武装力量、但不完全听命于中央政府的团体。报道以分析视角讨论这个承诺能否实现，并指出，在经历战争和外国占领的伊拉克，不少人认为这个目标过于雄心勃勃。相关讨论来自伊拉克专家机构主席、伊拉克议会秘书长外交政策顾问艾哈迈德·鲁什迪，以及查塔姆研究所中东和北非项目副主任、伊拉克倡议主任雷纳德·曼苏尔。对伊拉克民众来说，这关系到国家能否真正垄断武力、减少派系冲突，但六个月的期限能否兑现，目前仍是问号。"
+      "title": "加沙战争死亡人数升至7.5万",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "text": "半岛电视台报道称，随着安瓦尔·阿布·拉亚拉死亡，自2023年10月以来以色列对加沙战争造成的巴勒斯坦人死亡人数升至7.5万。报道把这场加沙战争称为种族灭绝战争，并说最新死亡使总死亡人数达到7.5万。这个数字反映冲突持续造成重大人员伤亡。不过报道没有提供更多伤亡统计细节，也没有给出各方回应。对听众来说，需要知道的是，7.5万是报道中给出的累计死亡人数，它说明加沙冲突的伤亡规模仍在扩大。至于具体统计口径和各方说法，这条报道没有展开，后续还需要更多信息来核实。"
     },
     {
       "type": "story",
       "article_index": 9,
       "category": "娱乐文化",
-      "title": "《复仇者联盟：末日》全球票房破15亿美元",
-      "source_url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
-      "text": "迪士尼漫威续集《复仇者联盟：末日》在圣诞周末的北美票房约为1.18亿美元，全球累计约15.4亿美元。上映12天，它就成为2026年全球票房第三。这部电影还帮助迪士尼今年全球票房突破60亿美元，成为年内首家达到这个里程碑的制片厂。具体来看，影片由罗素兄弟执导，北美累计约6.37亿美元，全球累计约15.45亿美元。迪士尼凭借这部片子和《玩具总动员5》等影片，第六次达到全球60亿美元。圣诞周末北美大盘约2.75亿美元，是史上第二大圣诞档。对影院和制片厂来说，这说明节假日档期仍然有很强的吸金能力，而漫威续集依旧是迪士尼票房的重要支柱。"
+      "title": "索尼因版权下架爆红AI生成《鬼灭之刃》同人电影",
+      "source_url": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+      "text": "索尼音乐娱乐日本下架了一部在X上爆红的103分钟AI生成《鬼灭之刃》同人电影。创作者说，制作耗时大约五天，花费约2000美元额度。这部片子由X用户Ezjie制作，描绘的是《鬼灭之刃》漫画终章日出倒计时篇。原链接在YouTube和X被移除，但YouTube上仍有转载。同人作品是指粉丝基于原作角色或情节创作的作品。索尼影业此前发行的《鬼灭之刃》剧场版全球票房超过7.9亿美元。对创作者和观众来说，这件事说明，AI生成内容即使传播很快，也可能因为版权问题被平台下架；而原作商业价值越大，版权方越可能采取行动。"
     },
     {
       "type": "story",
       "article_index": 10,
       "category": "娱乐文化",
-      "title": "基督教摇滚先驱达雷尔·曼斯菲尔德去世 享年76岁",
-      "source_url": "https://variety.com/2026/music/obituaries-people-news/darrell-mansfield-dead-christian-music-blues-rock-pioneer-1236984829/",
-      "text": "基督教摇滚先驱达雷尔·曼斯菲尔德去世了，享年76岁。他在12月25日睡梦中离世。上世纪70年代，他是基督教摇滚场景的代表人物，把蓝调摇滚风格和口琴演奏带进当代基督教音乐。他早年加入乐队Gentle Faith，1979年发行首张个人专辑《Higher Power》。后来他获得Hohner口琴名人堂和蓝调名人堂的认可。2017年，他因痴呆症宣布退出演出。对喜欢基督教音乐和蓝调摇滚的听众来说，他留下的作品是那个年代的重要声音。"
+      "title": "Netflix奥斯卡热门片《La Bola Negra》将加入Criterion Collection",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/",
+      "text": "Netflix的西班牙语电影《La Bola Negra》要进Criterion Collection了，2027年还会出蓝光和4K版本。这部片子由Javier Ambrossi和Javier Calvo执导，讲的是三名同性恋男子跨越世代的人生，把他们连在一起的是诗人Federico García Lorca。影片在戛纳首映，拿了最佳导演奖，后来被西班牙选送角逐奥斯卡最佳国际影片，目前已经进入五项奥斯卡短名单。Criterion Collection是收藏界很看重的电影发行品牌，专门出修复版和特别版，能进去通常意味着这部片会被当作值得长期保存的作品。对普通观众来说，最直接的影响是以后能买到实体蓝光和4K，画质和附加内容会比流媒体更完整。不过具体发行日期和配置还没公布，现在能确定的是2027年。"
     },
     {
       "type": "story",
       "article_index": 11,
       "category": "娱乐文化",
-      "title": "艾玛·沃森获牛津创意写作硕士学位",
-      "source_url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
-      "text": "艾玛·沃森宣布，她已经拿到牛津大学创意写作硕士学位，还推出了自己的诗歌Substack。Substack是一个可以发布文章和订阅内容的平台。她说重返学生身份是梦想。这些年她已大幅减少演艺工作，上一部银幕作品是近八年前的《小妇人》。她2014年曾获布朗大学英国文学学位。沃森说，作为演员通常需要别人给机会，而写作让她能自主创作。对关注她的观众来说，这更像一次主动转向：从等待角色，变成自己决定写什么、发什么。"
+      "title": "实验拼贴电影人Craig Baldwin去世 享年74岁",
+      "source_url": "https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376/",
+      "text": "实验电影人Craig Baldwin去世了，享年74岁，死因是喉癌，地点在旧金山。他最有名的是拼贴和拾得影像，也就是把现成的旧胶片、新闻画面、广告之类剪接重组，做成新的电影。Baldwin从1970年代起就活跃在旧金山的地下电影和艺术圈，代表作包括《Wild Gunman》《Sonic Outlaws》和《Tribulation 99》。他不只是拍片，还主持Other Cinema的放映活动，并创办Other Cinema Digital来发行实验电影。对独立电影圈来说，他既是创作者，也是把冷门作品带到观众面前的人。他的去世意味着旧金山地下电影场景少了一个长期的组织者和放映者，那些靠小圈子传播的实验影像，未来可能更难被看到。"
     },
     {
       "type": "story",
       "article_index": 12,
       "category": "娱乐文化",
-      "title": "杰克·布莱克力挺因德·纳瓦雷特角逐奥斯卡影后",
-      "source_url": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/",
-      "text": "杰克·布莱克在播客里公开力挺因德·纳瓦雷特，认为她凭《Obsession》的表演应该获得奥斯卡最佳女主角。他称她是那部电影的核心，表演令人恐惧。纳瓦雷特已经凭这部片获得金球奖音乐喜剧类最佳女主角提名。奥斯卡提名将在2027年1月21日公布，金球奖颁奖礼则在1月10日举行。《Obsession》由柯里·巴克执导，纳瓦雷特饰演妮基·弗里曼，全球票房5.19亿美元，制作预算不足100万美元。布莱克目前正为《勇敢者游戏：开放世界》宣传，该片圣诞节上映，首日票房2585万美元，首周末5600万美元。"
+      "title": "《Trailer Park Boys》演员丹尼尔·利尔福德去世",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/",
+      "text": "加拿大伪纪录片式情景喜剧《Trailer Park Boys》的演员丹尼尔·利尔福德去世了，时间是12月25日，剧集官方社交媒体确认了这一消息。利尔福德在剧里饰演Private，后来也叫Colonel Leslie Dancer，出现在第九季和第十季，之后又在动画版和《Trailer Park Boys: Jail》里回归这个角色。所谓伪纪录片式，就是故意拍得像真实纪录片，用晃动镜头和采访感来制造喜剧效果，这部剧就是靠这种风格出名的。今年剧组还曾为他抗癌募捐，所以他的病情此前已经公开。对观众来说，他虽然不是最早的核心阵容，但后期几季和衍生作品里一直有他的角色，他的离开会让这部剧的后续和粉丝记忆里少一个熟悉的面孔。"
     },
     {
       "type": "story",
       "article_index": 13,
       "category": "娱乐文化",
-      "title": "凯丽·费雪逝世十周年 女儿比莉·洛德发文悼念",
-      "source_url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/billie-lourd-carrie-fisher-10-year-anniversary-death-1236786125/",
-      "text": "凯丽·费雪逝世十周年，女儿比莉·洛德在社交媒体发文悼念。她写道，悲伤永远在变化，悲伤没有时间限制。费雪于2016年12月27日因心脏骤停去世，享年60岁。她的母亲黛比·雷诺兹次日因中风去世，享年84岁。洛德是费雪唯一的孩子。她在配文里用钢琴比喻悲伤，说有时能弹奏悲伤协奏曲，有时则感到愤怒和崩溃。她还提到和两个孩子躺在床上时感受到悲伤的莫扎特时刻，并表示母亲的爱让她能给孩子双倍的爱。对经历失去的人来说，这段话说的是悲伤不会按时间表结束。"
+      "title": "配音演员Eve Brenner去世 曾为《妙妙探》配音",
+      "source_url": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
+      "text": "美国演员Eve Brenner去世了，享年101岁，时间是12月13日。她最被记住的角色之一，是迪士尼1986年动画电影《妙妙探》里的鼠后。除此之外，她还出演过《星际迷航：航海家号》《X档案》和《Baskets》等影视作品。Interact Theatre Company在社交媒体确认了她去世的消息。Brenner出生于1925年9月24日，演艺生涯横跨电影、电视和舞台，1980年代末加入这家洛杉矶剧团，参演过多部舞台剧。她还有另一重身份：持证言语病理学家，也是声音与方言教练，能流利使用意第绪语。所以她不只是在镜头前表演，也在幕后帮演员处理口音和声音。她的去世让横跨舞台、电视和动画配音的一代演员又少了一位。"
     },
     {
       "type": "story",
       "article_index": 14,
       "category": "消费科技",
-      "title": "谷歌将于2027年1月停用Gmail两项第三方邮箱功能",
-      "source_url": "https://www.ithome.com/1/048/269.htm",
-      "text": "谷歌宣布，2027年1月将停用Gmail网页版的两项第三方邮箱功能：检查其他账户的邮件，以及Gmailify。停用后，第三方邮箱仍会正常接收新邮件，但Gmail不再自动抓取和导入，此前已导入的邮件会继续保留。Gmailify是让用户在Gmail里关联雅虎邮箱、Outlook等账户，并使用Gmail垃圾邮件过滤、收件箱分类的功能。受影响用户可以在Gmail网页版的账户和导入，或账户选项卡里确认是否用了这些功能。谷歌建议在第三方邮箱设置自动转发到Gmail，但部分服务商可能收费，比如雅虎邮箱要求订阅Yahoo Mail Plus。谷歌此前计划停用以其他地址发送邮件，收到反馈后改为继续向个人Gmail和Google Workspace用户开放。iPhone和iPad上的Gmail应用仍支持添加第三方邮箱账户。"
+      "title": "三星发布1100Hz QD-OLED显示器 刷新率创纪录",
+      "source_url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
+      "text": "三星显示宣布，将在CES 2027展示一款27英寸QD-OLED显示器，刷新率最高达到1100Hz，这是OLED面板第一次做到这个水平。不过这个模式会牺牲分辨率，另外还有一个600Hz的高分辨率模式。同场还会展出24.5英寸560Hz电竞面板，以及两款31.5英寸QD-OLED面板。刷新率简单说就是屏幕每秒刷新多少次，1100Hz意味着每秒刷新1100次，理论上能缩短响应时间，让快速移动的画面更顺。但问题在于，要输出这么高的帧率，需要顶级PC硬件，普通用户其实很难分辨它和120Hz、240Hz的差别。三星没有公布上市时间和价格，而且CES展品不一定会量产。所以现在更像是一次技术展示，离普通消费者买到还有距离。"
     },
     {
       "type": "story",
       "article_index": 15,
       "category": "消费科技",
-      "title": "谷歌为Gemini增加护栏 防止削弱加密",
-      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "text": "谷歌正在给它的Gemini人工智能模型加一道护栏，防止它被用来破解加密。公司更新了生成式AI政策，明确禁止用自家模型降低广泛使用加密的安全性，并开始更新Gemini模型，先从Carbon和Neon这两个版本开始，阻止它们被用于破坏加密方案，或者削弱加密所依赖的困难性假设。谷歌说，新限制只影响数量有限的非常具体请求，开发者仍然可以用它把代码迁移到后量子加密，或者使用加密库来保护软件。这道护栏是在和防御方广泛讨论、并与美国政府接触之后推出的。背景是，美国国家安全局等机构此前发表声明，说不断演变的威胁要求科技公司加快升级数字基础设施和网络安全能力；亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI和甲骨文随后联合表示，正加速向后量子密码学过渡。谷歌也承认，Gemini可能出现不必要的拒绝，会持续改进护栏以减少误报。"
+      "title": "Google Health切换后旧Fitbit仍可追踪步数睡眠心率",
+      "source_url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
+      "text": "如果你还在用旧款Fitbit，先别急着把它收进抽屉。Google强制用户迁移到Google Health之后，旧设备其实还能继续记录步数、睡眠、心率、血氧和估算卡路里这些基础指标。只是像心律不齐提醒这类Health Guardian功能，需要较新的机型才能用。这里有个时间点要留意：没有迁移账户的历史数据，已经从2026年7月15日起被删除。Fitbit的API也在10月底关闭，第三方应用得重新连接。来龙去脉是这样的，Google从2026年5月19日起强制Fitbit用户迁移到Google账号，7月15日开始清理未迁移的数据。原来的Fitbit Premium订阅已经转入Google Health Premium，核心功能变成了基于Gemini的Google Health Coach。网页仪表盘和社交挑战这些旧功能，此前已经下线。"
     },
     {
       "type": "story",
       "article_index": 16,
       "category": "消费科技",
-      "title": "沃达丰确认网络攻击影响部分客户信息",
-      "source_url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "text": "移动运营商沃达丰确认，12月22日的一次网络攻击泄露了部分客户的有限信息。受影响客户少于2.5万人。沃达丰运营着英国最大的移动电话网络。公司说，调查确认未经授权的第三方访问了部分客户的有限信息，已经直接通知受影响客户，也通知了执法部门和监管机构。沃达丰还表示，自事件发生以来没有发现进一步的可疑活动。报道提到，英国近几个月面临日益增多的AI驱动网络攻击，亚太地区也似乎在应对假日期间的安全事件激增。对普通用户来说，这次泄露的信息被描述为有限，但运营商掌握着大量个人资料，所以受影响的人需要留意后续通知，警惕冒充客服的钓鱼信息。"
+      "title": "Hinge月活同比增长12% 调整AI与安全策略",
+      "source_url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "text": "约会应用整体不太景气的时候，Hinge反而在涨。Match Group第三季度财报显示，Hinge月活跃用户同比增长12%。要知道，行业收入在下滑，Tinder和Bumble的用户也在减少。Hinge的CEO Jackie Jantos说，Z世代对AI存在不信任，所以Hinge把AI主要用在推荐系统和安全功能上，而不是核心配对。公司还在印度加强了截图拦截和新用户等待名单等安全措施，并且坚持免费版优先。背景是，印度已经成为Hinge的第三大市场。Match Group第二季度财报电话会上，CEO Spencer Rascoff提到，Hinge在近期进入的欧洲市场，直接收入同比增长86%，还新进入了四个拉美国家。Jantos的说法是，免费产品才是增长和收入的基础，付费订阅只提供额外价值。"
     },
     {
       "type": "story",
       "article_index": 17,
       "category": "消费科技",
-      "title": "亚太年末网络安全警报升级 中国支付行业遭疑似AI辅助攻击",
-      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "text": "圣诞周期间，中国有50多家第三方支付公司遭到疑似AI辅助的网络攻击，至少一家企业损失数十万美元。报道说，受影响公司多使用金蝶、用友等供应商的软件，以及把企业系统直接连接银行的服务。攻击者被认为入侵了内部业务系统，再利用银行连接发起未经授权的交易。不过，目前尚不清楚软件本身的漏洞是否在攻击中起作用，也不清楚具体使用了哪些AI工具。中国金融监管部门上周据报呼吁加强网络安全保障。同一时期，亚太多地也披露了数据泄露事件。日本数字厅称Mynaportal平台安全事件可能暴露30万人的数据，包括国家身份证号码和银行账户号码；日本邮政银行因客户信息泄露将国际汇款网站下线，并称未发现未经授权的转账。韩国海关称疑似AI相关攻击可能泄露约86万名旅客个人信息。"
+      "title": "法国经济和财政部地籍系统遭入侵 地块和业主信息被盗",
+      "source_url": "https://www.ithome.com/1/048/821.htm",
+      "text": "法国经济和财政部披露了一起数据入侵事件。税务部门的地籍查询系统在12月23日晚到24日凌晨遭到入侵，被盗数据涉及cadastre.gouv.fr的用户账户，以及地籍档案里的地块、房屋和业主信息。受影响人数目前没有公布。公共财政总局已经限制数据外泄，并暂停了地籍门户的访问，同时提醒大家防范网络钓鱼和电话诈骗。这已经是法国税务部门今年第二次披露数据失窃。8月那次事件中，近70万名个人及企业用户和约20万个地籍档案账户受到影响。另外，12月10日，法国国家信息与自由委员会，也就是CNIL，以多项违规为由责令公共财政总局整改，给了六个月期限。对普通人来说，地籍信息涉及房产和业主身份，这类数据一旦外泄，容易被用来做精准诈骗，收到相关电话或邮件时要多留个心眼。"
     },
     {
       "type": "story",
       "article_index": 18,
       "category": "消费科技",
-      "title": "税务部门回应“个人所得税”App更名“个人税费”",
-      "source_url": "https://www.ithome.com/1/048/251.htm",
-      "text": "12月26日，个人所得税App更新到2.3.8版，并更名为个人税费，引发了不少关注。12月27日，税务部门发布12366热点问答回应说，这次只修改了视觉图标，办税功能、办理流程和登录方式都没有变化，全部历史办税缴费记录、申报和提交资料完整保留，不影响正常使用。税务部门解释，12366是税费服务的核心品牌，把它纳入图标，是为了方便纳税人快速识别官方办税缴费平台，12366纳税缴费服务热线号码也保持不变。税务部门提醒，认准电子税务局、个人税费App等官方渠道，不要点击短信里的不明链接；如果发现图标样式异常，可以拨打12366热线反馈。对用户来说，名字变了但功能没变，原来的登录和记录都还在，不必因为更名而重新下载或担心数据丢失。"
+      "title": "语音输入硬件集中涌现 智能戒指、耳机与键盘成新形态",
+      "source_url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "text": "越来越多的人开始用语音跟AI助手对话、回邮件、发消息，于是专用听写硬件也跟着冒出来了。TechCrunch盘点了六款语音输入硬件，形态包括耳机、智能戒指、手持麦克风和桌面键盘。有的已经发货，有的可以预订，预计新年初交付。报道说，从2025年下半年开始，听写应用数量在增加，一些用户转向专用听写硬件，图的是能在笔记本电脑或手机上轻声、私密地说话。具体产品包括Subtle Computing的Voicebuds耳机，售价249美元，已在美国发货；Sandbar Stream智能戒指起价249美元，新订单预计1月在美国发货；Aina Ring早鸟价399美元，预计1月开始发货；Oasis戒指289美元，首批售罄，下一批预计新年初发货；Relay Q手持麦克风含底座99美元，预计1月发货；还有Genspark桌面键盘，早鸟价119美元起。"
     },
     {
       "type": "story",
       "article_index": 19,
       "category": "Apple",
-      "title": "苹果日本新年促销将售达摩AirTag保护壳盲盒",
-      "source_url": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/",
-      "text": "苹果将于1月2日起在日本推出新年促销，和配件厂商Native Union合作销售限量版达摩造型AirTag拉链保护壳。售价3800日元，盲盒内含六种设计之一，其中金色眨眼款比较稀有，销售到1月15日或售完为止。日本所有Apple Store、官网以及Apple Store App都可以购买，而且不接受退换。促销期间，日本消费者购买指定iPhone机型，可以获赠刻有心形眼达摩图案的AirTag，限量11.5万个，比去年增加5万个；部分购买还可以获得最高4.8万日元的礼品卡。八家日本Apple Store还设置了编号抽屉墙，顾客付款后通过动画达摩获知抽屉编号，再自行挑选盲盒。对想收集的消费者来说，这是限时限量的活动，但盲盒和赠品都不退换，购买前最好确认清楚。"
+      "title": "美国防部将潜在苹果内存供应商CXMT移出涉军企业清单",
+      "source_url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+      "text": "美国国防部确认，把中国内存制造商CXMT从“中国军事企业”清单中移除了。这个决定依据的是8月18日哥伦比亚特区联邦巡回上诉法院在禾赛科技诉国防部案中的裁决，属于程序性调整。国防部也说了，不排除未来以其他理由重新列入。背景是，苹果此前因为内存短缺，曾推动从CXMT和YMTC采购内存芯片。技术上，苹果仍然可以从CXMT购买现成内存芯片，但如果要共享受控技术信息来开发定制芯片，就需要获得商务部出口许可。苹果在12月16日宣布与美光达成85亿美元协议，为自研5G调制解调器开发并采购美国制造内存，预计2028年投产。分析认为，从CXMT采购仍可能面临政治阻力，而且出口管制和联邦采购限制并没有改变。对苹果来说，供应链多了一个选项，但能不能真正用上，还要看后续的政策环境。"
     },
     {
       "type": "story",
       "article_index": 20,
       "category": "Apple",
-      "title": "爆料称第二代iPhone Duo将采用iPhone 18 Pro风格摄像头模组",
-      "source_url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
-      "text": "苹果第二代折叠屏iPhone Duo的摄像头，可能长得越来越像iPhone 18 Pro了。中国爆料者Fixed Focus Digital在微博上说，第二代iPhone Duo的摄像头模组预计会沿用iPhone 18 Pro的设计，而且他对此信心增加。两天前他还只是说原型机的后置摄像头凸台外观和iPhone 18 Pro相似，同时提醒设备还在P2原型阶段，设计随时可能变。这里说的摄像头模组，意味着相似之处可能不只是外观，还会延伸到摄像头本身。不过爆料者没有说明第二代iPhone Duo会不会加入独立长焦摄像头或者LiDAR扫描仪。现款iPhone Duo是4800万像素主摄和超广角并排排列，而iPhone 18 Pro的主摄、超广角和长焦是三角形排列。"
+      "title": "苹果在商业秘密诉讼中获部分文件提交令 须收窄检索词",
+      "source_url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
+      "text": "苹果和OpenAI之间的商业秘密官司，最近有了新进展。美国地区法官Edward J. Davila部分批准了苹果的动议，要求OpenAI以及苹果前高管唐坦提交相关文件。不过法官同时给苹果加了个条件：检索词得收窄。苹果要在1月4日前提出更窄的检索词，被告也要在同一天前，把已同意检索词和文件名覆盖到的文件交出来。 这事得从今年7月说起。苹果起诉了OpenAI、两名前员工，还有Jony Ive的io Products，指控他们窃取商业秘密，包括在招聘面试中鼓励苹果员工分享机密信息。苹果还说，唐坦离职前把工作用的Mac复制到了个人MacBook Air上，后来在io Products和OpenAI任职期间继续访问机密文件。 OpenAI等被告否认这些指控，说员工是因为苹果的安全和离职流程有缺陷，才无意中保留了工作文件。"
     },
     {
       "type": "story",
       "article_index": 21,
       "category": "Apple",
-      "title": "报道回顾已取消的固态按键项目 讨论iPhone 20 Pro是否回归",
-      "source_url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
-      "text": "苹果四年前放弃的固态按键，会不会在iPhone 20 Pro上回来？报道回顾说，大约四年前有大量传闻称苹果要在iPhone 15 Pro上用固态触觉按键取代实体音量键和电源键。所谓固态触觉按键，就是按键本身不真的按下去，而是靠触觉引擎模拟按压感。但这个项目因为复杂性最终被取消。报道称苹果曾在iPhone 15 Pro上试验触觉按键，认定量产不可行后搁置。据Jeff Pu的说法，这个方案需要多个触觉引擎，而且据称不可靠。现在随着iPhone 20 Pro传闻迎来大幅重新设计，报道开始讨论这个项目是否可能回归。去年微博爆料者Instant Digital称，苹果会在20周年重新设计中全面采用触觉按键。报道还提到，iPhone 20 Pro传闻将换回钛金属，采用四边曲面屏幕，并可能推出传统Pro机型。这些目前都是传闻和推测，苹果没有确认。"
+      "title": "AirPods Pro 3固件目录异常致iPhone反复下载固件占用存储",
+      "source_url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
+      "text": "如果你用的是AirPods Pro 3，最近iPhone存储空间莫名其妙被占满，可能不是你的错觉。苹果固件目录里AirPods Pro 3的条目格式出了异常，导致iPhone误以为有新固件可用，反复下载并解压已经装好的9B47固件。每次大约18MB，文件越堆越多，有用户系统数据超过了130GB。 按理说iPhone会定期清理这些文件，但清理在AirPods连接时会暂停，而且大多数删除尝试都失败了。开发者测试显示，在iOS 27.4 beta 1上，大约93%的删除尝试失败，37小时内新增了468份文件，只删掉了116份。 苹果目前还没有修复这个问题。受影响的主要是部分AirPods Pro 3用户，并不是所有人都会遇到。 如果你正被这个问题困扰，可以暂时在蓝牙设置里忽略这个设备，阻止情况继续恶化。"
     },
     {
       "type": "story",
       "article_index": 22,
       "category": "Apple",
-      "title": "苹果发布2027年达摩主题免费壁纸",
-      "source_url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
-      "text": "不用去日本，也不用买东西，现在就能免费下载苹果的五款2027年达摩主题壁纸。苹果日本的新年促销要到1月2日才开始，但这五款壁纸已经可以下载，覆盖iPhone、iPad、Mac和Apple Watch，不需要身处日本，不需要购买商品，也不需要登录。达摩在日本象征好运。具体来看，iPhone壁纸上是三个红色达摩面孔叠放；iPad和Mac上则是并排显示，中间达摩上方有一枚眨眼的苹果标志；Apple Watch壁纸让眨眼达摩占满整个屏幕。对普通用户来说，这算是一份提前到手的新年小礼物，想换壁纸的话现在就能去下载。"
+      "title": "苹果299美元智能显示屏HomeView上市六周仍缺货",
+      "source_url": "https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas/",
+      "text": "苹果那款299美元的智能显示屏HomeView，上市已经超过六周了，但想买还是不容易。官网四种颜色都显示要等到2月才能交付。截至12月28日，在追踪的269家门店里，只有一家支持当日自提。 亚马逊那边玫瑰粉色款同价，预计1月9日到14日送达，比苹果官网早了大约一个月。Best Buy四种颜色则全部显示售罄。 回顾一下，12月初苹果对HomeView的交付预估还是8到10周。PickupChecker的数据显示，12月6日以来，28%的补货发生在当地时间中午到下午2点之间，自提可用时间的中位数大约是34分钟。 对想买的人来说，这意味着官网下单要等很久，但可以留意门店自提的短暂窗口，或者看看亚马逊的到货时间。不过补货时间短、数量少，想抢到还是得碰运气。"
     },
     {
       "type": "story",
       "article_index": 23,
       "category": "Apple",
-      "title": "独立应用Viaduct可将Chrome扩展移植到Safari",
-      "source_url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
-      "text": "想把Chrome扩展搬到Safari上用，现在多了一个独立应用Viaduct。它能在Chrome网上应用店里把“Add to Chrome”按钮替换成“Add to Safari”，帮你把扩展移植到Safari。核心体验免费，可以转换2个扩展；Pro授权一次性收费19美元，支持无限转换、每周更新，还能在iPhone和iPad上运行。为什么需要这种工具？报道说，并非所有浏览器扩展都原生支持Safari，部分原因是苹果开发者账号每年收费99美元，而多数浏览器扩展是免费的。苹果过去也推出过自己的Chrome转Safari扩展转换器，但并非所有内容都能正确转换。Viaduct采用更低层级的转换，开发者称已经修补了超过60个API来适配Safari。对常用Chrome扩展、又想留在Safari里的用户来说，这提供了一个新的选择。"
+      "title": "爆料者称iPhone Duo 2将采用iPhone 18 Pro相机",
+      "source_url": "https://appleinsider.com/articles/26/12/28/iphone-duo-2-using-iphone-18-pro-cameras-more-certain-claims-leaker?utm_source=rss",
+      "text": "关于苹果下一代折叠屏手机，又有一条传闻。爆料者Fixed Focus Digital在微博上重申，iPhone Duo 2会采用iPhone 18 Pro的相机和相机模组设计。他说自己信心增强了，但没有提供新的证据。 需要说明的是，这位爆料者过往的记录参差不齐，所以这个说法目前仍然只是传闻。苹果官方没有发布任何信息，也没有硬件细节可以佐证。 简单解释一下，iPhone Duo 2指的是传闻中苹果的第二代折叠屏iPhone。如果它真的沿用iPhone 18 Pro的相机模组，意味着折叠屏机型在影像配置上可能向Pro系列看齐。 不过现在这些都还停留在爆料阶段，没有官方确认。对普通消费者来说，先当作参考就好，等苹果正式发布再判断。"
     },
     {
       "type": "closing",
@@ -208,152 +208,152 @@
   ],
   "sources": [
     {
-      "title": "医保法、新药首发价机制等一批新规明年施行",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755728.shtml",
+      "title": "特朗普宣布美军对古巴实施“精确打击”",
+      "url": "https://photos.caixin.com/2026-12-28/102519825.html",
       "category": "国内新闻"
     },
     {
-      "title": "证监会走访多部委共商稳市 谋划增量政策",
-      "url": "https://finance.caixin.com/2026-12-28/102519434.html",
+      "title": "全国人大常委会审议国有资产法、刑事诉讼法修正草案等",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756305.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "前11月规模以上工业企业利润同比增长14.8%",
-      "url": "https://tv.cctv.com/2026/12/27/VIDExFdQ7oIaHTdrAZGCTBg4261227.shtml",
+      "title": "澜湄合作第五次领导人会议在桂林举行",
+      "url": "https://tv.cctv.com/2026/12/28/VIDEYJ09mvEo3hjO2zzEkOlH261228.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "中纪委披露基层“蝇贪蚁腐”整治数据",
-      "url": "https://www.zaobao.com.sg/news/china/story20261227-10211298",
+      "title": "2027年关税调整方案发布 936项商品实施进口暂定税率",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "前10月服务进出口增长8.7% 服务贸易提质向优",
-      "url": "https://tv.cctv.com/2026/12/27/VIDE0GkPCF2wFnVVzOwgkfhC261227.shtml",
+      "title": "全国首批阿尔茨海默病皮下注射剂在沪临床应用",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34803657",
       "category": "国内新闻"
     },
     {
-      "title": "加勒比共同体提出斡旋美古紧张局势",
-      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+      "title": "尼日利亚西北部选举集会前遭枪击 至少21人死亡",
+      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "加沙医生阿布·萨菲亚进入以色列羁押第三年",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+      "title": "普京就俄导弹侵入芬兰领空向芬兰总统致歉",
+      "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
       "category": "国际政治"
     },
     {
-      "title": "厄瓜多尔暴雨致船只倾覆至少6人死亡",
-      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+      "title": "孟加拉国前总理哈西娜试图从印度返回 面临死刑判决",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "伊拉克总理承诺六个月内收编武装派系",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+      "title": "加沙战争死亡人数升至7.5万",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "《复仇者联盟：末日》全球票房破15亿美元",
-      "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
+      "title": "索尼因版权下架爆红AI生成《鬼灭之刃》同人电影",
+      "url": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/",
       "category": "娱乐文化"
     },
     {
-      "title": "基督教摇滚先驱达雷尔·曼斯菲尔德去世 享年76岁",
-      "url": "https://variety.com/2026/music/obituaries-people-news/darrell-mansfield-dead-christian-music-blues-rock-pioneer-1236984829/",
+      "title": "Netflix奥斯卡热门片《La Bola Negra》将加入Criterion Collection",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/",
       "category": "娱乐文化"
     },
     {
-      "title": "艾玛·沃森获牛津创意写作硕士学位",
-      "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+      "title": "实验拼贴电影人Craig Baldwin去世 享年74岁",
+      "url": "https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376/",
       "category": "娱乐文化"
     },
     {
-      "title": "杰克·布莱克力挺因德·纳瓦雷特角逐奥斯卡影后",
-      "url": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/",
+      "title": "《Trailer Park Boys》演员丹尼尔·利尔福德去世",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/",
       "category": "娱乐文化"
     },
     {
-      "title": "凯丽·费雪逝世十周年 女儿比莉·洛德发文悼念",
-      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/billie-lourd-carrie-fisher-10-year-anniversary-death-1236786125/",
+      "title": "配音演员Eve Brenner去世 曾为《妙妙探》配音",
+      "url": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
       "category": "娱乐文化"
     },
     {
-      "title": "谷歌将于2027年1月停用Gmail两项第三方邮箱功能",
-      "url": "https://www.ithome.com/1/048/269.htm",
+      "title": "三星发布1100Hz QD-OLED显示器 刷新率创纪录",
+      "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
       "category": "消费科技"
     },
     {
-      "title": "谷歌为Gemini增加护栏 防止削弱加密",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Google Health切换后旧Fitbit仍可追踪步数睡眠心率",
+      "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
       "category": "消费科技"
     },
     {
-      "title": "沃达丰确认网络攻击影响部分客户信息",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "title": "Hinge月活同比增长12% 调整AI与安全策略",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
       "category": "消费科技"
     },
     {
-      "title": "亚太年末网络安全警报升级 中国支付行业遭疑似AI辅助攻击",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "title": "法国经济和财政部地籍系统遭入侵 地块和业主信息被盗",
+      "url": "https://www.ithome.com/1/048/821.htm",
       "category": "消费科技"
     },
     {
-      "title": "税务部门回应“个人所得税”App更名“个人税费”",
-      "url": "https://www.ithome.com/1/048/251.htm",
+      "title": "语音输入硬件集中涌现 智能戒指、耳机与键盘成新形态",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
       "category": "消费科技"
     },
     {
-      "title": "苹果日本新年促销将售达摩AirTag保护壳盲盒",
-      "url": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/",
+      "title": "美国防部将潜在苹果内存供应商CXMT移出涉军企业清单",
+      "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
       "category": "Apple"
     },
     {
-      "title": "爆料称第二代iPhone Duo将采用iPhone 18 Pro风格摄像头模组",
-      "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
+      "title": "苹果在商业秘密诉讼中获部分文件提交令 须收窄检索词",
+      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
       "category": "Apple"
     },
     {
-      "title": "报道回顾已取消的固态按键项目 讨论iPhone 20 Pro是否回归",
-      "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+      "title": "AirPods Pro 3固件目录异常致iPhone反复下载固件占用存储",
+      "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
       "category": "Apple"
     },
     {
-      "title": "苹果发布2027年达摩主题免费壁纸",
-      "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
+      "title": "苹果299美元智能显示屏HomeView上市六周仍缺货",
+      "url": "https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas/",
       "category": "Apple"
     },
     {
-      "title": "独立应用Viaduct可将Chrome扩展移植到Safari",
-      "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
+      "title": "爆料者称iPhone Duo 2将采用iPhone 18 Pro相机",
+      "url": "https://appleinsider.com/articles/26/12/28/iphone-duo-2-using-iphone-18-pro-cameras-more-certain-claims-leaker?utm_source=rss",
       "category": "Apple"
     }
   ],
-  "audio_url": "podcast/5c4b68d10a59523c.mp3",
+  "audio_url": "podcast/4d068c420f6157da.mp3",
   "article_audio": {
-    "0": "podcast/5c4b68d10a59523c/article-01.mp3",
-    "1": "podcast/5c4b68d10a59523c/article-02.mp3",
-    "2": "podcast/5c4b68d10a59523c/article-03.mp3",
-    "3": "podcast/5c4b68d10a59523c/article-04.mp3",
-    "4": "podcast/5c4b68d10a59523c/article-05.mp3",
-    "5": "podcast/5c4b68d10a59523c/article-06.mp3",
-    "6": "podcast/5c4b68d10a59523c/article-07.mp3",
-    "7": "podcast/5c4b68d10a59523c/article-08.mp3",
-    "8": "podcast/5c4b68d10a59523c/article-09.mp3",
-    "9": "podcast/5c4b68d10a59523c/article-10.mp3",
-    "10": "podcast/5c4b68d10a59523c/article-11.mp3",
-    "11": "podcast/5c4b68d10a59523c/article-12.mp3",
-    "12": "podcast/5c4b68d10a59523c/article-13.mp3",
-    "13": "podcast/5c4b68d10a59523c/article-14.mp3",
-    "14": "podcast/5c4b68d10a59523c/article-15.mp3",
-    "15": "podcast/5c4b68d10a59523c/article-16.mp3",
-    "16": "podcast/5c4b68d10a59523c/article-17.mp3",
-    "17": "podcast/5c4b68d10a59523c/article-18.mp3",
-    "18": "podcast/5c4b68d10a59523c/article-19.mp3",
-    "19": "podcast/5c4b68d10a59523c/article-20.mp3",
-    "20": "podcast/5c4b68d10a59523c/article-21.mp3",
-    "21": "podcast/5c4b68d10a59523c/article-22.mp3",
-    "22": "podcast/5c4b68d10a59523c/article-23.mp3",
-    "23": "podcast/5c4b68d10a59523c/article-24.mp3"
+    "0": "podcast/4d068c420f6157da/article-01.mp3",
+    "1": "podcast/4d068c420f6157da/article-02.mp3",
+    "2": "podcast/4d068c420f6157da/article-03.mp3",
+    "3": "podcast/4d068c420f6157da/article-04.mp3",
+    "4": "podcast/4d068c420f6157da/article-05.mp3",
+    "5": "podcast/4d068c420f6157da/article-06.mp3",
+    "6": "podcast/4d068c420f6157da/article-07.mp3",
+    "7": "podcast/4d068c420f6157da/article-08.mp3",
+    "8": "podcast/4d068c420f6157da/article-09.mp3",
+    "9": "podcast/4d068c420f6157da/article-10.mp3",
+    "10": "podcast/4d068c420f6157da/article-11.mp3",
+    "11": "podcast/4d068c420f6157da/article-12.mp3",
+    "12": "podcast/4d068c420f6157da/article-13.mp3",
+    "13": "podcast/4d068c420f6157da/article-14.mp3",
+    "14": "podcast/4d068c420f6157da/article-15.mp3",
+    "15": "podcast/4d068c420f6157da/article-16.mp3",
+    "16": "podcast/4d068c420f6157da/article-17.mp3",
+    "17": "podcast/4d068c420f6157da/article-18.mp3",
+    "18": "podcast/4d068c420f6157da/article-19.mp3",
+    "19": "podcast/4d068c420f6157da/article-20.mp3",
+    "20": "podcast/4d068c420f6157da/article-21.mp3",
+    "21": "podcast/4d068c420f6157da/article-22.mp3",
+    "22": "podcast/4d068c420f6157da/article-23.mp3",
+    "23": "podcast/4d068c420f6157da/article-24.mp3"
   },
   "tts_model": "qwen-audio-3.1-tts-flash",
   "tts_voice": "longshuo_v3.1",
