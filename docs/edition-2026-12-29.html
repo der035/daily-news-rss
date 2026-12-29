@@ -1,0 +1,563 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f7fb"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="DAILY NOISE"><link rel="icon" type="image/svg+xml" href="icon.svg?v=dn2"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=dn2"><title>THE DAILY NOISE — 2026.12.29</title><link rel="alternate" type="application/rss+xml" href="feed.xml"><style>:root {
+  color-scheme: light;
+  --page: #f2f5fb;
+  --paper: #fff;
+  --story-border: #c6d2e2;
+  --ink: #202735;
+  --heading: #101827;
+  --muted: #536176;
+  --line: #dce3ed;
+  --soft: #f1f4f9;
+  --accent: #234bdb;
+  --accent-soft: #edf2ff;
+  --action: #234bdb;
+  --shadow: 0 28px 90px rgba(20, 33, 58, .18);
+  background: var(--page);
+  scroll-padding-top: 24px;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+}
+
+body.theme-dark {
+  color-scheme: dark;
+  --page: #10141e;
+  --paper: #181e2b;
+  --story-border: #48576d;
+  --ink: #e4eaf5;
+  --heading: #f5f7ff;
+  --muted: #a9b6ca;
+  --line: #354056;
+  --soft: #222b3c;
+  --accent: #a2b6ff;
+  --accent-soft: #263351;
+  --action: #3458d8;
+  --shadow: 0 28px 90px rgba(0, 0, 0, .38);
+}
+
+button { font: inherit; }
+a { color: var(--accent); }
+:where(a, button, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.paper {
+  width: min(100% - 64px, 936px);
+  margin-inline: auto;
+  padding-block: 22px 28px;
+}
+
+.story-bottom,
+.footer-main,
+.footer-signature {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.header-actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+.ui-icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.theme-toggle,
+.audio-entry,
+.toc-open,
+.story-play,
+.story-actions button,
+.feedback-link,
+.term-close,
+.toc-close,
+.feedback-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 38px;
+  padding: 6px 12px;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.audio-entry {
+  background: var(--action);
+  color: #fff;
+  border-color: transparent;
+}
+
+.audio-entry:hover { filter: brightness(1.12); }
+:where(.theme-toggle, .toc-open, .story-actions button, .feedback-link):hover { background: var(--soft); }
+.story-play:disabled { opacity: .55; cursor: default; }
+
+.masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+  padding: clamp(16px, 3vw, 28px);
+}
+
+.masthead-brand { min-width: 0; }
+.masthead .audio-entry { grid-column: 1 / -1; min-height: 44px; padding-inline: 18px; }
+.masthead :is(.toc-open, .theme-toggle) {
+  color: var(--heading);
+  background: transparent;
+  border-color: var(--line);
+}
+.masthead :is(.toc-open, .theme-toggle):hover { background: var(--paper); }
+.masthead-name {
+  margin: 0;
+  color: var(--heading);
+  font-size: clamp(35px, 7vw, 66px);
+  line-height: .91;
+  font-weight: 880;
+  letter-spacing: -.075em;
+}
+
+.masthead-daily, .masthead-noise { display: block; width: max-content; }
+.masthead-daily { font-size: .86em; }
+.masthead-dot {
+  display: inline-block;
+  width: .28em;
+  height: .28em;
+  margin-left: .09em;
+  border-radius: 50%;
+  background: var(--accent);
+  color: transparent;
+  overflow: hidden;
+}
+.masthead-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px 12px;
+  margin-top: 12px;
+}
+
+.masthead-description { color: var(--muted); font-size: 12px; }
+.masthead-date {
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .13em;
+}
+
+.category-nav {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 4px;
+  border-block: 1px solid var(--line);
+  margin: 0 0 clamp(12px, 2vw, 24px);
+  padding: 4px 0;
+}
+
+.category-nav button {
+  border: 1px solid transparent;
+  border-radius: 999px;
+  min-width: 0;
+  min-height: 42px;
+  padding: 4px 1px;
+  background: transparent;
+  color: var(--muted);
+  font-size: clamp(12px, 2vw, 14px);
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.category-nav button:hover { color: var(--accent); }
+.category-nav button[aria-selected="true"] {
+  background: var(--action);
+  color: #fff;
+  font-weight: 750;
+}
+
+.nav-mark { display: none; }
+
+.story {
+  margin-block: 0 clamp(14px, 2.5vw, 24px);
+  padding: clamp(20px, 4vw, 40px) clamp(10px, 3.5vw, 40px);
+  overflow-wrap: anywhere;
+  background: var(--paper);
+  border: 1px solid var(--story-border);
+  border-radius: clamp(16px, 2.5vw, 24px);
+}
+
+.story-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: clamp(13px, 2.8vw, 23px);
+}
+
+.story h2 {
+  margin: 0;
+  color: var(--heading);
+  font-size: clamp(25px, 4.8vw, 48px);
+  font-weight: 820;
+  line-height: 1.23;
+  letter-spacing: -.025em;
+  text-wrap: pretty;
+}
+
+.source-mark,
+.source-mark a,
+.source-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.source-mark { justify-content: space-between; min-height: 38px; }
+.source-mark a { color: var(--muted); text-decoration: none; font-size: 13px; line-height: 1.4; }
+.source-mark a:hover { color: var(--accent); text-decoration: underline; }
+.source-caption { white-space: nowrap; }
+.source-wordmark { font-weight: 750; }
+.source-arrow { width: 13px; height: 13px; }
+.story-play {
+  flex: none;
+  position: relative;
+  min-height: 30px;
+  padding: 3px 12px;
+  border-color: transparent;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.story-play::after { content: ""; position: absolute; inset: -6px -2px; }
+.story-play[aria-pressed="true"] { background: var(--action); color: #fff; }
+
+.story figure { margin: 0 0 clamp(23px, 4vw, 36px); }
+.story figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 510px;
+  object-fit: contain;
+  background: var(--soft);
+  border-radius: clamp(20px, 3.5vw, 34px);
+}
+
+.story figcaption,
+.story .source-note {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.story h3 { margin: 0 0 9px; font-size: 14px; line-height: 1.45; color: var(--heading); }
+.story .standard-block h3 { color: var(--accent); font-size: 16px; }
+.story p { margin: 0; font-size: clamp(16px, 2.1vw, 18px); line-height: 1.82; }
+.story .deep-block {
+  margin-top: 22px;
+  padding: clamp(14px, 3vw, 23px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--soft);
+}
+
+.story .deep-block p:not(.source-note) { font-size: clamp(15px, 1.9vw, 17px); }
+.focus-lead { font-weight: 680; }
+.focus-fact, .focus-outcome { color: var(--accent); font-weight: 730; }
+.term {
+  color: var(--accent);
+  font-weight: 680;
+  border-bottom: 1px dashed currentColor;
+  cursor: pointer;
+}
+
+.story-bottom {
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.source-links { flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+.story-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; margin-left: auto; }
+.story-actions button { min-height: 36px; }
+.story-actions .share-image { background: var(--accent-soft); color: var(--accent); }
+
+.home-podcast {
+  background: linear-gradient(155deg, var(--accent-soft), var(--paper));
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+  margin-top: 12px;
+}
+.home-podcast-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; margin-bottom: 10px; font-size: 12px; }
+.home-podcast-heading span { color: var(--muted); }
+
+.site-footer { color: var(--muted); font-size: 12px; }
+.footer-main, .footer-signature { flex-wrap: wrap; }
+.footer-signature { margin: 12px 0 8px; border-top: 1px solid var(--line); padding-top: 12px; }
+.footer-signature strong { color: var(--heading); }
+.footer-update { font-size: 11px; }
+
+.term-dialog,
+.toc-dialog,
+.feedback-dialog, .share-card-dialog {
+  width: min(560px, calc(100% - 28px));
+  max-height: 84dvh;
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+:where(.term-dialog, .toc-dialog, .feedback-dialog, .share-card-dialog)::backdrop { background: rgba(9, 15, 30, .57); }
+.term-dialog-inner, .toc-inner, .feedback-inner { padding: clamp(16px, 4vw, 26px); }
+.term-dialog-head, .toc-head, .feedback-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+:where(.term-dialog, .toc-dialog, .feedback-dialog) h2 { margin: 0; font-size: 22px; color: var(--heading); }
+.term-close, .toc-close, .feedback-close { flex: none; width: 40px; height: 40px; padding: 0; font-size: 21px; }
+.term-dialog p { margin: 15px 0 0; line-height: 1.75; overflow-wrap: anywhere; white-space: pre-line; }
+.term-hint, .feedback-note { color: var(--muted); font-size: 12px; }
+.feedback-frame { width: 100%; height: min(65dvh, 600px); border: 0; }
+.toc-group h3 { margin: 20px 0 6px; color: var(--accent); font-size: 13px; }
+.toc-item {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  text-align: start;
+  padding: 10px 2px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+.toc-item:hover { color: var(--accent); }
+
+@media (min-width: 880px) {
+  .masthead-daily, .masthead-noise { display: inline-block; }
+
+  .story {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 24px clamp(24px, 4vw, 40px);
+    align-items: start;
+  }
+
+  .story > * { grid-column: 1 / -1; }
+  .story > .story-heading,
+  .story > .story-bottom,
+  .story > figure,
+  .story > .deep-block { margin-block: 0; }
+
+  .story:has(> figure:not([hidden])) > .story-heading,
+  .story:has(> .deep-block) > .standard-block { grid-column: 1; }
+  .story > figure,
+  .story:has(> .standard-block) > .deep-block { grid-column: 2; }
+  .story:has(> figure:not([hidden])) > .story-heading { align-self: center; }
+  .story h2 { font-size: clamp(31px, 4vw, 42px); }
+  .story > figure img { max-height: 310px; }
+  .story > .story-bottom { margin-top: 2px; }
+}
+
+@media (max-width: 600px) {
+  .paper { width: calc(100% - 24px); padding-top: 10px; }
+  .masthead { gap: 10px; padding: 10px 8px 12px; }
+  .masthead .audio-entry { padding-inline: 10px; }
+  .masthead-name { font-size: clamp(29px, 9vw, 48px); }
+  .masthead-meta { margin-top: 8px; gap: 2px 8px; }
+  .masthead-description { flex-basis: 100%; font-size: 11px; }
+  .masthead-date { font-size: 11px; }
+  .header-actions { grid-template-columns: 1fr 42px; gap: 5px; }
+  .header-actions .theme-toggle { width: 42px; padding-inline: 0; }
+  .header-actions .theme-label { display: none; }
+  .header-actions :is(.audio-entry, .toc-open, .theme-toggle) { min-height: 42px; }
+  .toc-open { padding-inline: 9px; font-size: 12px; }
+  .category-nav { gap: 2px; margin-bottom: 13px; }
+  .story { padding-inline: 14px; }
+  .story h2 { line-height: 1.28; }
+}
+
+.share-card-inner { padding: clamp(16px, 4vw, 26px); }
+.share-card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.share-card-head h2 { margin: 0; color: var(--heading); font-size: 22px; }
+.share-card-preview { display: block; width: min(100%, 340px); height: auto; margin: 16px auto; border-radius: 10px; }
+.share-card-status { color: var(--muted); font-size: 13px; }
+.share-card-status:empty { display: none; }
+.share-card-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+.share-card-actions a { text-decoration: none; }
+</style><link rel="stylesheet" href="editions.css?v=1"><script defer src="editions.js?v=2"></script><link rel="stylesheet" href="editions.css?v=1"><script defer src="editions.js?v=1"></script></head><body><main class="paper"><header class="masthead"><div class="masthead-brand"><h1 class="masthead-name"><span class="masthead-daily">THE DAILY</span> <span class="masthead-noise">NOISE<span class="masthead-dot">.</span></span></h1><div class="masthead-meta"><span class="masthead-date">2026.12.29</span><span class="masthead-description">独立中文新闻简报</span></div></div><div class="header-actions"><button class="audio-entry" id="podcast-toggle" type="button" aria-expanded="false" aria-controls="home-podcast">▶ 播放全部</button><button type="button" class="toc-open" aria-haspopup="dialog" aria-controls="toc-dialog">文章目录</button><button class="theme-toggle" type="button" aria-label="切换到午夜模式" title="切换到午夜模式"><span class="theme-label">午夜</span></button></div></header><section id="home-podcast" class="home-podcast" hidden><div class="home-podcast-heading"><strong>THE DAILY NOISE / PODCAST</strong><span id="home-podcast-status">正在检查今日节目…</span></div><audio id="home-podcast-audio" controls preload="metadata" playsinline style="width:100%" aria-label="每日新闻播客"></audio></section><nav class="category-nav" role="tablist" aria-label="新闻栏目"><button id="tab-0" role="tab" aria-controls="panel-0" aria-selected="true" type="button"><span class="nav-label">国内新闻</span></button><button id="tab-1" role="tab" aria-controls="panel-1" aria-selected="false" type="button" tabindex="-1"><span class="nav-label">国际政治</span></button><button id="tab-2" role="tab" aria-controls="panel-2" aria-selected="false" type="button" tabindex="-1"><span class="nav-label">娱乐文化</span></button><button id="tab-3" role="tab" aria-controls="panel-3" aria-selected="false" type="button" tabindex="-1"><span class="nav-label">消费科技</span></button><button id="tab-4" role="tab" aria-controls="panel-4" aria-selected="false" type="button" tabindex="-1" aria-label="Apple 专题"><span class="nav-label">Apple</span></button></nav><div class="category-rail"><section class="category-panel" id="panel-0" aria-labelledby="tab-0" role="tabpanel"><article class="story" id="story-1" data-story="https://photos.caixin.com/2026-12-28/102519825.html"><div class="story-heading"><h2>特朗普宣布美军对古巴实施“精确打击”</h2><button type="button" class="story-play" data-audio-index="0" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p>当地时间<strong class="focus-fact">2026年</strong><strong class="focus-fact">12月</strong><strong class="focus-fact">28日</strong>凌晨，美国总统特朗普在社交平台“真实社交”（Truth Social）上宣布，美军及<span role="button" tabindex="0" class="term" data-definition="美国国防部下属联合作战司令部，负责中美洲、南美洲及加勒比海地区的军事行动与安全合作，总部设在佛罗里达州。" aria-label="解释术语：美国南方司令部">美国南方司令部</span>已对古巴首都<span role="button" tabindex="0" class="term" data-definition="古巴首都哈瓦那的主要港口，位于古巴西北部海岸，是古巴重要的海运枢纽和军事设施所在地。" aria-label="解释术语：哈瓦那港">哈瓦那港</span>一处军事设施及海军造船厂发动“精确打击”。特朗普称该设施是古巴政权制造、组装和测试两栖和空中攻击无人机的地方，这些武器<strong class="focus-outcome">可能直接威胁美国本土、船只、航道及飞机</strong>。特朗普强调行动“取得了完全的成功”，并警告古巴若采取任何进攻性行动，将遭受更加猛烈和严厉的打击。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">这是特朗普</strong><strong class="focus-outcome">宣布的美军对古巴直接军事行动</strong>，特朗普将其定性为清除<strong class="focus-outcome">可能威胁美国本土、船只、航道及飞机的进攻性武器</strong>。据财新报道，古巴国家主席称已做好反侵略准备；后续古巴回应及国际反应值得关注。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://photos.caixin.com/2026-12-28/102519825.html" target="_blank" rel="noopener noreferrer">财新 <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-2" data-story="https://www.chinanews.com.cn/gn/2026/12-28/10756305.shtml"><div class="story-heading"><h2>全国人大常委会审议国有资产法、刑事诉讼法修正草案等</h2><button type="button" class="story-play" data-audio-index="1" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">十四届全国人大常委会第二</strong>十六次会议<strong class="focus-fact">12月</strong><strong class="focus-fact">28日</strong>上午在北京人民大会堂举行第一次全体会议，赵乐际委员长主持。会议听取了<span role="button" tabindex="0" class="term" data-definition="规范企业国有资产、行政事业性国有资产和国有自然资源资产管理的基础性法律草案。三审稿明确不同类型国有资产履行所有者职责的目标要求，并增加上级政府对下级政府国有资产管理情况的监督规定。" aria-label="解释术语：国有资产法草案">国有资产法草案</span>三审稿、<span role="button" tabindex="0" class="term" data-definition="对规范刑事案件办理程序的法律进行修改的草案。二审稿完善刑事诉讼程序总体要求，扩展法律援助辩护适用阶段，完善延长拘留期限情形，并加强对申诉人权利的保障。" aria-label="解释术语：刑事诉讼法修正草案">刑事诉讼法修正草案</span>二审稿的修改情况汇报，以及金融法、银行业监督管理法、中国人民银行法、国家消防救援人员法、托育服务法、招标投标法等草案的审议结果报告或修改情况汇报。宪法和法律委员会建议，国有资产法草案和刑事诉讼法修正草案经本次常委会会议审议后，由常委会决定提请十四届全国人大五次会议审议。会议还审议了产业工人队伍建设法草案、价格法修正草案、教师法修订草案、<span role="button" tabindex="0" class="term" data-definition="国务院提请全国人大常委会审议的立法议案，旨在完善人工智能治理，统筹发展和安全，释放人工智能发展活力并防范安全风险。目前处于提请审议阶段。" aria-label="解释术语：人工智能法草案">人工智能法草案</span>等议案。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">国有资产法草案三审稿充实</strong>完善境外国有资产管理、数据资产开发利用有关内容，并增加上级政府对下级政府国有资产管理情况进行监督的规定；刑事诉讼法修正草案二审稿扩展法律援助辩护的适用阶段，完善延长拘留期限的情形。人工智能法草案由国务院提出，旨在完善人工智能治理、统筹发展和安全。上述国有资产法草案和刑事诉讼法修正草案拟经本次常委会会议审议后，由常委会决定提请十四届全国人大五次会议审议。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.chinanews.com.cn/gn/2026/12-28/10756305.shtml" target="_blank" rel="noopener noreferrer">中国新闻网·时政 <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> · <a href="https://tv.cctv.com/2026/12/28/VIDEsr1jIXmJpSzmAJDEAcx8261228.shtml" target="_blank" rel="noopener noreferrer">央视网·新闻联播 <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-3" data-story="https://tv.cctv.com/2026/12/28/VIDEYJ09mvEo3hjO2zzEkOlH261228.shtml"><div class="story-heading"><h2>澜湄合作第五次领导人会议在桂林举行</h2><button type="button" class="story-play" data-audio-index="2" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/06b88a80b3963d4c256ee61db00c8519a4c72cdf1638b11a8dc40a0e0ce11f33.webp" alt="六位身着西装的男性领导人并排站立于红毯上，身后是澜湄合作第五次领导人会议背景板及六国国旗（越南、老挝、泰国、中国、柬埔寨、缅甸）。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://tv.cctv.com/2026/12/28/VIDEYJ09mvEo3hjO2zzEkOlH261228.shtml" target="_blank" rel="noopener noreferrer">央视网·新闻联播</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p>国务院总理李强<strong class="focus-fact">12月</strong><strong class="focus-fact">28日</strong>在广西桂林出席澜沧江—湄公河合作第五次领导人会议，与泰国总理阿努廷共同主持，柬埔寨首相洪玛奈、老挝总理沙伦赛、缅甸总统敏昂莱、越南总理黎明兴出席。李强表示，中方愿同各方加快打造“<span role="button" tabindex="0" class="term" data-definition="中方在澜湄合作第五次领导人会议上提出的升级合作方向，包括建设具有韧性的流域经济发展带、培育数字经济等新兴领域动能、推进绿色澜湄计划和加强人文交流与打击网赌电诈。" aria-label="解释术语：澜湄合作2.0">澜湄合作2.0</span>”，建设具有韧性的澜湄流域经济发展带，加强数字经济、人工智能、新能源汽车等领域合作，推进“绿色澜湄计划”，加大打击网赌电诈。同日，李强主持中柬泰三方领导人会晤，柬泰领导人感谢中方劝和促谈，愿巩固停火局面、重建互信。</p></div><div class="deep-block"><h3>背景与影响</h3><p><span role="button" tabindex="0" class="term" data-definition="中国与柬埔寨、老挝、缅甸、泰国、越南六国共同建立的次区域合作机制，2016年启动，聚焦互联互通、产能、跨境经济、水资源、农业和减贫等领域，旨在促进流域国家发展与稳定。" aria-label="解释术语：澜湄合作">澜湄合作</span>启动<strong class="focus-fact">10年</strong>，已成为覆盖中国与湄公河五国的区域合作机制。此次会议将互联互通、新兴领域合作、生态治理和打击跨境犯罪列为重点。中柬泰三方会晤则聚焦柬泰边境冲突后的停火与关系修复，体现中国在周边安全事务中的斡旋角色。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://tv.cctv.com/2026/12/28/VIDEYJ09mvEo3hjO2zzEkOlH261228.shtml" target="_blank" rel="noopener noreferrer">央视网·新闻联播 <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> · <a href="https://tv.cctv.com/2026/12/28/VIDEB851xMLbe2iSRtWFRIjn261228.shtml" target="_blank" rel="noopener noreferrer">央视网·新闻联播 <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-4" data-story="https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml"><div class="story-heading"><h2>2027年关税调整方案发布 936项商品实施进口暂定税率</h2><button type="button" class="story-play" data-audio-index="3" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p><span role="button" tabindex="0" class="term" data-definition="国务院设立的议事协调机构，负责审定关税政策、进出口关税税率调整方案等，其发布的年度关税调整方案通常自次年1月1日起实施。" aria-label="解释术语：国务院关税税则委员会">国务院关税税则委员会</span>发布<strong class="focus-fact">2027年</strong><span role="button" tabindex="0" class="term" data-definition="一国对进口或出口商品征收的税；可能影响商品价格和贸易流向。" aria-label="解释术语：关税">关税</span>调整方案，自<strong class="focus-fact">2027年</strong><strong class="focus-fact">1月</strong>1日起对部分商品进口关税税率和税目进行调整。对936项商品实施低于最惠国税率的<span role="button" tabindex="0" class="term" data-definition="在年度关税调整中，对特定商品在特定期限内适用的低于最惠国税率的进口税率，通常用于支持关键零部件、医疗产品和民生原料进口。" aria-label="解释术语：进口暂定税率">进口暂定税率</span>，降低燃料电池用气体扩散层等关键零部件、部分癌症和罕见病治疗药品及原料药、非奈利酮和人工晶状体等医疗产品、饲料用虾粉和柠檬油等生产原料的进口关税；对高速针刺机、液晶玻璃基板、硝酸钡等<strong class="focus-outcome">取消进口暂定税率</strong>，恢复最惠国税率。增列钠离子蓄电池、抹茶、一体式智能坐便器等<span role="button" tabindex="0" class="term" data-definition="中国海关税则中在协调制度子目之下进一步细分的税目，用于统计和监管特定商品。增列本国子目可便于行业监测和精准施策。" aria-label="解释术语：本国子目">本国子目</span>，调整后税则共包括本国子目8982项。</p></div><div class="deep-block"><h3>背景与影响</h3><p>方案同时继续对<strong class="focus-fact">25</strong>项自贸协定或优惠贸易安排项下原产于<strong class="focus-fact">35</strong>个国家和地区的部分进口货物实施协定税率，并继续给予<strong class="focus-fact">42</strong>个同中国建交的最不发达国家100%税目产品零关税待遇，对21个同中国建交的不属于最不发达国家的非洲国家实施税率为零的特惠税率。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml" target="_blank" rel="noopener noreferrer">中国新闻网·财经 <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-5" data-story="https://www.thepaper.cn/newsDetail_forward_34803657"><div class="story-heading"><h2>全国首批阿尔茨海默病皮下注射剂在沪临床应用</h2><button type="button" class="story-play" data-audio-index="4" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-fact">2026年</strong><strong class="focus-fact">12月</strong><strong class="focus-fact">28日</strong>，上海市精神卫生中心为5名<span role="button" tabindex="0" class="term" data-definition="一种需要长期干预和持续随访的神经退行性疾病，可导致认知障碍，严重时影响日常生活能力。" aria-label="解释术语：阿尔茨海默病">阿尔茨海默病</span>患者开展全国首批“<span role="button" tabindex="0" class="term" data-definition="用于治疗由阿尔茨海默病引起的轻度认知障碍或轻度阿尔茨海默病痴呆的皮下注射药物，2026年9月获国家药监局批准上市，采用预充式自动注射笔，每周一次500mg，由两支250mg自动注射笔依次完成。" aria-label="解释术语：仑卡奈单抗皮下注射剂">仑卡奈单抗皮下注射剂</span>”治疗。该剂型于2026年9月获国家药监局<strong class="focus-outcome">批准上市</strong>，用于治疗由阿尔茨海默病引起的轻度认知障碍或轻度阿尔茨海默病痴呆，是国内首个可实现居家给药的抗β淀粉样蛋白疾病修饰疗法。患者需先在医院完成前两次注射，经培训、操作能力评估和考核后，可由家属协助居家给药。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">阿尔茨海默病需要长期干预</strong>和持续随访，以往注射治疗需患者定期往返医院。新剂型采用预充式自动注射笔，每周一次<strong class="focus-fact">500</strong>mg，由两支<strong class="focus-fact">250</strong>mg自动注射笔依次完成，每支约<strong class="focus-fact">15</strong>秒，无需配液和建立静脉通路。上海市精神卫生中心表示，将完善认知障碍筛查、基因与影像评估、居家注射培训、定期随访的完整流程。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.thepaper.cn/newsDetail_forward_34803657" target="_blank" rel="noopener noreferrer">澎湃新闻 <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article></section><section class="category-panel" id="panel-1" aria-labelledby="tab-1" role="tabpanel"><article class="story" id="story-6" data-story="https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss"><div class="story-heading"><h2>尼日利亚西北部选举集会前遭枪击 至少21人死亡</h2><button type="button" class="story-play" data-audio-index="5" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/0aa19fd0181d61b966d8beb28c06358d1ae10626cb60e80328580157b379ca8e.webp" alt="泥土地面上并排摆放多具用浅蓝色布包裹的遗体，部分布面可见血迹；背景有简易棚屋与数名站立围观者。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">尼日利亚西北部扎姆法拉州</strong>一个村庄在周末遭武装分子袭击，造成至少<strong class="focus-fact">21人</strong>死亡。袭击发生在副总统<span role="button" tabindex="0" class="term" data-definition="尼日利亚副总统，与总统蒂努布搭档竞选连任。他在袭击次日于扎姆法拉州首府古绍举行竞选集会，承诺恢复安全。" aria-label="解释术语：谢蒂马">谢蒂马</span>在该州首府举行竞选集会的前一天。当地传统领袖和居民向法新社、美联社<strong class="focus-outcome">确认了死亡人数</strong>，称袭击者还绑架了约<strong class="focus-fact">50</strong>名妇女，后在安全部队追击下放弃。</p></div><div class="deep-block"><h3>背景与影响</h3><p>尼日利亚定于<strong class="focus-fact">1月</strong><strong class="focus-fact">16日</strong>举行总统和<span role="button" tabindex="0" class="term" data-definition="由民意代表组成、通常负责立法和监督政府的机构，权限因国家而异。" aria-label="解释术语：议会">议会</span>选举。分析人士指出，如果选民因安全担忧而不敢前往投票站，选举可信度<strong class="focus-outcome">可能面临挑战</strong>。尼日利亚西北部长期受以谋财为目的的武装团伙困扰，本月早些时候扎姆法拉州另一起袭击造成至少<strong class="focus-fact">25人</strong>死亡。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-7" data-story="https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"><div class="story-heading"><h2>普京就俄导弹侵入芬兰领空向芬兰总统致歉</h2><button type="button" class="story-play" data-audio-index="6" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">俄罗斯总统普京周一与芬兰</strong>总统斯图布通电话，承认一枚俄罗斯巡航导弹上周因“技术故障”侵入芬兰领空，并就此表示歉意。斯图布称普京主动致电，并称俄方道歉“相当罕见”。芬兰空军称于<strong class="focus-fact">12月</strong><strong class="focus-fact">23日</strong>在芬兰中部皮赫蒂普达斯附近的乡村上空击落了这枚Kh-<strong class="focus-fact">101</strong>巡航导弹。</p></div><div class="deep-block"><h3>背景与影响</h3><p>这是自<strong class="focus-fact">2022年</strong><strong class="focus-fact">2月</strong>俄罗斯全面入侵乌克兰以来，<span role="button" tabindex="0" class="term" data-definition="北大西洋公约组织（NATO），以集体防务为核心的跨大西洋政治与军事联盟。" aria-label="解释术语：北约">北约</span>成员国首次在其领土上空击落俄罗斯巡航导弹。芬兰于<strong class="focus-fact">2023年</strong>加入北约。斯图布表示，芬兰将继续调查此事，并要求俄罗斯提供完整说明并配合调查。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener noreferrer">DW <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-8" data-story="https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"><div class="story-heading"><h2>孟加拉国前总理哈西娜试图从印度返回 面临死刑判决</h2><button type="button" class="story-play" data-audio-index="7" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/a17e8e1f96da98787eb337ff09337cee2acc30534375d7b94bb876787ed01010.webp" alt="一位戴眼镜、穿绿色纱丽的老年女性被多名穿迷彩制服的安保人员及穿西装者簇拥，周围有媒体话筒和摄像设备。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p>被罢免的孟加拉国前总理<span role="button" tabindex="0" class="term" data-definition="孟加拉国前总理，被罢免后流亡印度。她在国内面临死刑判决，但仍试图从印度越境返回孟加拉国。" aria-label="解释术语：谢赫·哈西娜">谢赫·哈西娜</span>试图从印度越境返回孟加拉国，尽管她在国内面临死刑判决。半岛电视台的讨论节目探讨了她为何在面临死刑的情况下仍想回国，以及此事对孟加拉国和印度关系的影响。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">哈西娜被罢免后流亡印度</strong>。她试图返回孟加拉国的举动<strong class="focus-outcome">引发了对南亚外交与政治稳定的关注</strong>。分析人士讨论了孟加拉国和印度在此事上面临的困难。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-9" data-story="https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"><div class="story-heading"><h2>加沙战争死亡人数升至7.5万</h2><button type="button" class="story-play" data-audio-index="8" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">半岛电视台报道称</strong>，随着<span role="button" tabindex="0" class="term" data-definition="报道提及的巴勒斯坦死者，其死亡使加沙战争死亡人数统计升至7.5万。素材未提供其身份、年龄或死亡经过等更多信息。" aria-label="解释术语：安瓦尔·阿布·拉亚拉">安瓦尔·阿布·拉亚拉</span>死亡，自<strong class="focus-fact">2023年</strong><strong class="focus-fact">10月</strong>以来<span role="button" tabindex="0" class="term" data-definition="位于西亚地中海东岸的国家。" aria-label="解释术语：以色列">以色列</span>对<span role="button" tabindex="0" class="term" data-definition="位于地中海东岸的巴勒斯坦地区，长期处于以色列封锁与冲突之中。2023年10月以来该地区爆发大规模战争，造成严重人员伤亡和人道危机。" aria-label="解释术语：加沙">加沙</span>战争造成的巴勒斯坦人死亡人数升至<strong class="focus-fact">7.5万</strong>。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">报道将加沙战争称为“种族</strong>灭绝战争”，并称最新死亡使总死亡人数达到<strong class="focus-fact">7.5万</strong>。该数字反映冲突持续造成重大人员伤亡，但报道未提供更多伤亡统计细节或各方回应。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss" target="_blank" rel="noopener noreferrer">Al Jazeera <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article></section><section class="category-panel" id="panel-2" aria-labelledby="tab-2" role="tabpanel"><article class="story" id="story-10" data-story="https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/"><div class="story-heading"><h2>索尼因版权下架爆红AI生成《鬼灭之刃》同人电影</h2><button type="button" class="story-play" data-audio-index="9" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">索尼音乐娱乐日本下架一部</strong>在X上爆红的<strong class="focus-fact">103</strong>分钟AI生成《鬼灭之刃》同人电影，创作者称耗时约五天、花费约<strong class="focus-fact">2000美元</strong>额度制作。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">该片由X用户Ezjie制</strong>作，描绘《鬼灭之刃》漫画终章“日出倒计时”篇，原链接在YouTube和X被移除，但YouTube上仍有转载。索尼影业此前发行的《鬼灭之刃》剧场版全球票房超过<strong class="focus-fact">7.9亿</strong>美元。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/" target="_blank" rel="noopener noreferrer">Variety <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-11" data-story="https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/"><div class="story-heading"><h2>Netflix奥斯卡热门片《La Bola Negra》将加入Criterion Collection</h2><button type="button" class="story-play" data-audio-index="10" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">Netflix西班牙语电</strong>影《La Bola Negra》将加入<span role="button" tabindex="0" class="term" data-definition="美国电影发行品牌，每年精选艺术成就突出的经典与当代影片，以高规格修复和附加内容发行。" aria-label="解释术语：Criterion Collection">Criterion Collection</span>，并于<strong class="focus-fact">2027年</strong>发行蓝光及<strong class="focus-fact">4</strong>K版本。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">该片由Javier Am</strong>brossi和Javier Calvo执导，讲述三名同性恋男子跨越世代、由诗人Federico García Lorca连接的人生。影片在戛纳首映并获最佳导演奖，被西班牙选送角逐奥斯卡最佳国际影片，已进入五项奥斯卡短名单。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/" target="_blank" rel="noopener noreferrer">The Hollywood Reporter <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-12" data-story="https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376/"><div class="story-heading"><h2>实验拼贴电影人Craig Baldwin去世 享年74岁</h2><button type="button" class="story-play" data-audio-index="11" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/05607445d70d01dce2be2eab8ff040ca8e0f64b7a0c09ab9d62d1517663dfecc.webp" alt="一位戴眼镜、卷发灰白、留山羊胡的中老年男性，身穿深色外套与酒红色衬衫，背景为印有部分字母的白色展板。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376/" target="_blank" rel="noopener noreferrer">Variety</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">以拼贴和拾得影像闻名的实</strong>验电影人Craig Baldwin因喉癌在旧金山去世，享年<strong class="focus-fact">74</strong>岁。</p></div><div class="deep-block"><h3>背景与影响</h3><p>Baldwin自<strong class="focus-fact">1970年</strong>代起活跃于旧金山地下电影与艺术圈，代表作包括《Wild Gunman》《Sonic Outlaws》《Tribulation <strong class="focus-fact">99</strong>》等，并主持<span role="button" tabindex="0" class="term" data-definition="Baldwin在旧金山主持的周六夜间实验电影放映活动，位于ATA Gallery。" aria-label="解释术语：Other Cinema">Other Cinema</span>放映活动、创办Other Cinema Digital发行实验电影。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376/" target="_blank" rel="noopener noreferrer">Variety <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> · <a href="https://www.hollywoodreporter.com/movies/movie-news/craig-baldwin-dead-collage-filmmaker-found-footage-1236786546/" target="_blank" rel="noopener noreferrer">The Hollywood Reporter <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-13" data-story="https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/"><div class="story-heading"><h2>《Trailer Park Boys》演员丹尼尔·利尔福德去世</h2><button type="button" class="story-play" data-audio-index="12" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/1161817ae2e91a7ea245b018d41d9a83d831f7882e3570d4378cc128d9d13d5e.webp" alt="黑白照片中一名戴军帽、留小胡子的中年男子，背景为铁丝网与房屋，符合《Trailer Park Boys》演员丹尼尔·利尔福德的公开形象。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/" target="_blank" rel="noopener noreferrer">The Hollywood Reporter</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">加拿大伪纪录片式情景喜剧</strong>《<span role="button" tabindex="0" class="term" data-definition="加拿大伪纪录片式情景喜剧，2001年开播，讲述新斯科舍省拖车公园中三名小罪犯的故事。" aria-label="解释术语：Trailer Park Boys">Trailer Park Boys</span>》演员丹尼尔·利尔福德于<strong class="focus-fact">12月</strong><strong class="focus-fact">25日</strong>去世，该剧官方社交媒体<strong class="focus-outcome">确认了这一消息</strong>。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">利尔福德在剧中饰演Pri</strong>vate/Colonel <span role="button" tabindex="0" class="term" data-definition="Lillford在《Trailer Park Boys》中饰演的军事迷反派角色，被称为Private/Colonel。" aria-label="解释术语：Leslie Dancer">Leslie Dancer</span>，出演第九、十季，并在动画版和《Trailer Park Boys: Jail》中回归该角色。该剧今年曾为其抗癌募捐。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/" target="_blank" rel="noopener noreferrer">The Hollywood Reporter <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> · <a href="https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/" target="_blank" rel="noopener noreferrer">Deadline <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-14" data-story="https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/"><div class="story-heading"><h2>配音演员Eve Brenner去世 曾为《妙妙探》配音</h2><button type="button" class="story-play" data-audio-index="13" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/97f28f7373818b4d8209b565ca9760941df95043be7cdb4d475d56f202b74eba.webp" alt="一位白发老年女性正面肖像，身着绿色上衣，佩戴圆形耳环，背景为深色渐变。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/" target="_blank" rel="noopener noreferrer">Deadline</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p>美国演员<span role="button" tabindex="0" class="term" data-definition="美国演员，1925年生于纽约，2026年12月13日去世，享年101岁。她以1986年迪士尼动画电影《妙妙探》中鼠后的配音为人熟知，演艺生涯横跨电影、电视和舞台。" aria-label="解释术语：Eve Brenner">Eve Brenner</span>于<strong class="focus-fact">12月</strong><strong class="focus-fact">13日</strong>去世，享年<strong class="focus-fact">101</strong>岁。她曾为迪士尼1986年动画电影<span role="button" tabindex="0" class="term" data-definition="迪士尼1986年上映的动画电影，英文名The Great Mouse Detective。影片讲述老鼠侦探巴兹尔的故事，Eve Brenner在片中为鼠后配音。" aria-label="解释术语：《妙妙探》">《妙妙探》</span>中的鼠后配音，并出演《星际迷航：航海家号》《X档案》《Baskets》等多部影视作品。</p></div><div class="deep-block"><h3>背景与影响</h3><p><span role="button" tabindex="0" class="term" data-definition="位于美国洛杉矶的剧团，Eve Brenner于1980年代末加入，并参演《Counsellor-at-Law》《The Rivals》等多部舞台剧。该剧团在社交媒体确认了她的去世消息。" aria-label="解释术语：Interact Theatre Company">Interact Theatre Company</span>在社交媒体<strong class="focus-outcome">确认了Brenner去世的消息</strong>。她出生于<strong class="focus-fact">1925年</strong><strong class="focus-fact">9月</strong><strong class="focus-fact">24日</strong>，演艺生涯横跨电影、电视和舞台，1980年代末加入这家洛杉矶剧团，并参演多部舞台剧。除表演外，她还是一名持证言语病理学家、声音与方言教练，并能流利使用意第绪语。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/" target="_blank" rel="noopener noreferrer">Deadline <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> · <a href="https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/" target="_blank" rel="noopener noreferrer">Variety <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article></section><section class="category-panel" id="panel-3" aria-labelledby="tab-3" role="tabpanel"><article class="story" id="story-15" data-story="https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/"><div class="story-heading"><h2>三星发布1100Hz QD-OLED显示器 刷新率创纪录</h2><button type="button" class="story-play" data-audio-index="14" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/eafdef8fd11dfaf877355c47c23086c663019644f89fb5814887ad92042eff7d.webp" alt="画面中展示多台三星QD-OLED显示器，屏幕显示赛车动态画面，中央屏幕清晰标有&#x27;QD-OLED vified by Samsung Display&#x27;字样，右侧站立一名女性。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/" target="_blank" rel="noopener noreferrer">Engadget</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">三星显示</strong>宣布将在<span role="button" tabindex="0" class="term" data-definition="国际消费类电子产品展览会，每年1月在美国拉斯维加斯举办，是全球厂商发布电视、显示器、家电等消费电子新品的主要舞台。" aria-label="解释术语：CES">CES</span> <strong class="focus-fact">2027</strong>展示一款<strong class="focus-fact">27</strong>英寸<span role="button" tabindex="0" class="term" data-definition="量子点有机发光二极管显示技术，用蓝色OLED发光层配合量子点转换出红绿光，兼具OLED的自发光对比度与更广色域，常用于高端电视和电竞显示器。" aria-label="解释术语：QD-OLED">QD-OLED</span>显示器，刷新率最高达<strong class="focus-fact">1100</strong>Hz，为OLED面板首次实现这一水平。该模式会牺牲分辨率，另有600Hz高分辨率模式；同场还展出24.5英寸560Hz电竞面板及两款31.5英寸QD-OLED面板。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-fact">1100</strong>Hz刷新率意味着屏幕每秒可刷新<strong class="focus-fact">1100</strong>次，理论上可缩短响应时间，但需要顶级PC硬件才能输出相应帧率，普通用户难以分辨与<strong class="focus-fact">120</strong>Hz、240Hz的差异。三星未公布上市时间和价格，且CES展品不一定会量产。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/" target="_blank" rel="noopener noreferrer">Engadget <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-16" data-story="https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/"><div class="story-heading"><h2>Google Health切换后旧Fitbit仍可追踪步数睡眠心率</h2><button type="button" class="story-play" data-audio-index="15" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/b8e88e43f78bfdbe5960949165d10188bee6b73d66ee6168937f7126c4410fa9.webp" alt="一只手腕佩戴黑色Fitbit智能手环，屏幕显示日期08/25、时间08:09及步数1,575，界面为典型Fitbit表盘样式。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/" target="_blank" rel="noopener noreferrer">Engadget</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">Google要求Fitb</strong>it用户迁移至<span role="button" tabindex="0" class="term" data-definition="Google整合Fitbit后推出的健康管理应用，承接原Fitbit应用的数据记录、订阅服务和第三方接口，并加入基于Gemini的健康建议功能。" aria-label="解释术语：Google Health">Google Health</span>应用后，旧款设备仍可记录步数、睡眠、心率、血氧和估算卡路里等基础指标，但心律不齐提醒等<span role="button" tabindex="0" class="term" data-definition="Google Health应用中的健康监测提醒功能，可对心律不齐等状况发出通知，但需要具备相应传感器的新款Fitbit或Pixel Watch才能使用。" aria-label="解释术语：Health Guardian">Health Guardian</span>功能需较新机型。未迁移账户的历史数据已于<strong class="focus-fact">2026年</strong><strong class="focus-fact">7月</strong><strong class="focus-fact">15日</strong>起被删除，<span role="button" tabindex="0" class="term" data-definition="Fitbit向第三方开发者开放的数据接口，允许Strava、MyFitnessPal等应用读取运动健康数据；Google已于2026年10月底关闭该接口，改用Google Health API。" aria-label="解释术语：Fitbit API">Fitbit API</span>于10月底关闭，第三方应用需重新连接。</p></div><div class="deep-block"><h3>背景与影响</h3><p>Google自<strong class="focus-fact">2026年</strong><strong class="focus-fact">5月</strong><strong class="focus-fact">19日</strong>起强制Fitbit用户迁移至Google账号，7月15日开始删除未迁移数据。Fitbit Premium订阅已转入Google Health Premium，核心功能为基于Gemini的Google Health Coach。网页仪表盘和社交挑战等旧功能此前已下线。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/" target="_blank" rel="noopener noreferrer">Engadget <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-17" data-story="https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"><div class="story-heading"><h2>Hinge月活同比增长12% 调整AI与安全策略</h2><button type="button" class="story-play" data-audio-index="16" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">在约会应用行业收入下滑、</strong>Tinder和Bumble用户减少的背景下，<span role="button" tabindex="0" class="term" data-definition="Match Group旗下的约会应用，主打以个人资料问答促成认真交往，与Tinder同属一家母公司，近年通过免费版和较克制的AI使用实现用户增长。" aria-label="解释术语：Hinge">Hinge</span>月活跃用户同比增长<strong class="focus-fact">12%</strong>。CEO Jackie Jantos表示，Z世代对AI存在不信任，因此Hinge将AI主要用于推荐系统和安全功能，而非核心配对；公司还在印度加强截图拦截和新用户等待名单等安全措施，并坚持免费版优先。</p></div><div class="deep-block"><h3>背景与影响</h3><p><span role="button" tabindex="0" class="term" data-definition="美国上市公司，旗下拥有Tinder、Hinge等约会应用品牌，通过订阅和增值服务获取收入，其财报常被用来观察约会应用行业走势。" aria-label="解释术语：Match Group">Match Group</span>第三季度财报显示Hinge月活增长<strong class="focus-fact">12%</strong>，印度已成为其第三大市场。Match Group第二季度财报电话会上，CEO Spencer Rascoff称Hinge在近期进入的欧洲市场直接收入同比增长<strong class="focus-fact">86%</strong>，并新进入四个拉美国家。Jantos称免费产品是增长和收入的基础，付费订阅只提供额外价值。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/" target="_blank" rel="noopener noreferrer">TechCrunch <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-18" data-story="https://www.ithome.com/1/048/821.htm"><div class="story-heading"><h2>法国经济和财政部地籍系统遭入侵 地块和业主信息被盗</h2><button type="button" class="story-play" data-audio-index="17" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">法国经济和财政部披露</strong>，税务部门<span role="button" tabindex="0" class="term" data-definition="记录土地和房屋位置、面积、权属等信息的官方登记资料，法国地籍查询网站向公众开放，因此泄露的地块和业主信息可能被用于精准诈骗。" aria-label="解释术语：地籍">地籍</span>查询系统于<strong class="focus-fact">12月</strong><strong class="focus-fact">23日</strong>晚至<strong class="focus-fact">24日</strong>凌晨遭入侵，被盗数据涉及cadastre.gouv.fr用户账户以及地籍档案中的地块、房屋和业主信息，受影响人数未公布。公共财政总局已限制数据外泄并暂停地籍门户访问，提醒防范<span role="button" tabindex="0" class="term" data-definition="诈骗者冒充可信机构发送信息，诱导受害者点击链接或提供账号密码等敏感信息；掌握真实个人资料后骗局更易得逞。" aria-label="解释术语：网络钓鱼">网络钓鱼</span>和电话诈骗。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">这是法国税务部门今年第二</strong>次披露数据失窃。<strong class="focus-fact">8月</strong>的事件中，近<strong class="focus-fact">70万</strong>名个人及企业用户和约<strong class="focus-fact">20万</strong>个地籍档案账户受影响。12月10日，法国国家信息与自由委员会（<span role="button" tabindex="0" class="term" data-definition="法国国家信息与自由委员会，是法国负责个人数据保护的独立监管机构，可对违规机构发出整改令并处以罚款。" aria-label="解释术语：CNIL">CNIL</span>）以多项违规为由责令公共财政总局整改，并给出六个月期限。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.ithome.com/1/048/821.htm" target="_blank" rel="noopener noreferrer">AnyFeeder·IT之家 <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-19" data-story="https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"><div class="story-heading"><h2>语音输入硬件集中涌现 智能戒指、耳机与键盘成新形态</h2><button type="button" class="story-play" data-audio-index="18" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/2ad99b2956826b0dc6fe365b9390779d8b8b4b81b075f7be555fe8939e05f2a4.webp" alt="一枚银灰色金属智能戒指置于浅色纹理背景上，戒圈侧面有传感器开孔与扁平模块，符合新闻中提及的语音输入硬件形态之一。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/" target="_blank" rel="noopener noreferrer">TechCrunch</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">TechCrunch 盘</strong>点六款语音输入硬件，形态包括耳机、智能戒指、手持麦克风和桌面键盘，部分已发货，部分可预订、<strong class="focus-outcome">预计新年初交付</strong>。报道称，自<strong class="focus-fact">2025年</strong>下半年以来，随着更多人用语音与AI助手对话或回复邮件和消息，听写应用数量增加，一些用户开始转向专用听写硬件，以便在笔记本电脑或手机上轻声、私密地说话。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">报道列举的产品包括 Su</strong>btle Computing 的 <span role="button" tabindex="0" class="term" data-definition="Subtle Computing 推出的语音输入耳机，售价249美元，已在美国发货。用户可在 iPhone 或 Mac 上听写、记录语音笔记并与该公司的 AI 助手对话，还可切换设备、开启隐私模式，在处理后自动删除音频和转录文本。" aria-label="解释术语：Voicebuds">Voicebuds</span> 耳机（售价<strong class="focus-fact">249美元</strong>，已在美国发货）、<span role="button" tabindex="0" class="term" data-definition="Sandbar 推出的智能戒指，起价249美元，新订单预计1月在美国发货。可用于记录笔记、在手机或 Mac 的任何应用中听写、与 AI 代理或助手对话以及控制媒体。" aria-label="解释术语：Sandbar Stream">Sandbar Stream</span> 智能戒指（起价<strong class="focus-fact">249美元</strong>，新订单预计<strong class="focus-fact">1月</strong>在美国发货）、<span role="button" tabindex="0" class="term" data-definition="一款带内置屏幕、摇杆和扬声器的智能戒指，早鸟价399美元，之后涨至499美元，预计1月开始发货。除听写外，还可控制家居设备、发送消息、显示通知、叫 Uber，并在会议中关闭麦克风或摄像头。" aria-label="解释术语：Aina Ring">Aina Ring</span>（早鸟价399美元，预计1月开始发货）、<span role="button" tabindex="0" class="term" data-definition="由听写应用 Wispr Flow 联合创始人 Tanay Kothari 支持的智能戒指，售价289美元，使用 Wispr Flow 进行语音转文字。首批已售罄，下一批预计新年初发货，可记录语音笔记、听写和控制音乐。" aria-label="解释术语：Oasis">Oasis</span> 戒指（289美元，首批售罄，下一批预计新年初发货）、<span role="button" tabindex="0" class="term" data-definition="伦敦初创公司 Relay 推出的小型手持麦克风，含底座售价99美元，预计1月发货。配有两个麦克风，可拆卸头部可夹在衬衫领口实现免提使用，支持在设备间切换以及将听写与 AI 提示合并。" aria-label="解释术语：Relay Q">Relay Q</span> 手持麦克风（含底座99美元，预计1月发货）以及 <span role="button" tabindex="0" class="term" data-definition="一家 AI 生产力软件公司，推出了带可自定义按键和两个麦克风的桌面键盘，早鸟价119美元起，标价169美元。用户可将五个按键编程用于听写、向不同应用发送语音笔记或启动会议记录工具。" aria-label="解释术语：Genspark">Genspark</span> 桌面键盘（早鸟价119美元起）。报道称，这些设备的内置麦克风可捕捉轻声细语，部分产品还支持语音笔记、AI 助手对话、媒体控制或隐私模式。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/" target="_blank" rel="noopener noreferrer">TechCrunch <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article></section><section class="category-panel" id="panel-4" aria-labelledby="tab-4" role="tabpanel"><article class="story" id="story-20" data-story="https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/"><div class="story-heading"><h2>美国防部将潜在苹果内存供应商CXMT移出涉军企业清单</h2><button type="button" class="story-play" data-audio-index="19" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">美国国防部</strong>确认将中国内存制造商<span role="button" tabindex="0" class="term" data-definition="中国动态随机存取存储器（DRAM）制造商长鑫存储，是苹果潜在的内存芯片供应商之一。" aria-label="解释术语：CXMT">CXMT</span>从“中国军事企业”清单中移除。该决定依据<strong class="focus-fact">8月</strong><strong class="focus-fact">18日</strong>哥伦比亚特区联邦巡回上诉法院在禾赛科技诉国防部案中的裁决，属程序性调整，国防部称不排除未来以其他理由重新列入。此前苹果因内存短缺曾推动从CXMT和YMTC采购内存芯片。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">苹果技术上仍可从CXMT</strong>购买现成内存芯片，但若共享受控技术信息以开发定制芯片，需<strong class="focus-outcome">获得商务部出口许可</strong>。苹果<strong class="focus-fact">12月</strong><strong class="focus-fact">16日</strong>宣布与美光达成<strong class="focus-fact">85亿</strong>美元协议，为自研5G调制解调器开发并采购美国制造内存，预计2028年投产。分析认为，从CXMT采购仍可能面临政治阻力，且<span role="button" tabindex="0" class="term" data-definition="政府限制某些商品或技术向特定国家、地区或对象出口的措施。" aria-label="解释术语：出口管制">出口管制</span>和联邦采购限制未变。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/" target="_blank" rel="noopener noreferrer">9to5Mac <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a> · <a href="https://appleinsider.com/articles/26/12/28/potential-apple-ram-supplier-in-china-removed-from-us-ban-list?utm_source=rss" target="_blank" rel="noopener noreferrer">AppleInsider <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-21" data-story="https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/"><div class="story-heading"><h2>苹果在商业秘密诉讼中获部分文件提交令 须收窄检索词</h2><button type="button" class="story-play" data-audio-index="20" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/379c14da2e7303772c53c62f29bad622e216449b9cee2bcfe6c3d20b199af7ff.webp" alt="画面左侧紫色背景上为OpenAI的黑色标志，右侧橙色背景上为白色苹果标志，两者被撕纸效果分隔，呈现两家公司对立的视觉隐喻。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/" target="_blank" rel="noopener noreferrer">9to5Mac</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p>美国地区法官Edward J. Davila部分批准苹果要求<span role="button" tabindex="0" class="term" data-definition="OpenAI，人工智能研究与产品开发机构，开发ChatGPT等人工智能系统。" aria-label="解释术语：OpenAI">OpenAI</span>及前苹果高管<span role="button" tabindex="0" class="term" data-definition="前苹果高管，曾负责iPhone和Apple Watch产品设计，现领导OpenAI硬件业务，是苹果商业秘密诉讼的核心被告之一。" aria-label="解释术语：唐坦">唐坦</span>提交文件的动议，同时要求苹果收窄检索词。苹果须在<strong class="focus-fact">1月</strong><strong class="focus-fact">4日</strong>前提出更窄的检索词，被告须在同日前提交已同意检索词和文件名所覆盖的相关文件。</p></div><div class="deep-block"><h3>背景与影响</h3><p>苹果<strong class="focus-fact">7月</strong><strong class="focus-outcome">起诉OpenAI、两名前员工及Jony Ive的</strong><span role="button" tabindex="0" class="term" data-definition="由苹果联合创始人Jony Ive创立的硬件公司，与OpenAI合作，是苹果诉讼中的被告之一。" aria-label="解释术语：io Products">io Products</span>，指控其窃取商业秘密，包括在招聘面试中鼓励苹果员工分享机密信息。苹果称唐坦离职前将工作Mac复制到个人MacBook Air，并在io Products和OpenAI任职期间继续访问机密文件。OpenAI等被告否认指控，称员工因苹果安全与离职流程缺陷而无意保留工作文件。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/" target="_blank" rel="noopener noreferrer">9to5Mac <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-22" data-story="https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"><div class="story-heading"><h2>AirPods Pro 3固件目录异常致iPhone反复下载固件占用存储</h2><button type="button" class="story-play" data-audio-index="21" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/6998a5e3607e6ddd7411aec29e60cdc39baeb5f816a3693eef361f69da6d8242.webp" alt="白色AirPods Pro 3耳机及其充电仓悬浮于绿蓝渐变背景中，耳机从仓中弹出，清晰展示产品外观。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/" target="_blank" rel="noopener noreferrer">MacRumors</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p><strong class="focus-lead">苹果固件目录中AirPo</strong>ds Pro <strong class="focus-fact">3</strong>条目格式异常，<strong class="focus-outcome">导致iPhone误判有新固件可用</strong>，反复下载并解压已安装的<span role="button" tabindex="0" class="term" data-definition="AirPods Pro 3已安装的固件版本号，因目录条目异常被iPhone反复识别为待更新固件。" aria-label="解释术语：9B47固件">9B47固件</span>，每次约18MB，文件堆积占用存储。部分用户系统数据超过130GB。苹果尚未修复，用户可暂时在蓝牙设置中忽略该设备以阻止问题恶化。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">iPhone会定期清理这</strong>些文件，但清理在AirPods连接时暂停，且多数删除尝试失败。开发者测试显示，iOS <strong class="focus-fact">27.4</strong> beta <strong class="focus-fact">1</strong>上约<strong class="focus-fact">93%</strong>的删除尝试失败，37小时内新增468份、仅删除116份。并非所有AirPods Pro 3用户都受影响。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/" target="_blank" rel="noopener noreferrer">MacRumors <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-23" data-story="https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas/"><div class="story-heading"><h2>苹果299美元智能显示屏HomeView上市六周仍缺货</h2><button type="button" class="story-play" data-audio-index="22" disabled aria-label="播放本篇新闻">播放</button></div><figure><img src="news-images/133072ed552793ec7f5106691cc796f4e938a5c2ede904a6d58b220ed15b8100.webp" alt="四台不同颜色的HomeView智能显示屏并排展示，每台顶部均支撑着一台平板电脑，机身下半部为网状扬声器格栅。" loading="lazy" onerror="this.parentElement.hidden=true"><figcaption>图片来源：<a href="https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas/" target="_blank" rel="noopener noreferrer">9to5Mac</a></figcaption></figure><div class="standard-block"><h3>新闻速览</h3><p>苹果<strong class="focus-fact">299美元</strong>智能显示屏HomeView上市超过六周后，官网四种颜色仍显示<strong class="focus-fact">2月</strong>交付。截至<strong class="focus-fact">12月</strong>28日，269家受追踪门店中仅一家支持当日自提。亚马逊玫瑰粉色款同价，<strong class="focus-outcome">预计1月9日至14日送达</strong>，比苹果早约一个月。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-fact">12月</strong>初苹果对HomeView的交付预估为<strong class="focus-fact">8</strong>至<strong class="focus-fact">10</strong>周。<span role="button" tabindex="0" class="term" data-definition="追踪苹果零售店库存与自提可用性的第三方工具，报道用其数据说明HomeView缺货情况。" aria-label="解释术语：PickupChecker">PickupChecker</span>数据显示，12月6日以来28%的补货发生在当地时间中午至下午2点，自提可用时间中位数约34分钟。Best Buy四种颜色均显示售罄。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas/" target="_blank" rel="noopener noreferrer">9to5Mac <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article><article class="story" id="story-24" data-story="https://appleinsider.com/articles/26/12/28/iphone-duo-2-using-iphone-18-pro-cameras-more-certain-claims-leaker?utm_source=rss"><div class="story-heading"><h2>爆料者称iPhone Duo 2将采用iPhone 18 Pro相机</h2><button type="button" class="story-play" data-audio-index="23" disabled aria-label="播放本篇新闻">播放</button></div><div class="standard-block"><h3>新闻速览</h3><p>爆料者<span role="button" tabindex="0" class="term" data-definition="在微博发布苹果产品预测的爆料账号，过往预测记录参差，其说法常被科技媒体转引但缺乏官方证实。" aria-label="解释术语：Fixed Focus Digital">Fixed Focus Digital</span>在微博上重申，<span role="button" tabindex="0" class="term" data-definition="爆料中提到的苹果下一代iPhone Duo机型，目前尚无官方发布信息，相关规格均来自未经证实的传闻。" aria-label="解释术语：iPhone Duo 2">iPhone Duo 2</span>将采用iPhone <strong class="focus-fact">18</strong> Pro的相机及相机模组设计，并表示信心增强，但未提供新证据。</p></div><div class="deep-block"><h3>背景与影响</h3><p><strong class="focus-lead">该说法来自一名过往记录参</strong>差的爆料者，目前仍属传闻，尚无苹果官方信息或硬件细节佐证。</p></div><div class="story-bottom"><div class="source-links"><span>核对原始报道：</span><a href="https://appleinsider.com/articles/26/12/28/iphone-duo-2-using-iphone-18-pro-cameras-more-certain-claims-leaker?utm_source=rss" target="_blank" rel="noopener noreferrer">AppleInsider <svg class="ui-icon source-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><div class="story-actions"><button type="button" class="share-image">分享图片</button><button type="button" class="copy-story" aria-live="polite">复制文字</button></div></div></article></section></div><footer class="site-footer"><div class="footer-main"><span>THE DAILY NOISE · 新闻事实请以原始报道为准</span><button class="feedback-link" type="button">反馈与建议</button></div><div class="footer-signature"><span>EDITED &amp; BUILT BY <strong>AA</strong></span><span class="footer-version">VERSION 1.5.59</span></div><div class="footer-update">每日北京时间 08:00 更新（成功生成时）</div></footer></main><dialog id="feedback-dialog" class="feedback-dialog" aria-labelledby="feedback-title"><div class="feedback-inner"><div class="feedback-head"><h2 id="feedback-title">反馈与建议</h2><button type="button" class="feedback-close" aria-label="关闭反馈">×</button></div><p class="feedback-note" aria-live="polite">正在加载匿名反馈表单…</p><iframe class="feedback-frame" title="每日噪音读者反馈表单" data-embed-url="https://cotton-jaborosa-9cf.notion.site/ebd//42218f110a2981efa7b1ea2215d7e57b" referrerpolicy="strict-origin-when-cross-origin" hidden></iframe></div></dialog><dialog id="toc-dialog" class="toc-dialog" aria-labelledby="toc-title"><div class="toc-inner"><div class="toc-head"><h2 id="toc-title">跳转到文章</h2><button type="button" class="toc-close" aria-label="关闭目录">×</button></div><div class="toc-list"></div></div></dialog><dialog id="term-dialog" class="term-dialog" aria-labelledby="term-title"><div class="term-dialog-inner"><div class="term-dialog-head"><h2 id="term-title"></h2><button class="term-close" type="button" aria-label="关闭解释">×</button></div><p id="term-definition"></p><p class="term-hint">术语速解 · 点击外部或按 Esc 关闭</p></div></dialog><dialog id="share-card-dialog" class="share-card-dialog" aria-labelledby="share-card-title"><div class="share-card-inner"><div class="share-card-head"><h2 id="share-card-title">分享图片</h2><button type="button" class="term-close share-card-close" aria-label="关闭分享图片">×</button></div><p class="share-card-status" role="status"></p><img class="share-card-preview" alt="新闻分享卡片预览" hidden><div class="share-card-actions"><button type="button" class="audio-entry share-card-send" hidden>系统分享</button><a class="theme-toggle share-card-download" download hidden>保存图片</a></div></div></dialog><script defer src="share-card.js?v=dn3"></script><script>(function(){
+const root=document.body;
+const glossaryDialog=document.querySelector('#term-dialog');
+let lastTerm=null;
+document.addEventListener('click',e=>{const term=e.target.closest('.term');if(!term)return;lastTerm=term;document.querySelector('#term-title').textContent=term.textContent;document.querySelector('#term-definition').textContent=term.dataset.definition;glossaryDialog.showModal()});
+document.addEventListener('keydown',e=>{const term=e.target.closest?.('.term');if(term&&(e.key==='Enter'||e.key===' ')){e.preventDefault();term.click()}});
+document.querySelector('.term-close').addEventListener('click',()=>glossaryDialog.close());
+glossaryDialog.addEventListener('click',e=>{if(e.target===glossaryDialog)glossaryDialog.close()});
+glossaryDialog.addEventListener('close',()=>lastTerm?.focus());
+
+const themeButton=document.querySelector('.theme-toggle');
+let savedTheme='auto';try{savedTheme=localStorage.getItem('tdn-theme')||'auto'}catch(e){}
+const darkPreference=matchMedia('(prefers-color-scheme: dark)');
+function applyTheme(){const dark=savedTheme==='dark'||(savedTheme==='auto'&&darkPreference.matches);root.classList.toggle('theme-dark',dark);themeButton.innerHTML=(dark?`<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42\"/></svg>`:`<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5 8.5 8.5 0 1 0 20.5 14.3Z\"/></svg>`)+'<span class="theme-label">'+(dark?'日间':'午夜')+'</span>';themeButton.setAttribute('aria-label',dark?'切换到日间模式':'切换到午夜模式');themeButton.title=themeButton.getAttribute('aria-label');document.querySelector('meta[name="theme-color"]').content=dark?'#10141e':'#f5f7fb'}
+themeButton.addEventListener('click',()=>{savedTheme=root.classList.contains('theme-dark')?'light':'dark';try{localStorage.setItem('tdn-theme',savedTheme)}catch(e){}applyTheme()});
+darkPreference.addEventListener?.('change',()=>{if(savedTheme==='auto')applyTheme()});applyTheme();
+function sourceBadge(publisher){const name=publisher.toLowerCase();let wordmark;if(name.includes('bbc'))wordmark='<span class="source-wordmark bbc"><span>B</span><span>B</span><span>C</span></span>';else if(name.includes('guardian'))wordmark='<span class="source-wordmark guardian">The Guardian</span>';else if(name.includes('variety'))wordmark='<span class="source-wordmark variety">Variety</span>';else if(name.includes('ars technica'))wordmark='<span class="source-wordmark ars">ars technica</span>';else{const el=document.createElement('span');el.className='source-wordmark';el.textContent=publisher;return el.outerHTML}return wordmark}
+document.querySelectorAll('.story').forEach(story=>{const source=story.querySelector('.story-bottom .source-links a, .story-bottom a');if(!source)return;const publisher=source.textContent.replace(/^核对原始报道：/,'').trim();if(!publisher)return;const mark=document.createElement('div');mark.className='source-mark';mark.setAttribute('aria-label','新闻来源：'+publisher);mark.innerHTML='<span class="source-caption">来源</span>'+sourceBadge(publisher);story.querySelector('h2')?.insertAdjacentElement('afterend',mark)});
+/* A source badge is the primary link; do not repeat it below the article. */
+document.querySelectorAll('.story').forEach(story=>{
+ const links=[...story.querySelectorAll('.story-bottom .source-links a')];
+ const mark=story.querySelector('.source-mark');
+ const primary=links[0];
+ if(mark&&primary){
+   const a=document.createElement('a');a.href=primary.href;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','阅读原始报道：'+primary.textContent.trim());
+   while(mark.firstChild)a.append(mark.firstChild);
+   const arrow=document.createElementNS('http://www.w3.org/2000/svg','svg');arrow.setAttribute('class','ui-icon source-arrow');arrow.setAttribute('viewBox','0 0 24 24');arrow.setAttribute('aria-hidden','true');
+   const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d','M7 17 17 7M8 7h9v9');arrow.append(path);a.append(arrow);mark.append(a);
+   const playback=story.querySelector('.story-play');if(playback)mark.append(playback);
+ }
+ const group=story.querySelector('.story-bottom .source-links');
+ if(group){if(links.length>1){links[0].remove();group.classList.add('has-additional');const label=group.querySelector('span');if(label)label.textContent='其他参考报道：'}else group.remove()}
+
+});
+const feedbackDialog=document.querySelector('#feedback-dialog');document.querySelector('.feedback-link')?.addEventListener('click',()=>feedbackDialog.showModal());feedbackDialog.querySelector('.feedback-close').addEventListener('click',()=>feedbackDialog.close());feedbackDialog.addEventListener('click',e=>{if(e.target===feedbackDialog)feedbackDialog.close()});const feedbackFrame=feedbackDialog.querySelector('.feedback-frame');if(feedbackFrame?.dataset.embedUrl){document.querySelector('.feedback-link').addEventListener('click',()=>{if(!feedbackFrame.getAttribute('src'))feedbackFrame.src=feedbackFrame.dataset.embedUrl;feedbackFrame.hidden=false;feedbackFrame.addEventListener('load',()=>{feedbackDialog.querySelector('.feedback-note').hidden=true},{once:true})})}
+const rail=document.querySelector('.category-rail'),tabs=[...document.querySelectorAll('.category-nav button')];
+const panels=[...rail.querySelectorAll('.category-panel')];let currentPanel=0;
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+function syncHeight(){rail.style.height='auto';if(rail.scrollLeft)rail.scrollLeft=0}
+function goToPanel(index,smooth){
+  const i=Math.max(0,Math.min(panels.length-1,index));
+  currentPanel=i;
+  panels.forEach((panel,j)=>{panel.hidden=j!==i;panel.setAttribute('aria-hidden',String(j!==i));});
+  tabs.forEach((button,j)=>{button.setAttribute('aria-selected',String(j===i));button.tabIndex=j===i?0:-1;});
+  syncHeight();
+}
+goToPanel(0,false);
+tabs.forEach((button,i)=>{
+  button.addEventListener('click',()=>{
+    goToPanel(i,false);
+    const top=document.querySelector('.category-nav').getBoundingClientRect().top;
+    if(top<0)window.scrollTo({top:window.scrollY+top-12,behavior:reducedMotion.matches?'instant':'smooth'});
+  });
+  button.addEventListener('keydown',event=>{
+    if(event.key==='ArrowRight'||event.key==='ArrowLeft'){
+      event.preventDefault();
+      const next=(i+(event.key==='ArrowRight'?1:panels.length-1))%panels.length;
+      tabs[next].focus();goToPanel(next,false);
+    }
+  });
+});
+let touchStart=null;
+rail.addEventListener('touchstart',event=>{
+  if(event.touches.length!==1){touchStart=null;return}
+  const target=event.target;
+  if(target.closest('button,a,input,textarea,select,[role="dialog"],.term')){touchStart=null;return}
+  const t=event.touches[0];
+  touchStart={x:t.clientX,y:t.clientY};
+},{passive:true});
+rail.addEventListener('touchend',event=>{
+  if(!touchStart||event.changedTouches.length!==1)return;
+  const t=event.changedTouches[0],dx=t.clientX-touchStart.x,dy=t.clientY-touchStart.y;
+  touchStart=null;
+  if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(dy)*1.5){
+    goToPanel(currentPanel+(dx<0?1:-1),false);
+  }
+},{passive:true});
+rail.addEventListener('touchcancel',()=>{touchStart=null},{passive:true});
+
+const tocDialog=document.querySelector('#toc-dialog');const tocList=tocDialog.querySelector('.toc-list');const tocGroups=[...document.querySelectorAll('.category-panel')];const tocNames=['国内新闻','国际政治','娱乐文化','消费科技','Apple'];tocGroups.forEach((panel,categoryIndex)=>{const stories=[...panel.querySelectorAll('.story')];if(!stories.length)return;const group=document.createElement('section');group.className='toc-group';const heading=document.createElement('h3');heading.textContent=tocNames[categoryIndex];group.append(heading);stories.forEach(story=>{const button=document.createElement('button');button.type='button';button.className='toc-item';button.textContent=story.querySelector('h2')?.textContent||'新闻';button.addEventListener('click',()=>{pendingTocJump={category:categoryIndex,story};closeToc()});group.append(button)});tocList.append(group)});let tocLockedY=0,pendingTocJump=null;function openToc(){tocLockedY=window.scrollY;document.body.style.position='fixed';document.body.style.top=-tocLockedY+'px';document.body.style.left='0';document.body.style.right='0';document.body.style.width='100%';tocDialog.showModal()}function closeToc(){tocDialog.close()}tocDialog.addEventListener('close',()=>{document.body.style.position='';document.body.style.top='';document.body.style.left='';document.body.style.right='';document.body.style.width='';window.scrollTo(0,tocLockedY);if(pendingTocJump){const jump=pendingTocJump;pendingTocJump=null;requestAnimationFrame(()=>{goToPanel(jump.category,false);requestAnimationFrame(()=>requestAnimationFrame(()=>jump.story.scrollIntoView({behavior:reducedMotion.matches?'instant':'smooth',block:'start'})))})}});document.querySelector('.toc-open').addEventListener('click',openToc);tocDialog.querySelector('.toc-close').addEventListener('click',closeToc);tocDialog.addEventListener('click',e=>{if(e.target===tocDialog)closeToc()});
+const resizeObserver=new ResizeObserver(()=>syncHeight());panels.forEach(p=>resizeObserver.observe(p));
+window.addEventListener('load',()=>{goToPanel(currentPanel,false)});
+syncHeight();
+addEventListener('resize',syncHeight);
+
+const podcastToggle=document.getElementById('podcast-toggle');
+const podcastPanel=document.getElementById('home-podcast');
+const podcastAudio=document.getElementById('home-podcast-audio');
+const podcastStatus=document.getElementById('home-podcast-status');
+const storyButtons=[...document.querySelectorAll('.story-play')];
+let podcastData=null;
+let activeIndex=null;
+function setPodcastSource(url,label,index){
+ if(!url)return;
+ if(activeIndex!==index||!podcastAudio.getAttribute('src')||podcastAudio.getAttribute('src')!=='./'+url){
+  podcastAudio.pause();
+  podcastAudio.src='./'+url;
+  podcastAudio.load();
+ }
+ activeIndex=index;
+ podcastPanel.hidden=false;
+ podcastToggle.setAttribute('aria-expanded','true');
+ podcastStatus.textContent=label;
+ storyButtons.forEach(button=>{
+  const current=Number(button.dataset.audioIndex)===index;
+  button.textContent=current?'暂停':'播放';
+  button.setAttribute('aria-pressed',String(current));
+ });
+}
+function playStory(index){
+ if(!podcastData||!podcastData.article_audio)return;
+ const url=podcastData.article_audio[String(index)];
+ if(!url)return;
+ const story=document.getElementById('story-'+(index+1));
+ const title=story?.querySelector('h2')?.textContent||'本篇新闻';
+ if(activeIndex===index&&!podcastAudio.paused){podcastAudio.pause();return}
+ setPodcastSource(url,'正在播放：'+title,index);
+ podcastAudio.play().catch(()=>{podcastStatus.textContent='请点击播放器中的播放按钮开始收听'});
+}
+podcastToggle.addEventListener('click',()=>{
+ if(!podcastData||podcastData.status!=='audio_ready'){podcastPanel.hidden=false;podcastStatus.textContent='本期音频暂不可用';return}
+ if(activeIndex!==-1){
+  setPodcastSource(podcastData.audio_url,'本期全部新闻 · '+podcastData.date,-1);
+ }
+ if(!podcastAudio.paused){podcastAudio.pause();return}
+ podcastAudio.play().catch(()=>{podcastStatus.textContent='请点击播放器中的播放按钮开始收听'});
+});
+storyButtons.forEach(button=>button.addEventListener('click',()=>playStory(Number(button.dataset.audioIndex))));
+podcastAudio.addEventListener('pause',()=>{storyButtons.forEach(b=>{b.textContent='播放';b.setAttribute('aria-pressed','false')})});
+podcastAudio.addEventListener('ended',()=>{podcastStatus.textContent='播放完毕';storyButtons.forEach(b=>b.textContent='播放')});
+(async()=>{
+ try{
+  const response=await fetch('./podcast/edition-2026-12-29.json',{cache:'no-store'});
+  if(!response.ok)throw Error('节目资料暂不可用');
+  const data=await response.json();
+  if(data.date!==document.querySelector('.masthead-date').textContent.trim().replaceAll('.','-')||data.status!=='audio_ready'||!/^podcast\/[a-f0-9]{16}\.mp3$/.test(data.audio_url||''))throw Error('完整节目尚未生成');
+  podcastData=data;
+  podcastToggle.textContent='▶ 播放全部';
+  podcastStatus.textContent=data.date+' · 全部新闻可收听';
+  storyButtons.forEach(button=>{
+   const available=!!data.article_audio?.[button.dataset.audioIndex];
+   button.disabled=!available;
+   const note=button.parentElement.querySelector('.story-audio-note');if(note)note.textContent=available?'点击收听这篇新闻':'本篇音频尚未生成';
+  });
+ }catch(error){
+  podcastStatus.textContent='播客暂不可用：'+error.message;
+  storyButtons.forEach(button=>{button.disabled=true;const note=button.parentElement.querySelector('.story-audio-note');if(note)note.textContent='本篇音频尚未生成';});
+ }
+})();
+})();</script></body></html>
