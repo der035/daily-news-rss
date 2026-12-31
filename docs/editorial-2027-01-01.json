@@ -1,0 +1,1701 @@
+{
+  "date": "2027-01-01",
+  "sections": [
+    {
+      "category": "国内新闻",
+      "candidates": [
+        {
+          "source_id": "S1",
+          "title": "中国强调落实就业优先战略 扩大新就业群体社保覆盖面",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20270101-10232490"
+        },
+        {
+          "source_id": "S2",
+          "title": "博物馆也这么“卷”！72个跨年特展抢客，快来长三角享受文化盛宴",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758292.shtml"
+        },
+        {
+          "source_id": "S3",
+          "title": "前瞻2027：党的二十一大召开 人民军队迎建军百年",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758278.shtml"
+        },
+        {
+          "source_id": "S4",
+          "title": "法治日报2027新年献词：循法治之光，赴山河新程",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34830338"
+        },
+        {
+          "source_id": "S5",
+          "title": "国产商用飞机C909和C919载客超5000万人次",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml"
+        },
+        {
+          "source_id": "S6",
+          "title": "[视频]国家主席习近平发表二〇二七年新年贺词",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/31/VIDECF6UkQmLb7DsKbKfkPvF261231.shtml"
+        },
+        {
+          "source_id": "S7",
+          "title": "2026年A股：从暴涨到暴跌、从科技转向红利",
+          "publisher": "财新",
+          "url": "https://finance.caixin.com/2026-12-31/102521251.html"
+        },
+        {
+          "source_id": "S8",
+          "title": "韩咏红：广州医生谭秦东之死",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20270101-10231683"
+        },
+        {
+          "source_id": "S9",
+          "title": "2027年的第一篇推文，写给你",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758288.shtml"
+        },
+        {
+          "source_id": "S10",
+          "title": "（近观中国）习近平新年贺词里的中国科技创新“长跑”",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml"
+        },
+        {
+          "source_id": "S11",
+          "title": "历史上的今天｜1979年1月1日，中美两国建立外交关系",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34826340"
+        },
+        {
+          "source_id": "S12",
+          "title": "北京海淀与海南儋州签署合作备忘录 推进价格认定跨区域业务合作",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758241.shtml"
+        },
+        {
+          "source_id": "S13",
+          "title": "[视频]全国政协举行新年茶话会 习近平发表重要讲话",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/31/VIDEiloOCDUQOMdsyxR52hoX261231.shtml"
+        },
+        {
+          "source_id": "S14",
+          "title": "大西洋观察｜中英关系的底色与成色：写在两国大使级外交关系55周年之际",
+          "publisher": "财新",
+          "url": "https://international.caixin.com/2026-12-31/102521246.html"
+        },
+        {
+          "source_id": "S15",
+          "title": "习近平2027年新年贺词聚焦AI发展 谈中俄美会晤与解放军建军百年",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261231-10231843"
+        },
+        {
+          "source_id": "S16",
+          "title": "2027，幸会~",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758287.shtml"
+        },
+        {
+          "source_id": "S17",
+          "title": "国家知识产权局印发《知识产权代理业务互联网营销行为规范指引》",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758272.shtml"
+        },
+        {
+          "source_id": "S18",
+          "title": "解放军报元旦社论：奋力实现建军一百年奋斗目标，开创国防和军队现代化新局面",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34830336"
+        },
+        {
+          "source_id": "S19",
+          "title": "从秀场到工厂 山东机器人加速“打卡上班”",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml"
+        },
+        {
+          "source_id": "S20",
+          "title": "[视频]新年戏曲晚会在京举行",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/31/VIDEjwBVoKDjdLuHFhzF0SQ5261231.shtml"
+        },
+        {
+          "source_id": "S21",
+          "title": "中石油西南油气田原执行董事何骁被查",
+          "publisher": "财新",
+          "url": "https://www.caixin.com/2026-12-31/102521242.html"
+        },
+        {
+          "source_id": "S22",
+          "title": "韩国女子游台命丧高雄旅馆 男友一审无罪后改判监禁",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261231-10231305"
+        },
+        {
+          "source_id": "S23",
+          "title": "2027，来签到！",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758283.shtml"
+        },
+        {
+          "source_id": "S24",
+          "title": "受权发布丨全国人民代表大会常务委员会任免名单",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758271.shtml"
+        },
+        {
+          "source_id": "S25",
+          "title": "经济日报元旦献词：向着光荣梦想风雨兼程",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34830337"
+        },
+        {
+          "source_id": "S26",
+          "title": "铂智家族·2026年度用车报告",
+          "publisher": "中国新闻网·财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758134.shtml"
+        },
+        {
+          "source_id": "S27",
+          "title": "[视频]习近平致信祝贺中国国际电视台开播10周年强调 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象",
+          "publisher": "央视网·新闻联播",
+          "url": "https://tv.cctv.com/2026/12/31/VIDENF24Z6NVAPerMBvipIio261231.shtml"
+        },
+        {
+          "source_id": "S28",
+          "title": "境外债重组刚满一年 碧桂园再度停止偿债",
+          "publisher": "财新",
+          "url": "https://www.caixin.com/2026-12-31/102521235.html"
+        },
+        {
+          "source_id": "S29",
+          "title": "巴特尔任中国自然资源部部长 两解放军将领被免人大职务",
+          "publisher": "联合早报·中国",
+          "url": "https://www.zaobao.com.sg/news/china/story20261231-10231820"
+        },
+        {
+          "source_id": "S30",
+          "title": "赶大集、观花灯、赏冰雪……新年氛围浓 文旅“热气腾腾”尽显澎湃活力",
+          "publisher": "中国新闻网·社会",
+          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758281.shtml"
+        },
+        {
+          "source_id": "S31",
+          "title": "受权发布丨全国人民代表大会常务委员会免职名单",
+          "publisher": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758270.shtml"
+        },
+        {
+          "source_id": "S32",
+          "title": "前瞻2027：党的二十一大召开，人民军队迎建军百年",
+          "publisher": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34830331"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S6",
+            "S15",
+            "S10"
+          ],
+          "reason": "国家主席习近平发表2027年新年贺词，总结“十五五”开局并重点阐述人工智能发展，属最高层级时政动向，公共影响最大。"
+        },
+        {
+          "source_ids": [
+            "S13"
+          ],
+          "reason": "全国政协新年茶话会举行，习近平发表重要讲话，是年末年初重要政治活动，具有全国性影响。"
+        },
+        {
+          "source_ids": [
+            "S1"
+          ],
+          "reason": "国务院常务会议部署就业优先战略、推进新就业群体参加社会保险，直接关系数千万劳动者权益，属重大民生政策新进展。"
+        },
+        {
+          "source_ids": [
+            "S29",
+            "S24",
+            "S31"
+          ],
+          "reason": "全国人大常委会决定任命自然资源部部长、免去解放军将领人大职务，并通过金融法等多部法律，属重要人事与立法动向。"
+        },
+        {
+          "source_ids": [
+            "S28"
+          ],
+          "reason": "碧桂园境外债重组满一年后再度停止偿债，涉及数亿美元本息，是房地产风险处置的关键新进展，财经影响显著。"
+        },
+        {
+          "source_ids": [
+            "S21"
+          ],
+          "reason": "中石油西南油气田原执行董事何骁被查，系该企业第三位落马高层，属能源领域反腐重要动向。"
+        },
+        {
+          "source_ids": [
+            "S5"
+          ],
+          "reason": "C919累计承运旅客破千万、首次执飞国际航线，C909商业运营十周年，国产商用飞机累计载客超5000万人次，是国产大飞机产业化里程碑。"
+        },
+        {
+          "source_ids": [
+            "S19"
+          ],
+          "reason": "山东机器人从“炫技”转向工厂真实岗位作业，反映人工智能与制造业融合的产业新进展，具全国示范意义。"
+        },
+        {
+          "source_ids": [
+            "S17"
+          ],
+          "reason": "国家知识产权局印发知识产权代理互联网营销行为规范指引，规范平台营销与代理资质，属行业监管新政策。"
+        },
+        {
+          "source_ids": [
+            "S27"
+          ],
+          "reason": "习近平致信祝贺CGTN开播10周年，强调国际传播能力建设，属官方重要外宣部署。"
+        },
+        {
+          "source_ids": [
+            "S3",
+            "S32"
+          ],
+          "reason": "前瞻2027年党的二十一大召开、建军百年、金砖主席国及嫦娥七号等重大节点，属年度重大议程预告，两组转载合并为一组。"
+        },
+        {
+          "source_ids": [
+            "S18"
+          ],
+          "reason": "解放军报元旦社论聚焦建军一百年奋斗目标，是国防军队建设年度方向性表态。"
+        },
+        {
+          "source_ids": [
+            "S7"
+          ],
+          "reason": "2026年A股全年收官，主要指数普跌、逾八成个股收跌，属年度财经重大回顾。"
+        },
+        {
+          "source_ids": [
+            "S8"
+          ],
+          "reason": "“鸿茅药酒事件”当事人谭秦东去世引发舆论关注，涉及跨省抓捕与言论监督的公共议题。"
+        },
+        {
+          "source_ids": [
+            "S12"
+          ],
+          "reason": "北京海淀与海南儋州建立价格认定跨区域合作机制，服务自贸港封关与跨境新场景，属地方制度创新。"
+        },
+        {
+          "source_ids": [
+            "S2"
+          ],
+          "reason": "长三角72个跨年特展带动文商旅消费，反映节庆文化消费新动向，具区域经济与民生关联。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S4",
+          "reason": "新年献词属评论性文本，非独立新闻事件。"
+        },
+        {
+          "source_id": "S9",
+          "reason": "节日问候推文，无实质新闻信息。"
+        },
+        {
+          "source_id": "S11",
+          "reason": "历史回顾，非当期新进展。"
+        },
+        {
+          "source_id": "S14",
+          "reason": "中英关系评论分析，非当期外交事件。"
+        },
+        {
+          "source_id": "S16",
+          "reason": "节日问候推文，无实质新闻信息。"
+        },
+        {
+          "source_id": "S20",
+          "reason": "新年戏曲晚会属常规文化活动，行业影响有限。"
+        },
+        {
+          "source_id": "S22",
+          "reason": "台湾地区司法个案，与国内新闻栏目关联弱。"
+        },
+        {
+          "source_id": "S23",
+          "reason": "节日互动推文，无实质新闻信息。"
+        },
+        {
+          "source_id": "S25",
+          "reason": "元旦献词属评论性文本，非独立新闻事件。"
+        },
+        {
+          "source_id": "S26",
+          "reason": "商业推广内容，非新闻事件。"
+        },
+        {
+          "source_id": "S30",
+          "reason": "节日文旅氛围报道，信息量有限，重要性低于入选选题。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "习近平发表2027年新年贺词 聚焦AI与“十五五”开局",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://tv.cctv.com/2026/12/31/VIDECF6UkQmLb7DsKbKfkPvF261231.shtml",
+              "publisher": "央视网·新闻联播"
+            },
+            {
+              "url": "https://www.zaobao.com.sg/news/china/story20261231-10231843",
+              "publisher": "联合早报·中国"
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml",
+              "publisher": "中国新闻网·时政"
+            }
+          ]
+        },
+        {
+          "title": "全国政协举行新年茶话会 习近平发表重要讲话",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://tv.cctv.com/2026/12/31/VIDEiloOCDUQOMdsyxR52hoX261231.shtml",
+              "publisher": "央视网·新闻联播"
+            }
+          ]
+        },
+        {
+          "title": "国常会部署就业优先 推进新就业群体参加社保",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://www.zaobao.com.sg/news/china/story20270101-10232490",
+              "publisher": "联合早报·中国"
+            }
+          ]
+        },
+        {
+          "title": "全国人大常委会任命自然资源部部长 通过金融法等多部法律",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://www.zaobao.com.sg/news/china/story20261231-10231820",
+              "publisher": "联合早报·中国"
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758271.shtml",
+              "publisher": "中国新闻网·时政"
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758270.shtml",
+              "publisher": "中国新闻网·时政"
+            }
+          ]
+        },
+        {
+          "title": "碧桂园境外债重组满一年再度停止偿债",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.caixin.com/2026-12-31/102521235.html",
+              "publisher": "财新"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "国际政治",
+      "candidates": [
+        {
+          "source_id": "S33",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S34",
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "publisher": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        },
+        {
+          "source_id": "S35",
+          "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
+        },
+        {
+          "source_id": "S36",
+          "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+        },
+        {
+          "source_id": "S37",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S38",
+          "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+        },
+        {
+          "source_id": "S39",
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S40",
+          "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S41",
+          "title": "Lula excludes former environment minister from new cabinet",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss"
+        },
+        {
+          "source_id": "S42",
+          "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+        },
+        {
+          "source_id": "S43",
+          "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss"
+        },
+        {
+          "source_id": "S44",
+          "title": "Gurez avalanche in Kashmir region reported days after it struck",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss"
+        },
+        {
+          "source_id": "S45",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "publisher": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+        },
+        {
+          "source_id": "S46",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_id": "S47",
+          "title": "Cities across the world are welcoming 2027",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss"
+        },
+        {
+          "source_id": "S48",
+          "title": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana"
+        },
+        {
+          "source_id": "S49",
+          "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss"
+        },
+        {
+          "source_id": "S50",
+          "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss"
+        },
+        {
+          "source_id": "S51",
+          "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss"
+        },
+        {
+          "source_id": "S52",
+          "title": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech"
+        },
+        {
+          "source_id": "S53",
+          "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+          "publisher": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+        },
+        {
+          "source_id": "S54",
+          "title": "India's space start-ups struggle to lift off commercially",
+          "publisher": "DW",
+          "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "source_id": "S55",
+          "title": "France takes down ID and passport website as a precaution after hacks",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach"
+        },
+        {
+          "source_id": "S56",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "publisher": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S33",
+            "S34"
+          ],
+          "reason": "美国将加拿大汽车及零部件关税由25%上调至35%，直接冲击北美汽车供应链并加剧美加贸易战，属重大政府政策与地区经济事件。"
+        },
+        {
+          "source_ids": [
+            "S36",
+            "S46"
+          ],
+          "reason": "俄乌在新年停火首日交换数百名战俘，是战争以来最大规模交换的延续，停火执行与违约指控均具重大地区影响。"
+        },
+        {
+          "source_ids": [
+            "S37",
+            "S45",
+            "S48"
+          ],
+          "reason": "美国对古巴军事打击后，美方撤离滞留公民、古巴部署防空并呼吁对话，构成美古关系重大升级，外交与安全影响显著。"
+        },
+        {
+          "source_ids": [
+            "S40",
+            "S42"
+          ],
+          "reason": "巴基斯坦俾路支省与开伯尔-普什图省发生针对军方的袭击，造成数十名士兵与武装分子死亡，属重大地区安全事件。"
+        },
+        {
+          "source_ids": [
+            "S50",
+            "S53"
+          ],
+          "reason": "古巴在美国空袭后拘押反对派领袖并转为软禁，反映政治压制动向，具人权与外交影响。"
+        },
+        {
+          "source_ids": [
+            "S51"
+          ],
+          "reason": "联合国人权办公室年度评估指以色列对巴勒斯坦人的侵害与西岸吞并持续，属重大国际人权与地区政治议题。"
+        },
+        {
+          "source_ids": [
+            "S35"
+          ],
+          "reason": "特朗普任命环保署长兼任代理驻联合国大使，涉及美国外交人事与多边机构政策走向。"
+        },
+        {
+          "source_ids": [
+            "S41"
+          ],
+          "reason": "卢拉新内阁排除前环境部长席尔瓦，影响巴西亚马逊政策与气候外交方向。"
+        },
+        {
+          "source_ids": [
+            "S43"
+          ],
+          "reason": "哥伦比亚总统警告反政府武装无人机袭击升级，涉及国内安全与和平进程。"
+        },
+        {
+          "source_ids": [
+            "S55"
+          ],
+          "reason": "法国身份证与护照网站因数据泄露下线，涉及政府网络安全与公民个人信息保护。"
+        },
+        {
+          "source_ids": [
+            "S56",
+            "S44"
+          ],
+          "reason": "印控克什米尔古雷兹谷雪崩致至少31人死亡、25人失踪，属重大自然灾害与救援事件。"
+        },
+        {
+          "source_ids": [
+            "S52"
+          ],
+          "reason": "马克龙发表十年总统任内最后一次新年讲话，涉及法国政治周期与领导层更替。"
+        },
+        {
+          "source_ids": [
+            "S38"
+          ],
+          "reason": "联合国谴责苏丹酒店无人机袭击致半岛电视台摄像师死亡，涉及冲突中记者安全。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S39",
+          "reason": "仅为哈瓦那街头氛围的现场报道，无独立新进展，已被美古冲突事件覆盖。"
+        },
+        {
+          "source_id": "S47",
+          "reason": "全球跨年庆祝属常规节庆报道，缺乏政策或重大事件影响。"
+        },
+        {
+          "source_id": "S49",
+          "reason": "泰国寺庙新年仪式属文化趣闻，无行业或政策影响。"
+        },
+        {
+          "source_id": "S54",
+          "reason": "印度太空初创企业商业化困境属产业分析，非本栏目优先的外交或政府政策事件。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "美国将加拿大汽车及零部件关税上调至35%",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+              "publisher": "The Guardian World"
+            }
+          ]
+        },
+        {
+          "title": "哥伦比亚总统警告反政府武装无人机袭击升级",
+          "rank": 9,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "印控克什米尔古雷兹谷雪崩致至少31人死亡",
+          "rank": 11,
+          "sources": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+              "publisher": "BBC World"
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        },
+        {
+          "title": "联合国谴责苏丹酒店无人机袭击致记者死亡",
+          "rank": 13,
+          "sources": [
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+              "publisher": "Al Jazeera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "娱乐文化",
+      "candidates": [
+        {
+          "source_id": "S57",
+          "title": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/"
+        },
+        {
+          "source_id": "S58",
+          "title": "The Best Horror Movies of 2026",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/lists/the-best-horror-movies-2026/"
+        },
+        {
+          "source_id": "S59",
+          "title": "How To Watch Saturday’s Delayed Rose Parade On TV & Streaming",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/how-to-watch-2027-rose-parade-tv-streaming-1237261012/"
+        },
+        {
+          "source_id": "S60",
+          "title": "Parke Rings in 2027 by Relaunching Classics: Shop OG Varsity Mockneck, Vintage Denim and More",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/lifestyle/shopping/parke-january-2027-fotm-core-mockneck-restock-discount-code-1236787880/"
+        },
+        {
+          "source_id": "S61",
+          "title": "Media Stocks Winners & Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/media-stocks-2026-winners-losers-1237254329/"
+        },
+        {
+          "source_id": "S62",
+          "title": "Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214/"
+        },
+        {
+          "source_id": "S63",
+          "title": "Netflix Stock Fell 33 Percent This Year as It Looks to Regain Momentum",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-spending-blitz-boost-stagnant-share-1236788004/"
+        },
+        {
+          "source_id": "S64",
+          "title": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/"
+        },
+        {
+          "source_id": "S65",
+          "title": "Lana Del Rey Announces Double Album Release in April",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/music/music-news/lana-del-rey-double-album-release-april-stove-youve-got-friend-1236788041/"
+        },
+        {
+          "source_id": "S66",
+          "title": "How to Watch New Year’s Eve Times Square Ball Drop Live Online for Free",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/tv/news/watch-new-years-eve-ball-drop-live-online-1236985519/"
+        },
+        {
+          "source_id": "S67",
+          "title": "Disney’s Iger Era Truly Ends: Ex-CEO Quotes Paul McCartney Amid “Gratitude”-Filled Board Exit",
+          "publisher": "Deadline",
+          "url": "https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/"
+        },
+        {
+          "source_id": "S68",
+          "title": "Stuart Pollok, Producer on ‘One of the Hollywood Ten’ and ‘A Quiet Passion,’ Dies at 63",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/stuart-pollok-dead-quiet-passion-hollywood-ten-1236788026/"
+        },
+        {
+          "source_id": "S69",
+          "title": "Where to Stream NBC’s New Year’s Eve Specials Online: ‘NBC100: The Countdown’ and ‘A Toast to 2026!’",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/stream-nbc-new-years-eve-specials-free-toast-to-2026-nbc100-1236787606/"
+        },
+        {
+          "source_id": "S70",
+          "title": "Anderson Cooper and Andy Cohen’s New Year’s Eve Special: How to Watch the CNN Countdown Live Online",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/shopping/news/andy-cohen-anderson-cooper-new-years-special-stream-live-1236987191/"
+        },
+        {
+          "source_id": "S71",
+          "title": "The Year of Pangram and the Researcher Who Made It So",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/news/general-news/pangram-ai-tool-race-tuhin-chakrabarty-roxane-gay-1236787991/"
+        },
+        {
+          "source_id": "S72",
+          "title": "New Year’s Eve Streaming Guide: Where to Watch Tonight’s Best Specials and Countdowns Live Online",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/shopping/news/new-years-eve-specials-2027-how-to-stream-live-online-1236987177/"
+        },
+        {
+          "source_id": "S73",
+          "title": "What to Watch on Disney+ in January 2027",
+          "publisher": "Variety",
+          "url": "https://variety.com/feature/whats-on-disney-plus-new-shows-movies-1203517920/"
+        },
+        {
+          "source_id": "S74",
+          "title": "How to Watch the Times Square New Year’s Eve Celebration and 2027 Ball Drop Live",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-times-square-ball-drop-new-years-eve-2027-1236787792/"
+        },
+        {
+          "source_id": "S75",
+          "title": "‘Pendulum’ Director Mark Heyman Turned His New Age Cult Upbringing Into Psychological Horror",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/pendulum-mark-heyman-horror-movie-1236787434/"
+        },
+        {
+          "source_id": "S76",
+          "title": "Palm Springs Film Awards: Emily Blunt to Present ‘The Odyssey’ Ensemble Performance Award to Elliot Page, Jon Bernthal and More (EXCLUSIVE)",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060/"
+        },
+        {
+          "source_id": "S77",
+          "title": "How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ 2027 Online",
+          "publisher": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-live-nashvilles-big-bash-2027-cbs-free-1236787515/"
+        },
+        {
+          "source_id": "S78",
+          "title": "Peter Walker, Marlboro Man and ‘Somerset’ Actor, Dies at 99",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/"
+        },
+        {
+          "source_id": "S79",
+          "title": "Media Stocks 2026 Winners & Losers: Netflix and Skydance Stumble, Disney Climbs, Lionsgate and Starz Soar, and More",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996/"
+        },
+        {
+          "source_id": "S80",
+          "title": "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S67"
+          ],
+          "reason": "迪士尼前CEO艾格正式退出董事会，标志其52年迪士尼生涯终结，是娱乐产业高层格局的重要节点。"
+        },
+        {
+          "source_ids": [
+            "S63",
+            "S79"
+          ],
+          "reason": "Netflix全年股价大跌约33%，叠加好莱坞媒体股分化，反映流媒体行业增长放缓与资本重估，具行业影响。"
+        },
+        {
+          "source_ids": [
+            "S65"
+          ],
+          "reason": "Lana Del Rey宣布2027年4月发行两张录音室专辑，是重要音乐人明确的新作品发布进展。"
+        },
+        {
+          "source_ids": [
+            "S80"
+          ],
+          "reason": "《剪刀手爱德华》《圣诞夜惊魂》编剧Caroline Thompson去世，属重要创作者讣闻，具行业纪念意义。"
+        },
+        {
+          "source_ids": [
+            "S76"
+          ],
+          "reason": "克里斯托弗·诺兰《奥德赛》获棕榈泉电影节群戏奖，艾米莉·布朗特等出席，是重要作品与奖项动态。"
+        },
+        {
+          "source_ids": [
+            "S57"
+          ],
+          "reason": "影评人因未观看剧集却发布差评而撤下烂番茄评论，涉及影评公信力与平台机制，属娱乐行业争议新进展。"
+        },
+        {
+          "source_ids": [
+            "S64"
+          ],
+          "reason": "基弗·萨瑟兰因涉嫌袭击优步司机被提起轻罪指控，明星法律事件具明确新进展。"
+        },
+        {
+          "source_ids": [
+            "S71"
+          ],
+          "reason": "AI写作检测工具Pangram及其研究者成为年度焦点，涉及AI对内容创作与娱乐产业的冲击。"
+        },
+        {
+          "source_ids": [
+            "S68"
+          ],
+          "reason": "制片人Stuart Pollok去世，其参与《好莱坞十人之一》《宁静的热情》等影片，属行业人物讣闻。"
+        },
+        {
+          "source_ids": [
+            "S78"
+          ],
+          "reason": "“万宝路男人”演员Peter Walker去世，兼具广告与影视文化符号意义。"
+        },
+        {
+          "source_ids": [
+            "S75"
+          ],
+          "reason": "《黑天鹅》编剧Mark Heyman执导首部剧情长片《Pendulum》，属重要创作者新作进展。"
+        },
+        {
+          "source_ids": [
+            "S59"
+          ],
+          "reason": "第138届玫瑰游行因天气推迟至1月2日，为20年来首次，是大型文化活动的新变动。"
+        },
+        {
+          "source_ids": [
+            "S62"
+          ],
+          "reason": "科罗拉多影院因观影交谈争执引发持刀伤人，涉及影院公共安全，具社会关注度。"
+        },
+        {
+          "source_ids": [
+            "S58"
+          ],
+          "reason": "年度最佳恐怖片盘点，属娱乐文化年度总结，行业参考价值有限但符合栏目。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S60",
+          "reason": "品牌服饰复刻发售属商业导购内容，行业影响有限。"
+        },
+        {
+          "source_id": "S61",
+          "reason": "与S79同属媒体股年度盘点，归入同一事件，不重复入选。"
+        },
+        {
+          "source_id": "S66",
+          "reason": "跨年直播观看指南，属服务性内容，无实质新闻进展。"
+        },
+        {
+          "source_id": "S69",
+          "reason": "NBC跨年特别节目观看指南，属服务性内容。"
+        },
+        {
+          "source_id": "S70",
+          "reason": "CNN跨年节目观看指南，属服务性内容。"
+        },
+        {
+          "source_id": "S72",
+          "reason": "跨年流媒体观看汇总，属服务性内容。"
+        },
+        {
+          "source_id": "S73",
+          "reason": "Disney+一月片单预告，属常规内容推荐。"
+        },
+        {
+          "source_id": "S74",
+          "reason": "时代广场跨年直播观看指南，属服务性内容。"
+        },
+        {
+          "source_id": "S77",
+          "reason": "纳什维尔跨年节目观看指南，属服务性内容。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "Netflix全年股价跌33.6% 流媒体股分化",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996/",
+              "publisher": "Variety"
+            }
+          ]
+        },
+        {
+          "title": "《剪刀手爱德华》编剧汤普森去世",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097/",
+              "publisher": "Variety"
+            }
+          ]
+        },
+        {
+          "title": "影评人未看剧集给差评 撤下烂番茄评论",
+          "rank": 6,
+          "sources": [
+            {
+              "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
+              "publisher": "Variety"
+            }
+          ]
+        },
+        {
+          "title": "基弗·萨瑟兰因涉嫌袭击优步司机被控轻罪",
+          "rank": 7,
+          "sources": [
+            {
+              "url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/",
+              "publisher": "Deadline"
+            }
+          ]
+        },
+        {
+          "title": "“万宝路男人”广告演员彼得·沃克去世 享年99岁",
+          "rank": 10,
+          "sources": [
+            {
+              "url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/",
+              "publisher": "Variety"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "消费科技",
+      "candidates": [
+        {
+          "source_id": "S81",
+          "title": "IT早报 0101：腾讯客服回应微信聊天云存储 iOS 正测试同步 iCloud ；多手机厂商集体降价；原“死了么”App 获近千万融资 ...",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/050/679.htm"
+        },
+        {
+          "source_id": "S82",
+          "title": "法国国家安全证件局官网遭黑客入侵，护照、驾照办理等服务全面暂停",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/050/677.htm"
+        },
+        {
+          "source_id": "S83",
+          "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/"
+        },
+        {
+          "source_id": "S84",
+          "title": "AI is coming up with math that even experts find strange",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        },
+        {
+          "source_id": "S85",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        },
+        {
+          "source_id": "S86",
+          "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
+        },
+        {
+          "source_id": "S87",
+          "title": "2026’s biggest power play",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+        },
+        {
+          "source_id": "S88",
+          "title": "5 free diagnostic apps any PC owner can use",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/"
+        },
+        {
+          "source_id": "S89",
+          "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+        },
+        {
+          "source_id": "S90",
+          "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+        },
+        {
+          "source_id": "S91",
+          "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates"
+        },
+        {
+          "source_id": "S92",
+          "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/"
+        },
+        {
+          "source_id": "S93",
+          "title": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/050/667.htm"
+        },
+        {
+          "source_id": "S94",
+          "title": "苹果 9500 万美元 Siri 隐私和解案启动第二轮赔付：每人普遍不足 10 美元",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/050/664.htm"
+        },
+        {
+          "source_id": "S95",
+          "title": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/050/663.htm"
+        },
+        {
+          "source_id": "S96",
+          "title": "2602 万元罚单落地：“宝付支付”因违规开立支付账户等原因被罚没",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/050/662.htm"
+        },
+        {
+          "source_id": "S97",
+          "title": "科幻电影《沙丘 3》豆瓣开分 7.4 为系列最低：IMDb 当前 7.7 分，全球票房超 3.5 亿美元",
+          "publisher": "AnyFeeder·IT之家",
+          "url": "https://www.ithome.com/1/050/661.htm"
+        },
+        {
+          "source_id": "S98",
+          "title": "What made California storms bad enough to postpone the Rose Parade",
+          "publisher": "The Verge",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+        },
+        {
+          "source_id": "S99",
+          "title": "Every browser has to add this privacy switch in 2027",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/"
+        },
+        {
+          "source_id": "S100",
+          "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
+        },
+        {
+          "source_id": "S101",
+          "title": "Google picked the wrong year to try premium laptops again",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/"
+        },
+        {
+          "source_id": "S102",
+          "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai"
+        },
+        {
+          "source_id": "S103",
+          "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+          "publisher": "The Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
+        },
+        {
+          "source_id": "S104",
+          "title": "The best cars Ars Technica drove in 2026",
+          "publisher": "Ars Technica",
+          "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S94"
+          ],
+          "reason": "苹果Siri隐私和解案启动第二轮赔付，直接涉及苹果产品与消费者权益，属Apple栏目且为可核实的新进展。"
+        },
+        {
+          "source_ids": [
+            "S81"
+          ],
+          "reason": "微信iOS版小范围测试聊天记录同步至个人iCloud，涉及苹果生态与消费者直接使用的服务，属Apple/消费科技交叉选题。"
+        },
+        {
+          "source_ids": [
+            "S99"
+          ],
+          "reason": "加州新法要求浏览器提供原生退出偏好设置，直接影响消费者使用的浏览器产品，属消费科技政策变化。"
+        },
+        {
+          "source_ids": [
+            "S93"
+          ],
+          "reason": "上海约谈10家网约车及聚合平台规范计价抽成，涉及消费者出行服务与平台经济监管，属国内民生重大动向。"
+        },
+        {
+          "source_ids": [
+            "S82"
+          ],
+          "reason": "法国国家安全证件局遭黑客入侵致护照驾照服务暂停，涉及政府服务与个人数据安全，属重大网络安全事件。"
+        },
+        {
+          "source_ids": [
+            "S103"
+          ],
+          "reason": "谷歌在AI竞赛中忽视用户同意被罚10亿美元，涉及消费者隐私与AI产品合规，属消费科技重要监管事件。"
+        },
+        {
+          "source_ids": [
+            "S101"
+          ],
+          "reason": "Googlebook高端笔记本上市遇冷，反映消费科技产品竞争格局变化，属消费者直接使用的产品动态。"
+        },
+        {
+          "source_ids": [
+            "S83"
+          ],
+          "reason": "Googlebook能否替代日常笔记本的评测分析，涉及消费者购买决策与产品体验，属消费科技选题。"
+        },
+        {
+          "source_ids": [
+            "S95"
+          ],
+          "reason": "DRAM毛利率高达92%的行业分析，涉及存储芯片价格与消费电子产品成本，属消费科技供应链重要动向。"
+        },
+        {
+          "source_ids": [
+            "S96"
+          ],
+          "reason": "宝付支付因违规开立支付账户被罚没2602万元，涉及支付服务合规与消费者资金安全，属国内财经监管事件。"
+        },
+        {
+          "source_ids": [
+            "S87"
+          ],
+          "reason": "Meta路易斯安那AI数据中心电力需求引发能源争议，涉及科技巨头基础设施与公共影响，属消费科技外围但具公共性。"
+        },
+        {
+          "source_ids": [
+            "S85"
+          ],
+          "reason": "AI项目与初创公司倒闭清单，反映AI行业调整与消费者产品退场，属消费科技行业变化。"
+        },
+        {
+          "source_ids": [
+            "S90"
+          ],
+          "reason": "2026年近190家新独角兽诞生，反映AI投资热潮与科技行业格局，属消费科技财经动向。"
+        },
+        {
+          "source_ids": [
+            "S84"
+          ],
+          "reason": "AI在数学领域取得突破性进展，涉及AI技术能力边界，属消费科技前沿动态。"
+        },
+        {
+          "source_ids": [
+            "S89"
+          ],
+          "reason": "AI推动新一代聚变初创公司发展，涉及能源科技与AI应用，属消费科技外围但具行业影响。"
+        },
+        {
+          "source_ids": [
+            "S97"
+          ],
+          "reason": "《沙丘3》豆瓣开分系列最低但全球票房超3.5亿美元，涉及重要作品与行业影响，属娱乐文化选题。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S86",
+          "reason": "Elizabeth Holmes上诉属司法个案，与消费科技栏目关联弱。"
+        },
+        {
+          "source_id": "S88",
+          "reason": "免费诊断应用推荐属工具类内容，非新闻事件。"
+        },
+        {
+          "source_id": "S91",
+          "reason": "富时100指数年度表现属一般财经股市规则，非消费科技。"
+        },
+        {
+          "source_id": "S92",
+          "reason": "海蒂·拉玛历史回顾属科普人物故事，非新进展。"
+        },
+        {
+          "source_id": "S98",
+          "reason": "加州风暴致玫瑰游行推迟属天气灾害，非消费科技。"
+        },
+        {
+          "source_id": "S100",
+          "reason": "亚马逊“土著面包”科学发现属考古科普，非消费科技。"
+        },
+        {
+          "source_id": "S102",
+          "reason": "巴塔哥尼亚生态保护与科技入侵属环境人物特稿，非消费科技核心。"
+        },
+        {
+          "source_id": "S104",
+          "reason": "年度最佳汽车盘点属评测汇总，非新闻事件。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "苹果9500万美元Siri隐私和解案启动第二轮赔付",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/050/664.htm",
+              "publisher": "AnyFeeder·IT之家"
+            }
+          ]
+        },
+        {
+          "title": "微信iOS版小范围测试聊天记录同步iCloud",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/050/679.htm",
+              "publisher": "AnyFeeder·IT之家"
+            }
+          ]
+        },
+        {
+          "title": "加州新法要求浏览器提供原生退出偏好设置",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+              "publisher": "Engadget"
+            }
+          ]
+        },
+        {
+          "title": "上海约谈10家网约车及聚合平台规范计价抽成",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/050/667.htm",
+              "publisher": "AnyFeeder·IT之家"
+            }
+          ]
+        },
+        {
+          "title": "法国国家安全证件局官网遭黑客入侵服务暂停",
+          "rank": 5,
+          "sources": [
+            {
+              "url": "https://www.ithome.com/1/050/677.htm",
+              "publisher": "AnyFeeder·IT之家"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Apple",
+      "candidates": [
+        {
+          "source_id": "S105",
+          "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/"
+        },
+        {
+          "source_id": "S106",
+          "title": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/homepod-mini-2-default-mac-speaker-low-latency-troubleshooting-help-5-ghz-6-ghz-airplay-direct/"
+        },
+        {
+          "source_id": "S107",
+          "title": "Happy New Year from all of us here at AppleInsider",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/31/happy-new-year-from-all-of-us-here-at-appleinsider?utm_source=rss"
+        },
+        {
+          "source_id": "S108",
+          "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/"
+        },
+        {
+          "source_id": "S109",
+          "title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/"
+        },
+        {
+          "source_id": "S110",
+          "title": "Hackers are evolving unfinished iPhone malware on compromised websites",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/31/hackers-are-evolving-unfinished-iphone-malware-on-compromised-websites?utm_source=rss"
+        },
+        {
+          "source_id": "S111",
+          "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+        },
+        {
+          "source_id": "S112",
+          "title": "Five apps Wes Hilliard uses every day: Indigo, Drafts, Streaks, Sequel, & Foodnoms",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/31/five-apps-wes-hilliard-uses-every-day-indigo-drafts-streaks-sequel-foodnoms?utm_source=rss"
+        },
+        {
+          "source_id": "S113",
+          "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/"
+        },
+        {
+          "source_id": "S114",
+          "title": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/"
+        },
+        {
+          "source_id": "S115",
+          "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/"
+        },
+        {
+          "source_id": "S116",
+          "title": "What's on Your Apple Wish List for 2027?",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/guide/2027-apple-wishlist/"
+        },
+        {
+          "source_id": "S117",
+          "title": "HBO Max, Paramount+ subscribers can now access select shows from both streamers",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/"
+        },
+        {
+          "source_id": "S118",
+          "title": "Disney pulls its Star Wars app for iPhone and iPad after 11 years",
+          "publisher": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/"
+        },
+        {
+          "source_id": "S119",
+          "title": "Hands-On With Apple's Home Collection Accessories",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/apple-home-collection-hands-on/"
+        },
+        {
+          "source_id": "S120",
+          "title": "There's a new ImageWriter II driver for modern Macs",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/31/theres-a-new-driver-for-the-imagewriter-ii-for-modern-macs?utm_source=rss"
+        },
+        {
+          "source_id": "S121",
+          "title": "How to Schedule New Year's Messages for Midnight on Your iPhone",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone/"
+        },
+        {
+          "source_id": "S122",
+          "title": "HunterSmart ZenTech Smart Fan review: Stylish Apple Home-first comfort control",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/31/huntersmart-zentech-smart-fan-review-stylish-apple-home-first-comfort-control?utm_source=rss"
+        },
+        {
+          "source_id": "S123",
+          "title": "Why You Should Update Your iPhone Software Before the New Year",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/"
+        },
+        {
+          "source_id": "S124",
+          "title": "AI turned an iPhone into a record player using just its camera",
+          "publisher": "AppleInsider",
+          "url": "https://appleinsider.com/articles/26/12/31/ai-turned-an-iphone-into-a-record-player-using-just-its-camera?utm_source=rss"
+        },
+        {
+          "source_id": "S125",
+          "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/"
+        },
+        {
+          "source_id": "S126",
+          "title": "Missed Out at Christmas? (RED) AirPods Max 2 $100 Discount is Back",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/airpods-max-2-100-back/"
+        },
+        {
+          "source_id": "S127",
+          "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/"
+        },
+        {
+          "source_id": "S128",
+          "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
+          "publisher": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/"
+        }
+      ],
+      "ranked": [
+        {
+          "source_ids": [
+            "S110",
+            "S123"
+          ],
+          "reason": "安全研究机构披露针对未修补iOS 27的Safari漏洞利用工具包d0wnp0ur，攻击者持续迭代代码并测试攻击iPhone，直接涉及苹果产品安全与用户风险，属Apple栏目且证据来自iVerify、Report URI及路透报道。"
+        },
+        {
+          "source_ids": [
+            "S113"
+          ],
+          "reason": "苹果在商业秘密诉讼中指责OpenAI拒绝履行法院要求的文件检索义务，属于苹果作为诉讼主体的新进展，涉及苹果与OpenAI的AI合作及知识产权争议。"
+        },
+        {
+          "source_ids": [
+            "S115"
+          ],
+          "reason": "Apple Wallet车钥匙功能扩展至雪佛兰和GMC，是苹果服务在汽车场景的实际落地新进展，直接影响消费者使用。"
+        },
+        {
+          "source_ids": [
+            "S109",
+            "S127"
+          ],
+          "reason": "苹果将2019款15英寸MacBook Pro列入过时产品清单，意味着该机型一般不再获得硬件服务，直接影响存量用户维修权益，属苹果官方产品政策更新。"
+        },
+        {
+          "source_ids": [
+            "S105"
+          ],
+          "reason": "苹果2026年股价收涨24%，创2014年以来最长连涨纪录，在AI逆风、零部件短缺和CEO交接背景下仍为同业最佳表现，属苹果公司层面的重要财经进展。"
+        },
+        {
+          "source_ids": [
+            "S119"
+          ],
+          "reason": "苹果与LG、施耐德电气合作推出Apple Home Collection智能家居配件并已开售，是苹果智能家居生态的新产品线落地，直接影响消费者购买选择。"
+        },
+        {
+          "source_ids": [
+            "S118"
+          ],
+          "reason": "迪士尼下架运营11年的iPhone/iPad版星球大战应用且未公开解释，涉及苹果App Store生态内重要第三方应用变动，对用户有直接影响。"
+        },
+        {
+          "source_ids": [
+            "S126"
+          ],
+          "reason": "(RED) AirPods Max 2在亚马逊和百思买恢复100美元折扣，属苹果产品价格与促销新动态，对消费者有直接购买参考价值。"
+        },
+        {
+          "source_ids": [
+            "S128"
+          ],
+          "reason": "WhatsApp在iOS测试版中推出集中查看近期共享照片、视频和链接的新功能，属iOS平台消费者直接使用的应用功能变化。"
+        },
+        {
+          "source_ids": [
+            "S111"
+          ],
+          "reason": "SpaceX推出Grok 5测试版并面向Ultra订阅用户开放，涉及iPhone用户可用的AI服务新进展，但主体非苹果，作为消费科技相关替补。"
+        },
+        {
+          "source_ids": [
+            "S117"
+          ],
+          "reason": "HBO Max与Paramount+在Skydance收购后开始互相开放部分剧集，属流媒体行业整合的消费者可见变化，与苹果生态关联较弱，列为替补。"
+        },
+        {
+          "source_ids": [
+            "S116"
+          ],
+          "reason": "MacRumors汇总2027年iPhone 20周年、折叠屏及苹果眼镜等传闻，属可归因的行业预期信息而非已发布事实，作为选题储备但证据强度有限。"
+        }
+      ],
+      "excluded": [
+        {
+          "source_id": "S106",
+          "reason": "HomePod mini 2作为Mac默认扬声器的使用教程与网络问题排查，属操作指南而非新闻事件。"
+        },
+        {
+          "source_id": "S107",
+          "reason": "AppleInsider新年祝福与年度回顾，无具体新闻事件。"
+        },
+        {
+          "source_id": "S108",
+          "reason": "播客节目讨论2026年喜爱的苹果产品，属观点性内容而非新闻。"
+        },
+        {
+          "source_id": "S112",
+          "reason": "个人日常使用应用推荐，属专栏内容而非新闻事件。"
+        },
+        {
+          "source_id": "S114",
+          "reason": "安全播客年度回顾，属综述性内容，且含赞助商信息。"
+        },
+        {
+          "source_id": "S120",
+          "reason": "第三方为老式ImageWriter II打印机开发驱动，属小众爱好者项目，公共影响有限。"
+        },
+        {
+          "source_id": "S121",
+          "reason": "iPhone定时发送新年消息的操作教程，属使用技巧而非新闻。"
+        },
+        {
+          "source_id": "S122",
+          "reason": "第三方智能吊扇产品评测，非苹果主体且属产品测评。"
+        },
+        {
+          "source_id": "S124",
+          "reason": "用AI将iPhone摄像头变成唱片播放器的概念验证，属趣味实验，公共影响有限。"
+        },
+        {
+          "source_id": "S125",
+          "reason": "假设苹果当年收购Be的复古主题讨论，属历史假设与趣味内容。"
+        }
+      ],
+      "selected": [
+        {
+          "title": "安全机构披露针对未修补iOS的Safari漏洞利用工具包",
+          "rank": 1,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+              "publisher": "MacRumors"
+            }
+          ]
+        },
+        {
+          "title": "苹果在商业秘密诉讼中指责OpenAI拖延文件披露",
+          "rank": 2,
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        },
+        {
+          "title": "Apple Wallet车钥匙功能扩展至雪佛兰和GMC",
+          "rank": 3,
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
+              "publisher": "9to5Mac"
+            }
+          ]
+        },
+        {
+          "title": "苹果将2019款15英寸MacBook Pro列入过时产品清单",
+          "rank": 4,
+          "sources": [
+            {
+              "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
+              "publisher": "9to5Mac"
+            },
+            {
+              "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/",
+              "publisher": "MacRumors"
+            }
+          ]
+        },
+        {
+          "title": "苹果与LG、施耐德电气合作推出Apple Home Collection配件",
+          "rank": 6,
+          "sources": [
+            {
+              "url": "https://www.macrumors.com/2026/12/31/apple-home-collection-hands-on/",
+              "publisher": "MacRumors"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

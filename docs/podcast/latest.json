@@ -1,213 +1,205 @@
 {
-  "date": "2026-12-31",
-  "edition_id": "727b861a59c05c06",
+  "date": "2027-01-01",
+  "edition_id": "39a7f3ccf08955ed",
   "status": "audio_ready",
   "narration_style": "podcast",
-  "title": "THE DAILY NOISE · 2026-12-31",
+  "title": "THE DAILY NOISE · 2027-01-01",
   "segments": [
     {
       "type": "opening",
-      "text": "欢迎收听每日噪音。现在是12月31日的新闻时间。接下来，聊聊今天值得关注的几件事。"
+      "text": "欢迎收听每日噪音。现在是1月1日的新闻时间。接下来，聊聊今天值得关注的几件事。"
     },
     {
       "type": "story",
       "article_index": 0,
       "category": "国内新闻",
-      "title": "《反间谍法实施条例》公布 2027年2月施行",
-      "source_url": "https://www.thepaper.cn/newsDetail_forward_34820404",
-      "text": "国务院总理李强签署第855号国务院令，公布了《中华人民共和国反间谍法实施条例》，从2027年2月1日起施行。这份条例一共六章46条，2017年施行的实施细则同时废止。简单说，它是在给2023年修订的反间谍法配一套更细的操作规则。条例把涉间谍行为，以及间谍行为以外危害国家安全的行为，认定情形写得更具体，还明确把利用网络、数据、人工智能或者无人驾驶航空器实施违法犯罪、危害国家安全的情况纳入认定范围。同时，条例明确国家安全机关是反间谍工作的主管机关，对安全防范、调查处置和保密管理都提出了细化要求。它还规定反间谍工作坚持党中央集中统一领导，实行集中统一、高效权威的领导体制，并授权国务院国家安全主管部门等，对间谍组织及其成员、敌对组织及其成员采取反制、限制和其他惩戒措施。"
+      "title": "习近平发表2027年新年贺词 聚焦AI与“十五五”开局",
+      "source_url": "https://tv.cctv.com/2026/12/31/VIDECF6UkQmLb7DsKbKfkPvF261231.shtml",
+      "text": "2027年新年贺词里，习近平重点谈到了人工智能。12月31日发表的这份贺词，先肯定了“十五五”开局良好，预计全年国内生产总值约148万亿元。所谓“十五五”，就是第十五个五年规划，2026年到2030年，今年是开局之年。贺词还专门提到国产智算集群和大模型应用，智算集群可以理解为集中起来提供人工智能算力的计算设施。回顾2026年，贺词提到经济、科技、民生和外交方面的进展，包括中俄美三国元首会晤、APEC深圳会议等。展望2027年，贺词指出将召开党的二十一大，人民军队也将迎来建军百年。对普通人来说，这份贺词释放的信号是，人工智能被放在国家发展的重要位置，接下来相关产业和应用预计会继续推进。"
     },
     {
       "type": "story",
       "article_index": 1,
       "category": "国内新闻",
-      "title": "2027年“两新”政策延续 首批资金已下达",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-31/10757633.shtml",
-      "text": "2027年的大规模设备更新和消费品以旧换新政策已经明确，国家发展改革委和财政部联合发布了支持范围、补助标准和实施方式。设备更新这边，政策力度保持不变，继续支持住宅电梯更新、老旧小区加装电梯，还有货车和船舶的新能源替代。这次新纳入的有二次供水设施更新改造、城市管理运维车辆，以及生态环境监测设备改造。第一批超长期特别国债支持设备更新的项目清单大约2500个，安排资金约490亿元。消费品以旧换新方面，支持换购或者新购新能源乘用车、新能源皮卡车，也包括家庭安全节能适老更新改造等，第一批400亿元资金已经下达。为什么要赶在现在？因为首批资金下达，是为了支持地方抓紧启动实施，满足元旦、春节假期群众的消费需求。另外，中小微企业贷款贴息、个人消费贷款贴息等四项贷款贴息政策，也延期到了2027年12月31日。"
+      "title": "全国政协举行新年茶话会 习近平发表重要讲话",
+      "source_url": "https://tv.cctv.com/2026/12/31/VIDEiloOCDUQOMdsyxR52hoX261231.shtml",
+      "text": "12月31日上午，全国政协在全国政协礼堂举行新年茶话会，习近平发表重要讲话。他强调了团结实干，以中国式现代化推进强国建设，并指出2027年将召开党的二十一大。茶话会由王沪宁主持，各民主党派、工商联和无党派人士代表等出席。习近平在讲话中肯定了2026年“十五五”开局的成效，要求人民政协聚焦党和国家中心任务履职尽责。这里的人民政协，是中国共产党领导的多党合作和政治协商的重要机构，主要职能包括政治协商、民主监督和参政议政。这场茶话会本身是年度惯例，但讲话点出了明年的重要政治节点，也就是党的二十一大，同时也给政协新一年的工作定了方向。"
     },
     {
       "type": "story",
       "article_index": 2,
       "category": "国内新闻",
-      "title": "全国人大常委会委员长会议审议多部法律草案",
-      "source_url": "https://tv.cctv.com/2026/12/30/VIDEZC46P5WvBLKJJI6FcHk7261230.shtml",
-      "text": "十四届全国人大常委会举行了第七十八次委员长会议，审议了多部法律草案。会上听取了全国人大宪法和法律委员会关于国有资产法草案、刑事诉讼法修正草案审议意见的报告，也听取了金融法草案、银行业监督管理法修订草案、修改中国人民银行法的决定草案、国家消防救援人员法草案修改意见的汇报，并审议了相关议案代拟稿和草案修改稿。会议还听取了关于第十五届全国人大代表名额和选举问题的决定草案、香港和澳门特别行政区选举第十五届全国人大代表办法草案，以及召开十四届全国人大五次会议的决定草案等审议情况的汇报。这里需要说明一下，委员长会议是全国人大常委会处理重要日常工作的会议，作用是为常委会会议作准备。所以这次会议涉及国有资产、金融、银行业监管、货币政策、消防救援人员等多部重要法律草案，还有全国人大代表选举和全国人大会议召开等议程，属于重大立法进程。"
+      "title": "国常会部署就业优先 推进新就业群体参加社保",
+      "source_url": "https://www.zaobao.com.sg/news/china/story20270101-10232490",
+      "text": "国务院总理李强12月31日主持召开国务院常务会议，要求深入实施就业优先战略，把促进高质量充分就业放在更加重要的位置。会议还提出，要积极稳妥推进新就业群体参加社会保险，更好保障劳动者权益。新就业群体，一般指依托互联网平台就业的劳动者，比如外卖骑手、网约车司机等。这次会议同时部署了“两重”建设，听取了安全生产治本攻坚三年行动的收官情况汇报，以及深化供销合作社综合改革的情况汇报。“两重”建设指的是国家重大战略实施和重点领域安全能力建设。对劳动者来说，最直接的看点是新就业群体的社保问题被摆上了国务院常务会议的议程，后续具体怎么落地，还需要看配套安排。"
     },
     {
       "type": "story",
       "article_index": 3,
       "category": "国内新闻",
-      "title": "习近平将发表二〇二七年新年贺词",
-      "source_url": "https://tv.cctv.com/2026/12/30/VIDE22sHE2osbJwIK1xtcw0n261230.shtml",
-      "text": "国家主席习近平将于12月31日晚7时，通过中央广播电视总台和互联网发表二〇二七年新年贺词。播出平台包括中央广播电视总台所属的中央电视台综合频道、新闻频道、中文国际频道、4K频道，中国国际电视台各外语频道，中央人民广播电台、中国国际广播电台，以及人民网、新华网、央视新闻客户端等中央主要新闻媒体所属网站和新媒体平台，都会准时播出。新年贺词是国家主席在岁末年初发表的年度讲话，一般会回顾过去一年、展望新一年，通过中央广播电视总台和互联网等平台向国内外播出，属于年度最高层级的政治议程之一。对听众来说，想第一时间听到，可以留意12月31日晚7点这个时间。"
+      "title": "全国人大常委会任命自然资源部部长 通过金融法等多部法律",
+      "source_url": "https://www.zaobao.com.sg/news/china/story20261231-10231820",
+      "text": "十四届全国人大常委会12月31日决定任命巴特尔为自然资源部部长，同时免去解放军上将肖天亮和中将王小鸣的全国人大职务。当天会议还表决通过了金融法、新修订的银行业监督管理法、修改中国人民银行法的决定，以及国家消防救援人员法。习近平分别签署了第92至96号主席令。巴特尔是蒙古族干部，曾任海南省委常委、常务副省长，12月7日获任自然资源部党组书记。这次人事调整和立法安排集中在同一天，金融法、银行业监督管理法、中国人民银行法这几部法律都涉及金融领域，国家消防救援人员法则关系到消防救援队伍的权益保障。对普通人来说，这些法律和人事变动会影响金融监管和消防救援等领域的制度运行。"
     },
     {
       "type": "story",
       "article_index": 4,
       "category": "国内新闻",
-      "title": "国台办回应特朗普涉台言论 武汉至台南航线复航",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/12-30/10757517.shtml",
-      "text": "国务院台办12月30日举行例行新闻发布会，发言人朱凤莲回应了民进党当局指责美国总统特朗普涉台言论，以及武汉至台南航线复航等热点问题。朱凤莲强调，一个中国原则是中美关系的政治基础。背景是，特朗普近日表示不会签署针对中国的芯片出口管制法案，并称台湾无论你喜不喜欢，都被所有人视为中国的一部分，民进党当局则指责其发表错误言论，并宣称所谓两岸互不隶属。两岸直航方面，停飞10年的武汉至台南航线当天复航。据初步统计，2026年两岸航空公司执行客运直航航班将超过3.2万班，运送旅客超过630万人次，同比增长10%以上；郑州至高雄航线有望在2027年春节前后恢复。朱凤莲呼吁台湾方面尽快取消对两岸航空运输的不合理限制，满足两岸同胞特别是台湾同胞的出行需求。发布会还涉及台湾歌手吴克群协助护送抗日老兵骨灰返回大陆老家等话题。"
+      "title": "碧桂园境外债重组满一年再度停止偿债",
+      "source_url": "https://www.caixin.com/2026-12-31/102521235.html",
+      "text": "碧桂园12月31日公告，从2026年12月30日起，不再支付境外融资债务项下已经到期或将要到期的本金、赎回款项和利息。据财新测算，按原定安排，2026年最后两天需要偿还超过7200万美元本金，另外还要支付半年度利息。这距离上一次境外债务重组落地刚满一年。2025年12月30日，碧桂园历时两年多的境外债务重组完成，部分境外债务的偿付期限延长到2036年，票面年利率低至1%。如今公司已经聘请财务和法律顾问，寻求新的境外债务解决方案。简单说，就是重组后一年，碧桂园再次停止偿还境外债务，接下来怎么处理，还要看新的方案。"
     },
     {
       "type": "story",
       "article_index": 5,
       "category": "国际政治",
-      "title": "美国空袭古巴哈瓦那 古巴总统誓言不投降",
-      "source_url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "text": "美国对古巴哈瓦那的港口和海军船厂发动了空袭。古巴总统迪亚斯-卡内尔说，这次袭击非法，古巴不会向美国“帝国”投降，他还否认古巴正在与美国谈判。特朗普政府则说，正与古巴官员接触，想达成协议，特朗普还表示对古巴的耐心“并非无限”。古巴官员的回应是，不存在“正在进行的谈判或有组织的对话进程”。空袭之后，哈瓦那有数千人上街抗议，古巴总统、总理和外长都出席了反帝广场的集会。美方说打击目标是古巴的无人机和导弹设施，古巴总统说受损的是民用装配厂。教皇利奥呼吁美古进行“真诚和建设性的对话”，联合国专家小组以最强烈措辞谴责美方军事打击，德国政府表示，根据现有信息，不认为美方行动符合国际法。对普通听众来说，关键是双方对同一场空袭的说法完全对不上，一边说是军事目标，一边说是民用设施，而外交上是否在谈，也各说各话。"
+      "title": "美国将加拿大汽车及零部件关税上调至35%",
+      "source_url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "text": "美国把加拿大汽车和零部件的关税从25%提到了35%。白宫周四宣布的，说这是回应加拿大削弱美国汽车产业的国家安全。不过，这个数字没有达到特朗普之前威胁的50%。具体怎么收呢？加拿大核心汽车零部件要交35%的从价关税，也就是按货值算。符合美加墨协定优惠待遇的加拿大乘用车和核心零部件，只对非美国成分的价值征税。新税率会在商务部在联邦公报公布细节后一周内生效。行业官员之前就警告，加税会给北美汽车业带来压力，可能丢岗位，也会削弱全球一体化程度最高的供应链之一的竞争力。丰田和本田在加拿大工厂向美国出口SUV，受冲击最明显。美国车企和供应商也从加拿大进口发动机等数十亿美元零部件。特朗普8月还威胁2027年初把汽车关税提到50%，两国谈判破裂，部分原因是关税减免要不要延伸到中重型卡车。"
     },
     {
       "type": "story",
       "article_index": 6,
       "category": "国际政治",
-      "title": "以色列空袭黎巴嫩北部 称打击真主党武器运输",
-      "source_url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf",
-      "text": "以色列军方说，在黎巴嫩北部城市的黎波里地区打击了一批真主党武器运输，称对方用民用车辆转移武器。黎巴嫩国家通讯社报道，一辆挂叙利亚牌照的客车在贝达维地区遭袭，目前没有伤亡报告。以军关于车辆运载真主党武器的说法，无法独立核实。这次袭击发生在以色列近日对真主党一系列打击之后。黎巴嫩总统约瑟夫·奥恩把近期以军袭击称为“危险升级”。还有一个时间点值得注意：联合国驻黎巴嫩临时部队的任期将于周四到期，维和人员将在2027年期间撤离，安全责任会移交给黎巴嫩军队。也就是说，在维和力量逐步退出的时候，黎巴嫩边境的安全压力正落到黎巴嫩军队身上，而这类跨境打击会不会继续，直接影响当地局势会不会进一步升级。"
+      "title": "哥伦比亚总统警告反政府武装无人机袭击升级",
+      "source_url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "text": "哥伦比亚总统德拉埃斯普列利亚警告，反政府武装的无人机袭击在升级。他说，安蒂奥基亚省塞戈维亚一支军队遭无人机投掷爆炸物袭击，两名士兵死亡，他已下令对与FARC分裂派系有关联的“第4结构”武装组织加强攻势。前一天，当局还把另外两起造成三名士兵死亡的无人机袭击归咎于民族解放军。为什么现在这么紧张？德拉埃斯普列利亚8月上任后，对左翼武装组织发动军事攻势，逆转了前任的和平谈判路线。据哥伦比亚媒体援引军方数据，2026年8月7日到12月23日死亡的46名士兵中，有一半死于无人机袭击。也就是说，无人机正在成为这类冲突里越来越突出的威胁，而政府选择的是加大军事压力，不是回到谈判桌。"
     },
     {
       "type": "story",
       "article_index": 7,
       "category": "国际政治",
-      "title": "苏丹向联合国提交埃塞俄比亚无人机袭击证据",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-      "text": "苏丹外交部长向联合国提交了证据，指控埃塞俄比亚允许其领土被用于对苏丹发动无人机袭击。这是一起政府间的安全指控，也意味着两国之间的地区冲突在升级。目前公开的信息主要是苏丹方面的说法，埃塞俄比亚如何回应、联合国会怎么处理，素材里没有交代，所以还不能判断指控是否成立。对普通听众来说，可以把它理解为：苏丹认为有无人机从埃塞俄比亚方向飞来袭击自己，于是把材料交到联合国，要求国际社会介入。这类指控一旦进入联合国渠道，通常会引发外交交涉和调查压力，也可能让两国边境局势更紧张。后续要看埃塞俄比亚是否否认，以及联合国是否启动进一步程序。"
+      "title": "印控克什米尔古雷兹谷雪崩致至少31人死亡",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "text": "印控克什米尔古雷兹谷发生大规模雪崩，至少31人死亡，25人失踪。被掩埋的是GG谢赫村。官员说，有一名儿童获救。搜救很困难，大雪、能见度差、道路阻断，直升机也没法降落。当地首席部长阿卜杜拉表示，灾害全貌还没确定，初步迹象显示死亡人数可能达到约60人。印度总理莫迪表示哀悼，并宣布向遇难者家属提供经济援助。当地已经从其他脆弱地区疏散了233人。古雷兹谷位于印控克什米尔，靠近印巴控制线，距斯利那加约125公里。这个地区冬季常因大雪与外界道路中断，所以一旦发生雪崩，救援力量很难及时进入，这也是伤亡数字可能继续上升的原因。"
     },
     {
       "type": "story",
       "article_index": 8,
       "category": "国际政治",
-      "title": "印度设立选区重划委员会 议会席位拟从543扩至816",
-      "source_url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf",
-      "text": "印度设立了一个选区重划委员会，要在两年内更新选举地图。议会本月批准的改革，把人民院席位从543席扩大到816席，还可能增至850席。反对党担心，改革有利于总理莫迪领导的执政党印度人民党，政府否认操纵指控。背景是，印度各邦议会的席位分配自1971年人口普查以来一直冻结，尽管人口已经发生显著变化。重划选区可能把政治权力转向人口更多的北部邦，而莫迪的印度人民党在北部势力更强。改革还寻求加快落实2023年法律，把三分之一立法席位保留给女性。按2023年法律，人民院543席中181席应保留给女性，但这项措施从未实施，新方案把这一数字提高到816席中的272席。委员会由退休最高法院法官萨蒂什·钱德拉·夏尔马领导，首席选举专员吉亚内什·库马尔为当然成员。简单说，这是印度几十年来最大的一次议会席位调整，既改变各邦的话语权，也牵动女性保留席位的落实。"
+      "title": "联合国谴责苏丹酒店无人机袭击致记者死亡",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "text": "联合国谴责苏丹一家酒店遭无人机袭击，事件导致半岛电视台一名摄像师死亡。联合国发言人斯特凡·迪雅里克作出了这一谴责。这起事件涉及冲突地区记者的安全。苏丹的冲突已经持续一段时间，记者在当地的处境一直受到关注。联合国这次发声，重点就是酒店遭无人机袭击造成记者死亡。目前公开信息有限，没有更多关于袭击方或事件细节的说明。对普通听众来说，这件事的意义在于，冲突地区的记者本身也是风险的一部分，而联合国公开谴责，是把记者安全重新推到国际关注之下。"
     },
     {
       "type": "story",
       "article_index": 9,
-      "category": "国际政治",
-      "title": "希腊自1月1日起对15岁以下实施社交媒体禁令",
-      "source_url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-      "text": "希腊总理米佐塔基斯宣布，从1月1日起，对15岁以下儿童使用主要社交媒体应用实施禁令。这部法律10月已获希腊议会批准，要求社交网络进行年龄验证，并对不遵守规定的公司处以处罚。禁令适用于Facebook、Instagram、TikTok、LinkedIn，以及YouTube和Snapchat提供的服务。希腊数字治理部长帕帕斯特吉乌说，Meta和TikTok已承诺执行新规，会停用低于法定年龄用户的现有账户，目标是在2月底前完成。首次进展更新定在1月15日，此后每两周更新一次。澳大利亚、英国、意大利、法国和挪威等国，已经通过或宣布了对儿童使用社交媒体的禁令。对家长来说，这意味着孩子用这些平台会先被要求验证年龄，不合规的账户会被停用；对平台来说，则是要承担验证和处罚的压力。禁令能不能真正落地，接下来就看1月15日之后的执行进度。"
+      "category": "娱乐文化",
+      "title": "Netflix全年股价跌33.6% 流媒体股分化",
+      "source_url": "https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996/",
+      "text": "Netflix全年股价跌了33.6%。据Variety报道，截至12月30日收盘，同一年里Skydance跌38.1%，但迪士尼涨20.4%，狮门涨44%，Starz涨了105%。为什么Netflix跌这么多？报道说，投资者担忧它的用户参与度下滑。联席CEO泰德·萨兰多斯和格雷格·彼得斯对内容团队进行了重组，并裁员1000人。2026年好莱坞股票表现分化明显：流媒体革命继续推进，AI带来新的颠覆担忧，重大并购交易也改变了媒体投资者的判断。迪士尼靠票房、流媒体增长和主题公园业务上涨；狮门因为探索出售而上涨；Starz则因亏损收窄和流媒体收入小幅增长，股价翻倍。同样是流媒体相关公司，市场给出的答案并不一样。"
     },
     {
       "type": "story",
       "article_index": 10,
       "category": "娱乐文化",
-      "title": "Netflix圣诞大战创NFL收视纪录",
-      "source_url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298/",
-      "text": "圣诞节看橄榄球，现在不一定要开电视了。Netflix今年圣诞直播的两场NFL比赛，收视数字直接刷新了纪录。布法罗比尔对丹佛野马这一场，吸引了3600万观众，超过了1989年ABC转播的3310万，成为圣诞日NFL比赛的新收视纪录。另一场芝加哥熊对绿湾包装工，也有3030万观众。NFL就是美国职业橄榄球联盟，圣诞大战是它每年固定的重头戏。Netflix从2024年开始在圣诞节直播NFL比赛，转播权一直签到2029到2030赛季。这次数据被看作流媒体平台能扛住大型体育直播的一次验证，也回应了大型赛事该不该留在传统广播电视的争论。对观众来说，最直接的变化是看球入口从电视频道转向了流媒体。而Netflix还在继续加码体育版权，已经拿到2030年和2034年世界杯的美国转播权。"
+      "title": "《剪刀手爱德华》编剧汤普森去世",
+      "source_url": "https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097/",
+      "text": "《剪刀手爱德华》的编剧卡罗琳·汤普森去世了，享年70岁。她是在12月29日于加州圣伊内斯牧场因渐冻症离世的。渐冻症是一种会逐渐损害运动神经的疾病，患者会慢慢失去对肌肉的控制。汤普森最出名的作品，就是和蒂姆·伯顿合作的《剪刀手爱德华》，还有《圣诞夜惊魂》和《僵尸新娘》。她的编剧生涯不止这些，像《亚当斯一家》《秘密花园》和《回家之路》也都出自她手。1991年，《剪刀手爱德华》的剧本让她拿到了雨果奖最佳戏剧表现奖。到了2011年，她又成为奥斯汀电影节杰出编剧奖的第一位女性得主。对很多观众来说，这些电影是童年和青春记忆的一部分，而汤普森正是把这些故事写出来的人。"
     },
     {
       "type": "story",
       "article_index": 11,
       "category": "娱乐文化",
-      "title": "《沙丘3》13天全球票房破4亿美元",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-box-office-400-million-part-two-1236786852/",
-      "text": "《沙丘3》上映才13天，全球票房就到了4.05亿美元。其中北美贡献1.8亿美元，比《沙丘2》提前两天突破4亿美元大关。IMAX格式的全球票房是1.305亿美元，也是这个系列最快破亿的一次。这部片由丹尼斯·维伦纽瓦执导，是三部曲的收官之作，制作成本2.7亿美元，传奇影业承担了其中80%。作为参照，《沙丘2》首轮全球票房是7.14亿美元，还拿了两项奥斯卡。所以《沙丘3》的走势，不光关系到这一部能不能回本，还会影响华纳兄弟和传奇影业接下来大片的发行策略。简单说，票房跑得快，片方在排片和投入上就更有底气；跑得慢，后续项目的节奏可能就要调整。"
+      "title": "影评人未看剧集给差评 撤下烂番茄评论",
+      "source_url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
+      "text": "一位影评人没看剧就先给了差评，后来把评论从烂番茄上撤了下来。事情是这样的，YouTube影评人Jessie Earl，网名Jessie Gender，是烂番茄认证影评人。她之前因为作者J.K.罗琳的跨性别立场，呼吁抵制HBO新版《哈利·波特》剧集，并提交了一个“烂”评级。但她后来承认，自己其实没看过这部剧。播客主持人Matt Jarbo等人批评她没看剧却打差评，要求烂番茄撤销她的认证资格。Earl表示自己仍然坚持原来的观点，但出于对烂番茄的尊重，把评论撤了下来。烂番茄的影评人行为准则写得很清楚，不能给没看过的电影、剧集或单集添加评论。这件事也提醒大家，影评平台上的评分，前提是影评人真的看过作品。"
     },
     {
       "type": "story",
       "article_index": 12,
       "category": "娱乐文化",
-      "title": "英国新年授勋：尼克·帕克封爵 Netflix高管获CBE",
-      "source_url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/",
-      "text": "英国国王查尔斯三世公布了2027年新年授勋名单，一共表彰1171人。娱乐文化圈里最受关注的是《超级无敌掌门狗》的创作者尼克·帕克，他这次获封爵士。帕克1997年就拿过CBE，这次是因为在文化、动画、电影和慈善方面的服务获封。另一位是Netflix英国内容副总裁安妮·门萨，获得CBE，表彰她对电视和创意产业的贡献。门萨2019年加入Netflix，主导过《混沌少年时》《驯鹿宝贝》这些热门剧集。CBE是英国荣誉体系里的一个等级，排在爵士之下，用来表彰有突出贡献的人。名单里还有莎伦·D·克拉克等多位娱乐业人士。对行业来说，这类授勋既是个人荣誉，也说明动画和流媒体内容在英国文化版图里的分量越来越重。"
+      "title": "基弗·萨瑟兰因涉嫌袭击优步司机被控轻罪",
+      "source_url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/",
+      "text": "演员基弗·萨瑟兰因为涉嫌袭击优步司机，被洛杉矶市检察官提起了轻罪指控。指控包括刑事威胁、殴打，以及可能造成严重身体伤害的袭击，涉及2026年1月12日的那起事件。如果罪名成立，他可能面临两年以上的县监狱刑期，还有大约1万美元的罚款。萨瑟兰否认所有指控。报道说，洛杉矶县地方检察官几天前决定不就重罪指控起诉他。优步司机Rafael Manvelyan声称自己在事件中受伤，涉及头部、面部、颈部、颈椎、右肩、胸椎、腰椎、神经系统以及心理伤害，并说车内摄像头拍下了大部分经过。萨瑟兰的代表没有回应Deadline的置评请求。轻罪和重罪的区别在于严重程度，轻罪通常刑期较短，但这次指控仍然可能带来实际的法律后果。"
     },
     {
       "type": "story",
       "article_index": 13,
       "category": "娱乐文化",
-      "title": "《Werwulf》圣诞档开画2000万美元 居第四",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-robert-eggers-horror-focus-features-obsession-1236786568/",
-      "text": "圣诞档的北美影院里，恐怖片《Werwulf》开画拿到2000万美元，排在第四。这部片由罗伯特·艾格斯执导，Focus Features发行，圣诞节当天在北美2636家影院上映。首周末观众里57%是男性，67%在18到34岁之间。周一再收300万美元，周二再收330万，北美累计到了2640万美元。影片制作成本5000万美元，烂番茄影评人评分78%，CinemaScore观众评分是B。它同档期面对的是《复仇者联盟：末日》《勇敢者游戏：开放世界》《沙丘3》这些大制作系列。发行方总裁丽莎·布内尔说，选圣诞档是有意为之，因为观众期待多样化的观影体验。这个开画略低于艾格斯前作《诺斯费拉图》2024年同档期的2160万美元首映。对片方来说，圣诞档竞争激烈，但年轻男性观众撑起了基本盘。"
+      "title": "“万宝路男人”广告演员彼得·沃克去世 享年99岁",
+      "source_url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/",
+      "text": "曾出演1950年代“万宝路男人”广告的演员彼得·沃克去世了，享年99岁。他的侄女向《Variety》确认了死讯，沃克是在12月12日于康涅狄格州西黑文的退伍军人医疗中心离世的。很多人认识他，是因为那个“万宝路男人”的形象，它出现在广告牌、香烟盒和杂志上，成了美国广告和流行文化里的一个标志性符号。但沃克的演艺生涯远不止广告。他演过《父亲最懂》《阴阳魔界》《萨默塞特》等电视剧，还八次登上百老汇舞台。1964年，他凭借喜剧《P.S. I Love You》首次登上百老汇，最后一次登台是1986年的《Into the Light》。对观众来说，他既是广告里的硬汉形象，也是一位在舞台和荧幕上活跃了几十年的演员。"
     },
     {
       "type": "story",
       "article_index": 14,
-      "category": "娱乐文化",
-      "title": "Variety公布2027年度值得关注十位导演",
-      "source_url": "https://variety.com/2026/film/news/variety-10-directors-to-watch-curry-barker-sophy-romvari-27-1236986550/",
-      "text": "《Variety》公布了2027年度值得关注的十位导演名单，入选的有Curry Barker、Stephanie Ahn、Sophy Romvari、Kane Parsons等十人。这份名单会在1月8日棕榈泉国际电影节期间，通过一场私人早午餐会来表彰。《Variety》说，2026年年轻观众的观影热潮让导演重新成了明星，而他们这份年度名单长期关注那些有鲜明视角、视觉风格和突破性主题的电影人。这一届入选者几乎都是第一次执导长片，其中两人参与的作品还是2026年票房最高的影片之一。对普通观众来说，这份名单可以当成一个提前认识新面孔的窗口；对行业来说，它也在提示，下一批能扛起大银幕的名字，可能就从这里冒出来。"
+      "category": "消费科技",
+      "title": "苹果9500万美元Siri隐私和解案启动第二轮赔付",
+      "source_url": "https://www.ithome.com/1/050/664.htm",
+      "text": "苹果9500万美元的Siri隐私和解案，开始发第二轮钱了。不少美国用户在社交媒体上晒出金额，普遍不到10美元。这起案子源于2019年的一项诉讼，指控苹果对Siri交互进行“非法且故意的录音”。苹果否认所有不当行为，但同意支付9500万美元达成和解。赔付对象是2014年9月17日到2024年12月31日期间，拥有或购买支持Siri设备，并且在私密或保密对话中遇到Siri意外唤醒的美国苹果用户。今年1月启动的首轮赔付，每台符合条件的设备最高20美元。第二轮款项发给已经成功领取并存入首轮赔付的合格集体成员，分批滚动进行。简单说，就是先领过第一笔钱的人，现在可能再收到一小笔。金额不大，但这起案子关系到智能语音助手在用户不知情时录音的隐私边界。"
     },
     {
       "type": "story",
       "article_index": 15,
       "category": "消费科技",
-      "title": "Snap以至少3.5亿美元和解未成年人成瘾诉讼",
-      "source_url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
-      "text": "Snap同意至少支付3.5亿美元，和解一场关于未成年人安全的诉讼。这场诉讼由39个州及地方总检察长提起，指控Snapchat刻意设计成瘾功能，损害青少年心理健康，还让未成年人暴露在网络侵害者面前，并在应用安全性上误导公众。Snap总法律顾问说，这份协议能为青少年提供更强保护，也给家长更多控制权。钱会在八年内支付给参与诉讼的州和地区，包括华盛顿特区；如果其他州也加入和解条款，总额可能升到5亿美元。除了赔钱，Snap还调整了青少年默认设置：13到17岁用户有每日使用时长限制，夜间访问受限，上学时段减少通知，聊天记录默认只保留七天。家长还能查看好友列表和群聊。这些调整要等法院批准后才会在美国推出。Meta此前也达成过类似但规模更大的和解，承诺金额最高达180亿美元。"
+      "title": "微信iOS版小范围测试聊天记录同步iCloud",
+      "source_url": "https://www.ithome.com/1/050/679.htm",
+      "text": "微信的聊天记录，以后可能能同步到自己的iCloud里了。最近有用户发现，iOS版微信正在小范围测试这个功能，入口在“我”里面的设置，再进聊天记录管理，就能看到同步到iCloud的选项。不过腾讯客服也回应了，微信目前没有官方的聊天记录付费云存储功能，微信服务器本身不会保存用户的聊天记录。所以这次测试的，是把记录同步到用户个人的iCloud，并不是微信自己提供云备份服务。对普通用户来说，这意味着换手机或者重装微信时，聊天记录多了一条找回的路。但要注意，它还在小范围测试，不是所有人都能看到，也不等于微信官方承诺的云存储。如果你在设置里没找到这个选项，说明还没轮到你。"
     },
     {
       "type": "story",
       "article_index": 16,
       "category": "消费科技",
-      "title": "微信iOS灰度测试聊天记录云端加密备份",
-      "source_url": "https://www.ithome.com/1/050/071.htm",
-      "text": "微信iOS版正在灰度测试聊天记录云端备份功能，支持加密存储，还能帮用户优化微信占用的手机空间。具体来说，如果设备空间不足，聊天里的图片、视频和文件会自动替换成较小版本，原始文件可以随时从云空间恢复。这个功能面向的是日常大量使用微信的消费者，涉及聊天记录备份、隐私加密和手机存储管理。所谓灰度测试，就是先让一部分用户试用，再决定是否全面推开，所以目前还没有对所有用户开放。对经常被微信占满存储空间的人来说，这提供了一个把聊天内容放到云端、同时保留原始文件的选项。不过，功能仍在测试阶段，具体上线时间和覆盖范围还没有公布。"
+      "title": "加州新法要求浏览器提供原生退出偏好设置",
+      "source_url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+      "text": "美国加州通过了一部新法，要求浏览器自带一个“退出偏好”开关。简单说，就是浏览器可以自动向网站发送一个信号，告诉对方不要出售或分享你的个人信息。目前Chrome、Safari、Firefox和Edge都已经加入了这个开关，Brave和DuckDuckGo则是默认开启。需要说明的是，法律只要求浏览器提供这个功能，并不强制用户打开。而且它的适用范围限于浏览器，像退出谷歌AI训练这类场景并不涵盖。另外，厂商一般不会专门为加州单独开发浏览器，所以这个功能的影响可能会超出加州。对普通用户来说，以后在浏览器设置里可以主动打开这个开关，让网站收到你的退出偏好，但具体效果还要看网站是否遵守。"
     },
     {
       "type": "story",
       "article_index": 17,
       "category": "消费科技",
-      "title": "工信部：前11个月移动互联网流量同比增长16.7%",
-      "source_url": "https://www.ithome.com/1/050/063.htm",
-      "text": "工信部数据显示，今年前11个月，我国移动互联网流量达到4187亿GB，同比增长16.7%。11月当月，户均移动互联网接入流量是25.09GB，同比增长14%。截至11月末，移动电话用户有18.53亿户，其中5G用户13.3亿户，占71.8%；移动物联网终端用户31.1亿户。简单说，5G、千兆和物联网用户规模还在扩大，大家用的移动流量也在较快增长。但另一边，前11个月电信业务收入1.57万亿元，同比下降2.8%，电信业务总量则同比增长7.1%。也就是说，流量和连接数在涨，收入却承压。还有一个变化值得注意：互联网电视用户4.06亿户，比上年末减少205.9万户。"
+      "title": "上海约谈10家网约车及聚合平台规范计价抽成",
+      "source_url": "https://www.ithome.com/1/050/667.htm",
+      "text": "上海最近约谈了10家网约车和聚合平台，包括滴滴、享道、T3、曹操、高德等。上海市交通委会同公安、市场监管部门，要求这些平台严格规范计价、加价、抽成和费用公示，同时强化运力调度和全过程服务管理。这次约谈围绕元旦和春运出行保障，提出了四项要求，包括优化派单匹配、及时处置乘客诉求，以及健全大客流和极端天气的应急响应机制。节日期间，上海还会加强监测通报和联合调度督导。对乘客来说，最直接的影响是计价和抽成会更透明，加价行为受到约束，遇到问题也更容易得到处理。对司机和平台来说，派单和调度会更规范。简单讲，就是让节日期间打车更清楚、更有保障。"
     },
     {
       "type": "story",
       "article_index": 18,
       "category": "消费科技",
-      "title": "拓竹CEO回应大疆前员工竞业纠纷 晒出竞业协议",
-      "source_url": "https://www.ithome.com/1/050/059.htm",
-      "text": "大疆前员工跳槽拓竹引发的竞业纠纷，有了新回应。拓竹CEO陶冶12月30日晚在知乎发文，并公布自己在大疆签过的竞业协议。深圳市劳动人事争议仲裁委员会此前裁决，认定三名大疆前员工在持续领取竞业补偿金的情况下，入职与大疆存在实质性竞争关系的深圳硬件企业，须向大疆全额返还竞业补偿金并支付违约金。据第一财经报道，这家深圳硬件企业就是拓竹科技。拓竹12月28日内网公告确认争议涉及公司员工，称仲裁裁决要求相关员工支付一两百万元违约金，但并非最终结果，公司将支持员工通过法律途径维权，并承担相应经济负担。陶冶曾在大疆工作约八年，2020年离开后创立3D打印企业拓竹。他在回应中批评大疆试图通过自由定义竞争来决定员工职业发展路径，并称公布协议不做解读，供外界评判。这场纠纷涉及无人机与3D打印企业之间的人才竞争，也涉及竞业限制协议的合理边界。"
+      "title": "法国国家安全证件局官网遭黑客入侵服务暂停",
+      "source_url": "https://www.ithome.com/1/050/677.htm",
+      "text": "法国国家安全证件局的官网遭到黑客入侵，法国内政部已经暂停了这个网站的全部服务，并说入侵可能导致个人数据泄露。目前调查还在进行，法国国家信息系统安全局也已经接到通报。这个网站负责管理护照、驾驶证等证件的办理系统，所以影响的不只是网站本身，还可能涉及正在办理证件的人。更值得关注的是，2026年以来法国政府机构屡遭网络攻击，法国总理勒科尔尼此前就警告过，网络攻击规模空前，政府部门可能临时关闭部分线上服务。对普通人来说，如果近期需要办理法国护照或驾驶证相关业务，线上服务可能会受影响，需要留意官方通知。至于数据到底有没有泄露、泄露了多少，目前还没有定论。"
     },
     {
       "type": "story",
       "article_index": 19,
-      "category": "消费科技",
-      "title": "为何部分已发邮件会进入收件人垃圾箱",
-      "source_url": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
-      "text": "为什么有些已经发出去的邮件，会跑进收件人的垃圾箱？原因往往不止一个。不同邮件服务商使用各自的过滤算法，发件人信誉、邮件内容、域名认证和发送频率都会影响送达率。比如缺少SPF、DKIM、DMARC这些认证记录时，接收服务器就难以验证发件人身份。SPF、DKIM、DMARC可以理解为给邮件发件人做身份验证的几道凭证。Google和Microsoft等服务商会用过滤算法拦截诈骗和垃圾邮件，但并非百分之百准确，正常邮件也可能被误拦。发件人信誉取决于历史记录，如果大量邮件被标记为垃圾邮件或退信，后续邮件就更容易被拦截；使用共享IP地址时，同一IP上其他发件人的行为也可能影响信誉。如果邮件此前正常、近期突然被拦截，可能与更换邮件服务商、网站迁移主机、认证记录过期或发送量骤增有关。"
+      "category": "Apple",
+      "title": "安全机构披露针对未修补iOS的Safari漏洞利用工具包",
+      "source_url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+      "text": "安全机构披露，有一个未知组织正在测试并改进一套针对iOS的Safari漏洞利用代码，名字叫“d0wnp0ur”。它结合了两个近期发现的漏洞，通过被入侵的网站投递，可能窃取登录数据。移动安全公司iVerify说，这个利用目前还不稳定，但对没有更新系统的设备构成风险。苹果已经在iOS 27.3以及旧款iPad的iPadOS 26.7.4中修复了主要漏洞，最新版本是12月21日推出的iOS 27.3.1。iVerify估计，多达3.5亿部iPhone还没更新到iOS 27.3，可能仍然容易受到攻击。研究人员还说，攻击者在公开利用代码出现大约14小时后，就把它用到了实际网站上，截至周三代码已经被修改了433次。苹果建议用户通过设置里的通用、软件更新，安装最新版本。"
     },
     {
       "type": "story",
       "article_index": 20,
       "category": "Apple",
-      "title": "新型iPhone恶意软件借企业标志图片藏服务器地址",
-      "source_url": "https://appleinsider.com/articles/26/12/30/iphone-malware-hides-data-in-company-logo-images?utm_source=rss",
-      "text": "最近有安全公司披露了一种叫P7的iPhone恶意软件，它偷数据的方式挺特别。它把服务器地址藏在一张很大的企业标志图片里，靠读图片来拿到地址，这样就能躲过一些检测。安全公司iVerify把这件事公开了出来，报道建议iPhone用户尽快更新iOS。你可能想知道，这到底影响多大范围？报道没有说明受影响的范围，也没讲具体是哪些企业的标志，更没有给出攻击规模的数据。所以目前能确认的是这种手法本身，而不是它已经扩散到什么程度。简单说，恶意软件把指令藏进图片，就像把纸条塞进一张海报里，表面看是张图，实际在传递信息。对普通用户来说，最实际的动作还是把系统更新到最新版本，因为这类攻击往往靠漏洞或旧版本的问题来钻空子。至于它怎么传播、谁在背后操作，现有信息还不足以判断。"
+      "title": "苹果在商业秘密诉讼中指责OpenAI拖延文件披露",
+      "source_url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+      "text": "苹果和OpenAI之间的商业秘密官司，现在卡在了文件披露这一步。苹果在法庭文件里说，OpenAI拒绝执行法院要求它检索文件。法官之前已经下令，被告要用双方商定的15个搜索词，加上苹果已经识别出的文件名，把相关文件交出来，期限是1月4日。被告随后请求澄清，还申请至少再延长一周，理由是年度假期停摆。苹果认为，这个请求实质上就是要求重新考虑，再次阻止证据开示。这起诉讼是苹果今年提起的，被告包括OpenAI、两名前员工和io Products，指控他们窃取商业秘密。双方在证据开示范围上已经争执过多次。苹果还说，被告自行判断哪些技术属于行业通用知识，并且拒绝让负责检索的OpenAI员工签署保密协议。法官目前还没有决定是否澄清原命令或延长期限。对普通听众来说，证据开示就是诉讼中双方互相要求对方交出相关材料，这一步拖延，案件推进也会跟着慢下来。"
     },
     {
       "type": "story",
       "article_index": 21,
       "category": "Apple",
-      "title": "荷兰法院裁定苹果下架Rave损害其声誉",
-      "source_url": "https://appleinsider.com/articles/26/12/30/rave-might-stream-porn-but-a-court-says-it-isnt-malware?utm_source=rss",
-      "text": "荷兰一家法院最近裁定，苹果把一款叫Rave的应用从App Store下架，损害了这款应用的声誉。Rave是一个多视角流媒体应用，苹果在2025年下架它的时候，还提出了包含色情内容在内的严重指控。法院的看法是，苹果在没有足够证据的情况下，就指控Rave含恶意软件并把它下架，这构成了对Rave声誉的损害。这里的关键在于，App Store的审核权很大，但平台做判断时也得有依据。Rave已经在多个国家提起诉讼，苹果和它的争议目前还在多国法院里继续。对普通用户来说，这件事提醒的是，应用商店下架一个软件，背后可能不只是技术判断，还牵涉平台责任和法律争议。至于Rave最终能不能恢复上架，或者苹果会不会上诉，现有报道没有给出结论，还得看后续诉讼怎么走。"
+      "title": "Apple Wallet车钥匙功能扩展至雪佛兰和GMC",
+      "source_url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
+      "text": "Apple Wallet的车钥匙功能，现在开始扩展到雪佛兰和GMC了。通用汽车今年秋季宣布，要把这个功能引入凯迪拉克、雪佛兰和GMC三个品牌，凯迪拉克已经率先在Vistiq、Optiq和Lyriq车型上推出数字钥匙支持。本月，功能开始向更多凯迪拉克车型以及雪佛兰和GMC车型推广。不过通用汽车是以测试版形式推出的，不是所有符合条件的车主都能马上用上。雪佛兰和GMC的网站已经添加了支持页面，通用汽车12月的服务公告也给出了数字钥匙测试版引入的指引。车主可以通过车辆配套的iPhone应用，查看功能是否已经对自己的账户开放。简单说，Apple Wallet车钥匙就是把手机或手表变成车钥匙，靠近车辆就能解锁和启动。对车主来说，这意味着以后可能不用再带实体钥匙，但现阶段还得看自己的账户有没有被纳入测试。"
     },
     {
       "type": "story",
       "article_index": 22,
       "category": "Apple",
-      "title": "巴西新法要求Apple TV等流媒体配置本土内容",
-      "source_url": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/",
-      "text": "巴西总统卢拉签署了一项新法律，要求Apple TV这类流媒体平台，从2027年12月起，把至少2%的内容目录配置成符合条件的巴西内容。这个比例每年提高1.6个百分点，到2032年要达到10%，而且其中至少一半必须是独立的巴西内容。法律还要求平台在搜索、推荐、专属板块和首页上，提升巴西内容的可见度，并对符合条件的流媒体收入征收最高3%的累进税。背景是，苹果服务高级副总裁Eddy Cue此前在接受《圣保罗页报》采访时说过，巴西是Apple TV订阅用户第二大、也是增长最快的市场。新法也给平台留了抵税空间，通过在独立巴西制作授权上的合格支出，最多可以抵消60%的应缴税款。9to5Mac已经联系苹果置评。对平台来说，这意味着内容采购和推荐位都要重新安排；对巴西本地制作方来说，则多了一个被看见的机会。"
+      "title": "苹果将2019款15英寸MacBook Pro列入过时产品清单",
+      "source_url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
+      "text": "苹果更新了复古与过时产品清单，2019款15英寸MacBook Pro从复古类别移到了过时类别。这意味着这款机型一般不再有资格获得硬件服务。苹果的规定是，停止销售超过7年的产品可以被视为过时。不过Mac笔记本电脑在停售后最多10年内，仍可能获得仅限电池的维修，具体要看零件供应情况。这款机器是最后一款15英寸MacBook Pro。它在2019年5月发布，首次提供八核处理器选项，但仅仅六个月后，就被首款16英寸MacBook Pro取代了。它搭载的是经过修订的蝶式键盘，苹果在发布当天宣布这款键盘可以免费维修。对还在用这台电脑的人来说，影响很直接：以后想修硬件会更难，电池维修也要看有没有零件。如果你正打算长期使用，可能需要提前考虑备份和替代方案。"
     },
     {
       "type": "story",
       "article_index": 23,
       "category": "Apple",
-      "title": "NSA等机构要求加速淘汰的算法被iMessage使用",
-      "source_url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/",
-      "text": "美国国家安全局等五家机构最近点名，要求企业加速淘汰一批加密算法，包括数字签名算法、已经弃用的Diffie-Hellman组，还有基于配对的椭圆曲线密码，并且敦促尽快摆脱P-256和Ed25519这类椭圆曲线。这里说的椭圆曲线密码，简单讲就是现在很多安全通信用来生成密钥和签名的数学基础。问题在于，苹果在iMessage的设备验证里，用的正是P-256密钥和ECDSA签名。苹果2024年在iOS 17.4里给iMessage加入了后量子加密PQ3，但仍然用P-256来设置和刷新加密密钥，还用ECDSA配合P-256密钥给每条iMessage签名，用来验证发送设备。NIST的建议是逐步弃用P-256，2027年12月31日之后，不再单独批准ECDSA与P-256用于新签名。报道也强调，目前没有证据表明iMessage已经被攻破。"
-    },
-    {
-      "type": "story",
-      "article_index": 24,
-      "category": "Apple",
-      "title": "报道澄清苹果2027年内存采购涨价系旧协议回声",
-      "source_url": "https://appleinsider.com/articles/26/12/30/yes-apple-is-paying-a-lot-more-for-ram-in-2027-but-not-because-of-deal-today?utm_source=rss",
-      "text": "最近有报道说，2027年初内存价格还会继续飙升，但周三传出的那条消息，说苹果同意为iPhone内存支付更高价格，其实并不是新消息，而是几个月前就已经达成的协议又被翻了出来。换句话说，这不是苹果刚签的新合同，而是旧协议的回声。背景是，2026年全球内存供应满足不了AI基础设施带来的需求增长，包括苹果在内的公司都被迫提高产品价格。报道还说，进入2027年之后，内存状况短期内不会改善。对普通消费者来说，这件事的影响很直接：内存是手机里成本占比不小的部件，供应紧张、价格走高，最终可能反映在设备售价或者配置选择上。不过要注意，现有报道并没有给出具体涨价幅度，也没有说明哪些机型会受影响，所以能确认的是趋势和压力，而不是某款产品一定会涨多少。"
+      "title": "苹果与LG、施耐德电气合作推出Apple Home Collection配件",
+      "source_url": "https://www.macrumors.com/2026/12/31/apple-home-collection-hands-on/",
+      "text": "苹果推出了一个叫Apple Home Collection的智能家居配件系列，是和LG、施耐德电气合作打造的。产品包括家庭安防摄像头、恒温器、门铃和门锁，价格从199.95美元到399.95美元不等，不含附加组件。截至12月初，很多产品已经可以购买，苹果在线商店有售，部分零售店可以当日提货。苹果还和ADT合作，提供专业安装。这个系列的定位偏高端，外观和价格都走高端路线。MacRumors已经上手体验过，并把它和竞品配件做了比较。对普通用户来说，这意味着苹果生态里的智能家居选择又多了一批，但价格不低，而且部分产品需要专业安装。如果你在考虑入手，可以先看看自己家里已有的设备能不能兼容，再决定要不要为这个系列多花钱。"
     },
     {
       "type": "closing",
@@ -216,158 +208,152 @@
   ],
   "sources": [
     {
-      "title": "《反间谍法实施条例》公布 2027年2月施行",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34820404",
+      "title": "习近平发表2027年新年贺词 聚焦AI与“十五五”开局",
+      "url": "https://tv.cctv.com/2026/12/31/VIDECF6UkQmLb7DsKbKfkPvF261231.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "2027年“两新”政策延续 首批资金已下达",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757633.shtml",
+      "title": "全国政协举行新年茶话会 习近平发表重要讲话",
+      "url": "https://tv.cctv.com/2026/12/31/VIDEiloOCDUQOMdsyxR52hoX261231.shtml",
       "category": "国内新闻"
     },
     {
-      "title": "全国人大常委会委员长会议审议多部法律草案",
-      "url": "https://tv.cctv.com/2026/12/30/VIDEZC46P5WvBLKJJI6FcHk7261230.shtml",
+      "title": "国常会部署就业优先 推进新就业群体参加社保",
+      "url": "https://www.zaobao.com.sg/news/china/story20270101-10232490",
       "category": "国内新闻"
     },
     {
-      "title": "习近平将发表二〇二七年新年贺词",
-      "url": "https://tv.cctv.com/2026/12/30/VIDE22sHE2osbJwIK1xtcw0n261230.shtml",
+      "title": "全国人大常委会任命自然资源部部长 通过金融法等多部法律",
+      "url": "https://www.zaobao.com.sg/news/china/story20261231-10231820",
       "category": "国内新闻"
     },
     {
-      "title": "国台办回应特朗普涉台言论 武汉至台南航线复航",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757517.shtml",
+      "title": "碧桂园境外债重组满一年再度停止偿债",
+      "url": "https://www.caixin.com/2026-12-31/102521235.html",
       "category": "国内新闻"
     },
     {
-      "title": "美国空袭古巴哈瓦那 古巴总统誓言不投降",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+      "title": "美国将加拿大汽车及零部件关税上调至35%",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
       "category": "国际政治"
     },
     {
-      "title": "以色列空袭黎巴嫩北部 称打击真主党武器运输",
-      "url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf",
+      "title": "哥伦比亚总统警告反政府武装无人机袭击升级",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "苏丹向联合国提交埃塞俄比亚无人机袭击证据",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "title": "印控克什米尔古雷兹谷雪崩致至少31人死亡",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "category": "国际政治"
     },
     {
-      "title": "印度设立选区重划委员会 议会席位拟从543扩至816",
-      "url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf",
+      "title": "联合国谴责苏丹酒店无人机袭击致记者死亡",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
       "category": "国际政治"
     },
     {
-      "title": "希腊自1月1日起对15岁以下实施社交媒体禁令",
-      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-      "category": "国际政治"
-    },
-    {
-      "title": "Netflix圣诞大战创NFL收视纪录",
-      "url": "https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298/",
+      "title": "Netflix全年股价跌33.6% 流媒体股分化",
+      "url": "https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996/",
       "category": "娱乐文化"
     },
     {
-      "title": "《沙丘3》13天全球票房破4亿美元",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-box-office-400-million-part-two-1236786852/",
+      "title": "《剪刀手爱德华》编剧汤普森去世",
+      "url": "https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097/",
       "category": "娱乐文化"
     },
     {
-      "title": "英国新年授勋：尼克·帕克封爵 Netflix高管获CBE",
-      "url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/",
+      "title": "影评人未看剧集给差评 撤下烂番茄评论",
+      "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
       "category": "娱乐文化"
     },
     {
-      "title": "《Werwulf》圣诞档开画2000万美元 居第四",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-robert-eggers-horror-focus-features-obsession-1236786568/",
+      "title": "基弗·萨瑟兰因涉嫌袭击优步司机被控轻罪",
+      "url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/",
       "category": "娱乐文化"
     },
     {
-      "title": "Variety公布2027年度值得关注十位导演",
-      "url": "https://variety.com/2026/film/news/variety-10-directors-to-watch-curry-barker-sophy-romvari-27-1236986550/",
+      "title": "“万宝路男人”广告演员彼得·沃克去世 享年99岁",
+      "url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/",
       "category": "娱乐文化"
     },
     {
-      "title": "Snap以至少3.5亿美元和解未成年人成瘾诉讼",
-      "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+      "title": "苹果9500万美元Siri隐私和解案启动第二轮赔付",
+      "url": "https://www.ithome.com/1/050/664.htm",
       "category": "消费科技"
     },
     {
-      "title": "微信iOS灰度测试聊天记录云端加密备份",
-      "url": "https://www.ithome.com/1/050/071.htm",
+      "title": "微信iOS版小范围测试聊天记录同步iCloud",
+      "url": "https://www.ithome.com/1/050/679.htm",
       "category": "消费科技"
     },
     {
-      "title": "工信部：前11个月移动互联网流量同比增长16.7%",
-      "url": "https://www.ithome.com/1/050/063.htm",
+      "title": "加州新法要求浏览器提供原生退出偏好设置",
+      "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
       "category": "消费科技"
     },
     {
-      "title": "拓竹CEO回应大疆前员工竞业纠纷 晒出竞业协议",
-      "url": "https://www.ithome.com/1/050/059.htm",
+      "title": "上海约谈10家网约车及聚合平台规范计价抽成",
+      "url": "https://www.ithome.com/1/050/667.htm",
       "category": "消费科技"
     },
     {
-      "title": "为何部分已发邮件会进入收件人垃圾箱",
-      "url": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+      "title": "法国国家安全证件局官网遭黑客入侵服务暂停",
+      "url": "https://www.ithome.com/1/050/677.htm",
       "category": "消费科技"
     },
     {
-      "title": "新型iPhone恶意软件借企业标志图片藏服务器地址",
-      "url": "https://appleinsider.com/articles/26/12/30/iphone-malware-hides-data-in-company-logo-images?utm_source=rss",
+      "title": "安全机构披露针对未修补iOS的Safari漏洞利用工具包",
+      "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
       "category": "Apple"
     },
     {
-      "title": "荷兰法院裁定苹果下架Rave损害其声誉",
-      "url": "https://appleinsider.com/articles/26/12/30/rave-might-stream-porn-but-a-court-says-it-isnt-malware?utm_source=rss",
+      "title": "苹果在商业秘密诉讼中指责OpenAI拖延文件披露",
+      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
       "category": "Apple"
     },
     {
-      "title": "巴西新法要求Apple TV等流媒体配置本土内容",
-      "url": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/",
+      "title": "Apple Wallet车钥匙功能扩展至雪佛兰和GMC",
+      "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
       "category": "Apple"
     },
     {
-      "title": "NSA等机构要求加速淘汰的算法被iMessage使用",
-      "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/",
+      "title": "苹果将2019款15英寸MacBook Pro列入过时产品清单",
+      "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
       "category": "Apple"
     },
     {
-      "title": "报道澄清苹果2027年内存采购涨价系旧协议回声",
-      "url": "https://appleinsider.com/articles/26/12/30/yes-apple-is-paying-a-lot-more-for-ram-in-2027-but-not-because-of-deal-today?utm_source=rss",
+      "title": "苹果与LG、施耐德电气合作推出Apple Home Collection配件",
+      "url": "https://www.macrumors.com/2026/12/31/apple-home-collection-hands-on/",
       "category": "Apple"
     }
   ],
-  "audio_url": "podcast/727b861a59c05c06.mp3",
+  "audio_url": "podcast/39a7f3ccf08955ed.mp3",
   "article_audio": {
-    "0": "podcast/727b861a59c05c06/article-01.mp3",
-    "1": "podcast/727b861a59c05c06/article-02.mp3",
-    "2": "podcast/727b861a59c05c06/article-03.mp3",
-    "3": "podcast/727b861a59c05c06/article-04.mp3",
-    "4": "podcast/727b861a59c05c06/article-05.mp3",
-    "5": "podcast/727b861a59c05c06/article-06.mp3",
-    "6": "podcast/727b861a59c05c06/article-07.mp3",
-    "7": "podcast/727b861a59c05c06/article-08.mp3",
-    "8": "podcast/727b861a59c05c06/article-09.mp3",
-    "9": "podcast/727b861a59c05c06/article-10.mp3",
-    "10": "podcast/727b861a59c05c06/article-11.mp3",
-    "11": "podcast/727b861a59c05c06/article-12.mp3",
-    "12": "podcast/727b861a59c05c06/article-13.mp3",
-    "13": "podcast/727b861a59c05c06/article-14.mp3",
-    "14": "podcast/727b861a59c05c06/article-15.mp3",
-    "15": "podcast/727b861a59c05c06/article-16.mp3",
-    "16": "podcast/727b861a59c05c06/article-17.mp3",
-    "17": "podcast/727b861a59c05c06/article-18.mp3",
-    "18": "podcast/727b861a59c05c06/article-19.mp3",
-    "19": "podcast/727b861a59c05c06/article-20.mp3",
-    "20": "podcast/727b861a59c05c06/article-21.mp3",
-    "21": "podcast/727b861a59c05c06/article-22.mp3",
-    "22": "podcast/727b861a59c05c06/article-23.mp3",
-    "23": "podcast/727b861a59c05c06/article-24.mp3",
-    "24": "podcast/727b861a59c05c06/article-25.mp3"
+    "0": "podcast/39a7f3ccf08955ed/article-01.mp3",
+    "1": "podcast/39a7f3ccf08955ed/article-02.mp3",
+    "2": "podcast/39a7f3ccf08955ed/article-03.mp3",
+    "3": "podcast/39a7f3ccf08955ed/article-04.mp3",
+    "4": "podcast/39a7f3ccf08955ed/article-05.mp3",
+    "5": "podcast/39a7f3ccf08955ed/article-06.mp3",
+    "6": "podcast/39a7f3ccf08955ed/article-07.mp3",
+    "7": "podcast/39a7f3ccf08955ed/article-08.mp3",
+    "8": "podcast/39a7f3ccf08955ed/article-09.mp3",
+    "9": "podcast/39a7f3ccf08955ed/article-10.mp3",
+    "10": "podcast/39a7f3ccf08955ed/article-11.mp3",
+    "11": "podcast/39a7f3ccf08955ed/article-12.mp3",
+    "12": "podcast/39a7f3ccf08955ed/article-13.mp3",
+    "13": "podcast/39a7f3ccf08955ed/article-14.mp3",
+    "14": "podcast/39a7f3ccf08955ed/article-15.mp3",
+    "15": "podcast/39a7f3ccf08955ed/article-16.mp3",
+    "16": "podcast/39a7f3ccf08955ed/article-17.mp3",
+    "17": "podcast/39a7f3ccf08955ed/article-18.mp3",
+    "18": "podcast/39a7f3ccf08955ed/article-19.mp3",
+    "19": "podcast/39a7f3ccf08955ed/article-20.mp3",
+    "20": "podcast/39a7f3ccf08955ed/article-21.mp3",
+    "21": "podcast/39a7f3ccf08955ed/article-22.mp3",
+    "22": "podcast/39a7f3ccf08955ed/article-23.mp3",
+    "23": "podcast/39a7f3ccf08955ed/article-24.mp3"
   },
   "tts_model": "qwen-audio-3.1-tts-flash",
   "tts_voice": "longshuo_v3.1",
